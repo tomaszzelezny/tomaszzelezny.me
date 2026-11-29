@@ -40,6 +40,8 @@
 
 
 
+  <meta property="article:modified_time" content="2026-11-28T00:00:00+00:00">
+
 
 
 
@@ -128,14 +130,14 @@
   "url": "https://tomaszzelezny.me/blog/2026-07-09-ten-o-extreme-programming/",
   "mainEntityOfPage": "https://tomaszzelezny.me/blog/2026-07-09-ten-o-extreme-programming/",
   "datePublished": "2026-07-09T00:00:00+00:00",
-  "dateModified": "2026-07-09T00:00:00+00:00",
+  "dateModified": "2026-11-28T00:00:00+00:00",
   "inLanguage": "pl-PL",
   "image": "https://tomaszzelezny.me/assets/images/og/extreme-programming.jpg",
   "author": { "@id": "https://tomaszzelezny.me/#osoba", "@type": "Person", "name": "Tomasz Żelezny", "url": "https://tomaszzelezny.me/" },
   "publisher": { "@id": "https://tomaszzelezny.me/#osoba" },
   "articleSection": "Zarządzanie projektami",
   "keywords": "Extreme Programming, TDD, pair programming, continuous integration, jakość",
-  "wordCount": 532
+  "wordCount": 804
 }
 </script>
 
@@ -259,7 +261,7 @@
   <article class="post-page h-entry">
     <header class="post-head">
       <p class="post-kicker">
-        <span><time class="dt-published" datetime="2026-07-09T00:00:00+00:00">09.07.2026</time> · 4 min czytania</span></p>
+        <span><time class="dt-published" datetime="2026-07-09T00:00:00+00:00">09.07.2026</time> · 6 min czytania</span></p>
       <h1 class="p-name">Ten o Extreme <em>Programming</em></h1><p class="lead p-summary">Extreme Programming (XP) w praktyce: jak pair programming, TDD i continuous integration zmniejszają liczbę błędów i rozpraszają wiedzę po całym zespole.</p>
     </header>
     <div class="prose e-content">
@@ -269,29 +271,31 @@
 
 <h2 id="skąd-się-wzięło-extreme-programming">Skąd się wzięło Extreme Programming?</h2>
 
-<p>Z projektu, który miał kłopoty. Kent Beck rozwijał XP pod koniec lat 90., między innymi w projekcie systemu płacowego C3 w Chryslerze, i opisał je w książce „Extreme Programming Explained” z 1999 roku. Nazwa oddaje pomysł: weź praktyki, o których wiadomo, że działają, i rób je w skrajnej wersji. Skoro przegląd kodu pomaga, rób go cały czas. Skoro testy pomagają, pisz je przed kodem. Skoro integracja pomaga, integruj kilka razy dziennie.</p>
+<p>Z projektu, który miał kłopoty. Kent Beck zebrał praktyki XP w latach 1996–1997, gdy przejął zagrożony projekt systemu płacowego C3 w Chryslerze, i opisał je w książce „Extreme Programming Explained” z 1999 roku. Sam projekt C3 zamknięto na przełomie 1999 i 2000 roku, a Martin Fowler przyznał wtedy, że XP nie gwarantuje sukcesu. Nazwa oddaje pomysł: weź praktyki, o których wiadomo, że działają, i rób je w skrajnej wersji. Skoro przegląd kodu pomaga, rób go cały czas. Skoro testy pomagają, niech wszyscy testują cały czas, także klienci. Skoro integracja pomaga, integruj i testuj kilka razy dziennie.</p>
 
 <p>Beck był potem jednym z sygnatariuszy Manifestu Agile, a wiele praktyk XP stało się standardem w zespołach, które nigdy nie mówiły o sobie „robimy XP”.</p>
 
 <h2 id="czy-pair-programming-to-strata-czasu">Czy pair programming to strata czasu?</h2>
 
-<p>Rzadziej, niż się wydaje. Dwie osoby przy jednym ekranie to mniej błędów, szybsze przekazywanie wiedzy i kod, który rozumie ktoś poza autorem.</p>
+<p>Przy złożonych zadaniach zwykle nie, choć para zużywa więcej roboczogodzin niż jedna osoba.</p>
 
-<p>Alistair Cockburn i Laurie Williams opisali w 2000 roku eksperyment, w którym studenci informatyki pisali programy w parach albo samodzielnie. Pary potrzebowały łącznie około 15% więcej czasu pracy, a ich kod miał około 15% mniej defektów. Biorąc pod uwagę, ile kosztuje błąd wykryty na produkcji, ten rachunek często wychodzi na plus.</p>
+<p>W 1999 roku na Uniwersytecie Utah Laurie Williams i Robert Kessler porównali 41 studentów ostatnich lat inżynierii oprogramowania: 28 pisało programy w parach, 13 samodzielnie. Przy pierwszym zadaniu pary zużyły o 60% więcej roboczogodzin, przy kolejnych już tylko o około 15% więcej. Ich programy przechodziły średnio około 89% testów automatycznych, a programy pisane samodzielnie około 75%. Alistair Cockburn i Laurie Williams streścili ten wynik jako około 15% więcej czasu i około 15% mniej defektów. Policzyli też, że przy programie z 50 000 linii kodu 150 dodatkowych godzin pracy par się zwraca: 225 defektów mniej to około 2250 godzin poprawek, jeśli wyjdą w testach, i około 9000, jeśli znajdzie je klient.</p>
+
+<p>Późniejsze badania studzą ten wynik. W eksperymencie z 295 zawodowymi programistami pary zużyły o 84% więcej pracy, a wyraźnie lepsze wyniki osiągnęły tylko przy złożonym systemie (Arisholm i in., 2007). Metaanaliza Hannay i in. (2009) pokazuje mały zysk jakości, większy przy złożonych zadaniach, okupiony większą liczbą roboczogodzin.</p>
 
 <p>Jest też korzyść, której nie widać w liczbie błędów. Wiedza o systemie przestaje być zamknięta w głowie jednej osoby. Pisałem o tym, co się dzieje, gdy <a href="/blog/2026-08-13-specjalizacja-odpowiedzialnosc/">specjalizacja rozmywa odpowiedzialność</a>.</p>
 
-<p><img src="/assets/images/extreme-programming.webp" alt="Extreme Programming w trzech praktykach. Pair programming: dwie osoby przy jednym ekranie, w eksperymencie Cockburna i Williams z 2000 roku około 15% więcej czasu i około 15% mniej defektów, wiedza rozproszona po zespole. Test-driven development: najpierw test, który definiuje, co ma działać, potem kod, który go spełnia, potem refaktoryzacja; błędy łapane przed klientem. Continuous integration: zmiany wchodzą do wspólnej gałęzi małymi porcjami wiele razy dziennie, bez tygodniowego merge hell. Efekt: mniej błędów na produkcji i spokojniejsze dostarczanie." /></p>
+<p><img src="/assets/images/extreme-programming.webp" alt="Extreme Programming w trzech praktykach. Pair programming: dwie osoby przy jednym ekranie, w eksperymencie Williams i Kesslera (Utah 1999, 41 studentów) około 15% więcej roboczogodzin od drugiego zadania, 89% zaliczonych testów w parach wobec 75% w pojedynkę, wiedza rozproszona po zespole. Test-driven development: najpierw test, który definiuje, co ma działać, potem kod, który go spełnia, potem refaktoryzacja; błędy łapane przed klientem. Continuous integration: zmiany wchodzą do wspólnej gałęzi małymi porcjami wiele razy dziennie, bez tygodniowego merge hell. Efekt: mniej błędów na produkcji i spokojniejsze dostarczanie." /></p>
 
 <h2 id="jak-działa-test-driven-development">Jak działa test-driven development?</h2>
 
 <p>Odwraca kolejność. Najpierw piszesz test, czyli definiujesz, co ma działać. Potem piszesz kod, który ten test spełnia. Na końcu poprawiasz strukturę kodu, wiedząc, że test pilnuje działania. Beck nazywa ten cykl: czerwony, zielony, refaktoryzacja.</p>
 
-<p>Błędy łapiesz, zanim trafią do klienta. Test napisany przed kodem wymusza też jasność: trudno napisać test do czegoś, czego się nie rozumie. Jeśli test jest trudny do napisania, często to sygnał, że wymaganie jest niejasne.</p>
+<p>Część błędów wychodzi, zanim kod trafi do klienta. W czterech zespołach Microsoftu i IBM gęstość defektów przed wydaniem spadła o 40–90%, a zespoły oceniły, że praca trwała o 15–35% dłużej (Nagappan i in., 2008). Późniejsze eksperymenty dają mniej jednoznaczne wyniki. Test napisany przed kodem wymusza też jasność: trudno napisać test do czegoś, czego się nie rozumie. Jeśli test trudno napisać, Beck oraz Steve Freeman i Nat Pryce czytają to jako sygnał, że projekt kodu da się poprawić.</p>
 
 <h2 id="co-daje-continuous-integration">Co daje continuous integration?</h2>
 
-<p>Zmiany wchodzą do systemu małymi porcjami, wiele razy dziennie. Znika tygodniowe „merge hell”, kiedy kilka osób próbuje naraz połączyć tygodnie pracy. Martin Fowler opisuje zasadę: każdy integruje swoją pracę z główną gałęzią przynajmniej raz dziennie, a każda integracja przechodzi automatyczne budowanie i testy.</p>
+<p>Zmiany wchodzą do systemu małymi porcjami, wiele razy dziennie. Znika tygodniowe „merge hell”, kiedy kilka osób próbuje naraz połączyć tygodnie pracy (Fowler pisze o „integration hell”). Martin Fowler opisuje zasadę: każdy integruje swoją pracę z główną gałęzią przynajmniej raz dziennie, a każda integracja przechodzi automatyczne budowanie i testy.</p>
 
 <p>Małe zmiany łatwo sprawdzić i łatwo cofnąć. Jeśli coś się psuje, wiadomo, która z ostatnich zmian to zrobiła. To ten sam mechanizm, który daje <a href="/blog/2026-01-20-ten-o-malych-poprawkach/">małe poprawki</a>: drobne kroki składają się na dużą zmianę bez dużego ryzyka.</p>
 
@@ -307,10 +311,14 @@
 
 <ol>
   <li>Beck, K. (1999). <em>Extreme Programming Explained: Embrace Change</em>. Addison-Wesley.</li>
-  <li>Beck, K. (2002). <em>Test-Driven Development: By Example</em>. Addison-Wesley.</li>
-  <li>Cockburn, A., Williams, L. (2000). The Costs and Benefits of Pair Programming. <em>Proceedings of the First International Conference on Extreme Programming and Flexible Processes in Software Engineering (XP2000)</em>.</li>
+  <li>Beck, K. (2003). <em>Test-Driven Development: By Example</em>. Addison-Wesley.</li>
+  <li>Cockburn, A., Williams, L. (2001). The Costs and Benefits of Pair Programming. W: G. Succi, M. Marchesi (red.), <em>Extreme Programming Examined</em>. Addison-Wesley. Referat z konferencji XP2000, czerwiec 2000.</li>
   <li>Williams, L., Kessler, R. R., Cunningham, W., Jeffries, R. (2000). Strengthening the Case for Pair Programming. <em>IEEE Software</em>, 17(4), 19–25.</li>
-  <li>Fowler, M. (2006). <em>Continuous Integration</em>. martinfowler.com/articles/continuousIntegration.html.</li>
+  <li>Fowler, M. (2024). <em>Continuous Integration</em>. martinfowler.com/articles/continuousIntegration.html (pierwsza wersja 2000, przepisana w 2006 i 2024).</li>
+  <li>Freeman, S., Pryce, N. (2009). <em>Growing Object-Oriented Software, Guided by Tests</em>. Addison-Wesley.</li>
+  <li>Arisholm, E., Gallis, H., Dybå, T., Sjøberg, D. I. K. (2007). Evaluating Pair Programming with Respect to System Complexity and Programmer Expertise. <em>IEEE Transactions on Software Engineering</em>, 33(2), 65–86.</li>
+  <li>Hannay, J. E., Dybå, T., Arisholm, E., Sjøberg, D. I. K. (2009). The effectiveness of pair programming: A meta-analysis. <em>Information and Software Technology</em>, 51(7), 1110–1122.</li>
+  <li>Nagappan, N., Maximilien, E. M., Bhat, T., Williams, L. (2008). Realizing quality improvement through test driven development: results and experiences of four industrial teams. <em>Empirical Software Engineering</em>, 13, 289–302.</li>
 </ol>
 
 <hr />

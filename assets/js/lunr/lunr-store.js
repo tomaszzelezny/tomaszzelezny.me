@@ -318,7 +318,7 @@ var store = [{
         "teaser": null
       },{
         "title": "Ten o pytaniu „po co”",
-        "excerpt":"Efektywność w zarządzaniu to stosunek efektów do nakładów. Osiąganie celów przy optymalnym wykorzystaniu zasobów. To działa, szczególnie gdy potrzebujesz porównywalności między projektami czy przewidywalności budżetu. Ta definicja zakłada jednak, że cele są właściwe. Że procesy mają sens. Że to, co optymalizujesz, w ogóle powinno być robione. Czego nie widać w...","categories": ["Zarządzanie"],
+        "excerpt":"Efektywność w zarządzaniu to stosunek efektów do nakładów. To działa, szczególnie gdy potrzebujesz porównywalności między projektami czy przewidywalności budżetu. Ta definicja zakłada jednak, że cele są właściwe. Że procesy mają sens. Że to, co optymalizujesz, w ogóle powinno być robione. Czego nie widać w klasycznej definicji efektywności? Nie widać w...","categories": ["Zarządzanie"],
         "tags": ["efektywność","Lean","marnotrawstwo","Value Stream Mapping","5 Why"],
         "url": "/blog/2025-11-20-ten-o-pytaniu-po-co/",
         "teaser": null
@@ -630,7 +630,7 @@ var store = [{
         "teaser": null
       },{
         "title": "Ten o Extreme Programming",
-        "excerpt":"XP, czyli Extreme Programming, brzmi ekstremalnie i właśnie takie jest. XP to zestaw nawyków, które sprawiają, że praca zespołu technicznego staje się przewidywalna i bezpieczna. Skąd się wzięło Extreme Programming? Z projektu, który miał kłopoty. Kent Beck rozwijał XP pod koniec lat 90., między innymi w projekcie systemu płacowego C3...","categories": ["Zarządzanie projektami"],
+        "excerpt":"XP, czyli Extreme Programming, brzmi ekstremalnie i właśnie takie jest. XP to zestaw nawyków, które sprawiają, że praca zespołu technicznego staje się przewidywalna i bezpieczna. Skąd się wzięło Extreme Programming? Z projektu, który miał kłopoty. Kent Beck zebrał praktyki XP w latach 1996–1997, gdy przejął zagrożony projekt systemu płacowego C3...","categories": ["Zarządzanie projektami"],
         "tags": ["Extreme Programming","TDD","pair programming","continuous integration","jakość"],
         "url": "/blog/2026-07-09-ten-o-extreme-programming/",
         "teaser": null
