@@ -1,4 +1,50 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="https://tomaszzelezny.me/feed.xml" rel="self" type="application/atom+xml" /><link href="https://tomaszzelezny.me/" rel="alternate" type="text/html" /><updated>2026-11-29T04:53:25+00:00</updated><id>https://tomaszzelezny.me/feed.xml</id><title type="html">Tomasz Żelezny</title><subtitle>Organizacja to nie suma części, tylko iloczyn ich współpracy. Pomagam IT, biznesowi i produktowi pracować razem. Scrum Master i Agile Coach.</subtitle><author><name>Tomasz Żelezny</name></author><entry><title type="html">Ten o satysfakcji z vibe codingu</title><link href="https://tomaszzelezny.me/blog/2026-11-27-ten-o-satysfakcji-z-vibe-codingu/" rel="alternate" type="text/html" title="Ten o satysfakcji z vibe codingu" /><published>2026-11-27T00:00:00+00:00</published><updated>2026-11-27T00:00:00+00:00</updated><id>https://tomaszzelezny.me/blog/ten-o-satysfakcji-z-vibe-codingu</id><content type="html" xml:base="https://tomaszzelezny.me/blog/2026-11-27-ten-o-satysfakcji-z-vibe-codingu/"><![CDATA[<p>Teraz można zaobserwować zachwyt nad vibe codingiem. Jest fajny, bo robisz sam i nie czekasz. Masz pomysł wieczorem, a po godzinie klikasz w coś, co działa. Ten krótki odcinek między „przydałoby się” a „mam” daje więcej przyjemności niż wiele tygodni pracy nad dużym projektem.</p>
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="https://tomaszzelezny.me/feed.xml" rel="self" type="application/atom+xml" /><link href="https://tomaszzelezny.me/" rel="alternate" type="text/html" /><updated>2026-11-30T04:53:29+00:00</updated><id>https://tomaszzelezny.me/feed.xml</id><title type="html">Tomasz Żelezny</title><subtitle>Organizacja to nie suma części, tylko iloczyn ich współpracy. Pomagam IT, biznesowi i produktowi pracować razem. Scrum Master i Agile Coach.</subtitle><author><name>Tomasz Żelezny</name></author><entry><title type="html">Ten o dwóch znaczeniach feature teamu</title><link href="https://tomaszzelezny.me/blog/2026-11-30-ten-o-dwoch-znaczeniach-feature-teamu/" rel="alternate" type="text/html" title="Ten o dwóch znaczeniach feature teamu" /><published>2026-11-30T00:00:00+00:00</published><updated>2026-11-30T00:00:00+00:00</updated><id>https://tomaszzelezny.me/blog/ten-o-dwoch-znaczeniach-feature-teamu</id><content type="html" xml:base="https://tomaszzelezny.me/blog/2026-11-30-ten-o-dwoch-znaczeniach-feature-teamu/"><![CDATA[<p>Rozmawiałem kiedyś z product managerem o feature teamach. Mówiliśmy o tym samym, ale innymi słowami. On rozumiał przez to zespół, który zajmuje się feature’ami. Ja miałem na myśli zespół z uprawnieniami (empowered), który sam szuka rozwiązania problemu. To słowo ma dwa znaczenia, w LeSS i u Marty’ego Cagana, a u Cagana zespół z uprawnieniami jest właśnie przeciwieństwem feature teamu.</p>
+
+<p><img src="/assets/images/dwa-znaczenia-feature-teamu.webp" alt="Dwa znaczenia feature teamu. Po lewej LeSS: stały, wielofunkcyjny zespół, który przechodzi przez wszystkie warstwy systemu (interfejs, logika, baza danych) i dowozi feature klientowi; jego przeciwieństwem jest zespół komponentowy, a feature team to cel. Po prawej Marty Cagan: zespół dostaje roadmapę z listą feature'ów i terminami, a za wartość odpowiada osoba, która zamówiła feature; jego przeciwieństwem jest zespół produktowy z uprawnieniami, a feature team to antywzorzec. Na dole dwa pytania, które rozdzielają te znaczenia: czy zespół dowozi feature sam, czy czeka na inne zespoły, i co dostaje na wejściu, listę feature'ów czy problem do rozwiązania." /></p>
+
+<h2 id="co-robi-feature-team-w-less">Co robi feature team w LeSS?</h2>
+
+<p>W LeSS (Large-Scale Scrum) feature team to stały, wielofunkcyjny zespół, który bierze feature dla klienta i dowozi go od początku do końca, przez wszystkie warstwy systemu: interfejs, logikę, bazę danych (tak opisują to Craig Larman i Bas Vodde w rozdziale o feature teamach). Strona LeSS opisuje go jako zespół „long-lived, cross-functional, cross-component”, który kończy kolejne feature’y dla klienta jeden po drugim. Nie musi przekazywać pracy innym zespołom, bo ma u siebie wszystkie potrzebne umiejętności.</p>
+
+<p>Jego przeciwieństwem jest zespół komponentowy, który odpowiada za jeden kawałek systemu i czeka na inne zespoły, żeby feature trafił do klienta. W tabeli porównawczej LeSS zespół komponentowy jest nastawiony na jak największą liczbę linii kodu, a feature team na jak największą wartość dla klienta. W tym znaczeniu feature team to cel, do którego organizacja dochodzi, gdy <a href="/blog/2026-07-14-ten-o-less-i-upraszczaniu/">upraszcza strukturę zamiast dokładać warstw koordynacji</a>.</p>
+
+<h2 id="co-robi-feature-team-u-martyego-cagana">Co robi feature team u Marty’ego Cagana?</h2>
+
+<p>Z zewnątrz feature team u Cagana wygląda jak zespół produktowy: ma product managera, zwykle projektanta i inżynierów. Dostaje jednak roadmapę, czyli listę feature’ów z terminami, i jego praca polega na ich zbudowaniu. Za to, czy feature da wartość i czy się opłaci, odpowiada osoba, która go zamówiła. Product manager pełni głównie rolę kierownika projektu, a inżynierowie zostają zepchnięci do dostarczania.</p>
+
+<p>Przeciwieństwem jest zespół produktowy z uprawnieniami (empowered product team), który dostaje problem do rozwiązania i odpowiada za rezultat. Cagan opisuje jeszcze trzeci typ, zespoły dostarczające (delivery teams), które według niego w ogóle nie są zespołami produktowymi. W jego znaczeniu feature team to antywzorzec, bliski temu, co opisałem we wpisie o <a href="/blog/2026-11-26-ten-o-trybie-wykonawczym/">trybie wykonawczym</a>: ticket, kod, PR, następny. Podobny objaw opisał w 2016 roku John Cutler w tekście o <a href="/blog/2025-06-03-ten-o-fabryce-funkcji/">fabryce feature’ów</a>: roadmapa pokazuje listę feature’ów zamiast obszarów i rezultatów.</p>
+
+<h2 id="skąd-się-wzięły-dwa-znaczenia">Skąd się wzięły dwa znaczenia?</h2>
+
+<p>Cagan sam uprzedza, że nagina termin. W artykule z 2019 roku pisze, że wprowadza nazewnictwo, które jest niestandardowe i nie ma co do niego zgody, oraz że trochę zmienia bardziej ugruntowaną definicję feature teamu. Ta definicja jest dużo starsza: według Larmana i Voddego termin spopularyzował Microsoft w latach 80.–90., a oni sami opisali feature teamy w InfoQ w 2008 roku, jedenaście lat przed tekstem Cagana.</p>
+
+<p>Tydzień później Bas Vodde i Craig Larman, twórcy LeSS, odpowiedzieli na blogu LeSS. Napisali, że Cagan ustawia własną definicję feature teamu jako chochoła i z nią polemizuje, a jego podział nazwali fałszywą dychotomią. Dodali też, że to, co Cagan nazywa zespołem produktowym, wygląda dla nich bardziej na feature team niż jego własna definicja.</p>
+
+<p>To tłumaczy moją rozmowę. Zespół, który miałem na myśli, Cagan nazwałby zespołem produktowym z uprawnieniami, a Vodde i Larman feature teamem. Product manager używał tego samego słowa w znaczeniu Cagana.</p>
+
+<h2 id="czym-różnią-się-te-dwa-zespoły">Czym różnią się te dwa zespoły?</h2>
+
+<p>Różnią się tym, z czym je porównujemy. W LeSS feature team stoi naprzeciw zespołu komponentowego, więc pytanie dotyczy tego, czy zespół sam dowozi feature przez cały system. U Cagana feature team stoi naprzeciw zespołu z uprawnieniami, więc pytanie dotyczy tego, co zespół dostaje na wejściu i za co odpowiada.</p>
+
+<p>Jeden zespół może być feature teamem w obu znaczeniach naraz: dowozi feature’y przez wszystkie warstwy, ale dostaje je gotowe z roadmapy. Może też być feature teamem w LeSS i zespołem z uprawnieniami u Cagana. Dlatego samo słowo w rozmowie nie mówi, który z tych zespołów ktoś ma na myśli. Alexey Krivitsky zwraca jednak uwagę, że zespół z uprawnieniami nie musi spełniać wszystkich założeń LeSS: jeśli ma własny, osobny backlog, nadal może optymalizować tylko swój kawałek.</p>
+
+<h2 id="jak-rozmawiać-żeby-mówić-o-tym-samym">Jak rozmawiać, żeby mówić o tym samym?</h2>
+
+<p>Zamiast posługiwać się nazwą, warto powiedzieć, co ma się na myśli. W miejsce „chcemy feature teamów” można powiedzieć „chcemy zespołów, które same dowożą feature przez cały system” albo „chcemy zespołów, które dostają problem do rozwiązania i odpowiadają za rezultat”. Wtedy od razu widać, czy obie strony chcą tego samego.</p>
+
+<p>Gdy nazwy używa ktoś inny, pomogą dwa pytania, po jednym na każde znaczenie. Czy zespół dowozi feature sam, czy czeka na inne zespoły? Co dostaje na wejściu: listę feature’ów czy problem do rozwiązania? To samo dotyczy każdej nazwy, która w firmie ma więcej niż jedno znaczenie.</p>
+
+<h2 id="bibliografia">Bibliografia</h2>
+
+<ul>
+  <li>Cagan, M. (2019, 29 sierpnia). Product vs Feature Teams. SVPG. https://www.svpg.com/product-vs-feature-teams/</li>
+  <li>Cutler, J. (2016, 17 listopada). 12 Signs You’re Working in a Feature Factory. https://cutle.fish/blog/12-signs-youre-working-in-a-feature-factory</li>
+  <li>Krivitsky, A. (2022, 22 października). Mapping Marty Cagan’s Empowered Product Teams to Org Topologies. https://www.krivitsky.com/post/cagan-empowered-product-teams-to-org-topologies</li>
+  <li>Larman, C., Vodde, B. (2008). Feature Teams. Rozdział z książki Scaling Lean &amp; Agile Development. Addison-Wesley. https://www.craiglarman.com/content/feature-teams/feature-teams.htm</li>
+  <li>LeSS. Feature Teams. https://less.works/less/structure/feature-teams</li>
+  <li>Vodde, B., Larman, C. (2008, 15 lipca). Choose Feature Teams over Component Teams for Agility. InfoQ. https://www.infoq.com/articles/scaling-lean-agile-feature-teams</li>
+  <li>Vodde, B., Larman, C. (2019, 5 września). On „Product Teams” and „Feature Teams”. LeSS. https://less.works/blog/2019/09/05/on-product-team-and-feature-team</li>
+</ul>]]></content><author><name>Tomasz Żelezny</name></author><category term="Zarządzanie produktem" /><category term="feature teams" /><category term="LeSS" /><category term="Marty Cagan" /><category term="inżynier produktu" /><category term="słownik organizacyjny" /><summary type="html"><![CDATA[Feature team u Marty'ego Cagana i w LeSS to dwa różne zespoły. U Cagana buduje feature'y z roadmapy, w LeSS dowozi feature dla klienta od początku do końca.]]></summary></entry><entry><title type="html">Ten o satysfakcji z vibe codingu</title><link href="https://tomaszzelezny.me/blog/2026-11-27-ten-o-satysfakcji-z-vibe-codingu/" rel="alternate" type="text/html" title="Ten o satysfakcji z vibe codingu" /><published>2026-11-27T00:00:00+00:00</published><updated>2026-11-27T00:00:00+00:00</updated><id>https://tomaszzelezny.me/blog/ten-o-satysfakcji-z-vibe-codingu</id><content type="html" xml:base="https://tomaszzelezny.me/blog/2026-11-27-ten-o-satysfakcji-z-vibe-codingu/"><![CDATA[<p>Teraz można zaobserwować zachwyt nad vibe codingiem. Jest fajny, bo robisz sam i nie czekasz. Masz pomysł wieczorem, a po godzinie klikasz w coś, co działa. Ten krótki odcinek między „przydałoby się” a „mam” daje więcej przyjemności niż wiele tygodni pracy nad dużym projektem.</p>
 
 <h2 id="czym-jest-vibe-coding">Czym jest vibe coding?</h2>
 
@@ -58,7 +104,7 @@
 
 <h2 id="co-sprawdzić-przed-użyciem-tagu">Co sprawdzić przed użyciem tagu?</h2>
 
-<p>Dokąd prowadzi. Zanim dodasz hashtag do posta, wpisz go w wyszukiwarkę LinkedIn i zobacz wyniki. Jeśli pokazują oferty pracy albo posty na inny temat, tag nie zbierze Twoich tekstów w jednym miejscu. Sprawdzenie zajmuje chwilę, a ja zrobiłem je dopiero po kilku postach serii.</p>]]></content><author><name>Tomasz Żelezny</name></author><category term="Pisanie" /><category term="LinkedIn" /><category term="hashtagi" /><category term="pisanie" /><category term="AI" /><summary type="html"><![CDATA[Hashtag #InżynierProduktu prowadził na LinkedIn do ofert pracy zamiast do mojej serii. Opisuję problem, nowe unikalne tagi i sprawdzanie tagu przed użyciem.]]></summary></entry><entry><title type="html">Ten o trybie wykonawczym</title><link href="https://tomaszzelezny.me/blog/2026-11-26-ten-o-trybie-wykonawczym/" rel="alternate" type="text/html" title="Ten o trybie wykonawczym" /><published>2026-11-26T00:00:00+00:00</published><updated>2026-11-26T00:00:00+00:00</updated><id>https://tomaszzelezny.me/blog/ten-o-trybie-wykonawczym</id><content type="html" xml:base="https://tomaszzelezny.me/blog/2026-11-26-ten-o-trybie-wykonawczym/"><![CDATA[<p>W prezentacji o inżynierze produktu jeden slajd ma cztery słowa: ticket, kod, PR, następny. Tak wygląda tryb wykonawczy. Na tablicy zadań wszystko się w nim zgadza, a jego koszt ponosi firma.</p>
+<p>Dokąd prowadzi. Zanim dodasz hashtag do posta, wpisz go w wyszukiwarkę LinkedIn i zobacz wyniki. Jeśli pokazują oferty pracy albo posty na inny temat, tag nie zbierze Twoich tekstów w jednym miejscu. Sprawdzenie zajmuje chwilę, a ja zrobiłem je dopiero po kilku postach serii.</p>]]></content><author><name>Tomasz Żelezny</name></author><category term="Pisanie" /><category term="LinkedIn" /><category term="hashtagi" /><category term="pisanie" /><category term="AI" /><summary type="html"><![CDATA[Hashtag #InżynierProduktu prowadził na LinkedIn do ofert pracy zamiast do mojej serii. Opisuję problem, nowe unikalne tagi i sprawdzanie tagu przed użyciem.]]></summary></entry><entry><title type="html">Ten o trybie wykonawczym</title><link href="https://tomaszzelezny.me/blog/2026-11-26-ten-o-trybie-wykonawczym/" rel="alternate" type="text/html" title="Ten o trybie wykonawczym" /><published>2026-11-26T00:00:00+00:00</published><updated>2026-11-30T00:00:00+00:00</updated><id>https://tomaszzelezny.me/blog/ten-o-trybie-wykonawczym</id><content type="html" xml:base="https://tomaszzelezny.me/blog/2026-11-26-ten-o-trybie-wykonawczym/"><![CDATA[<p>W prezentacji o inżynierze produktu jeden slajd ma cztery słowa: ticket, kod, PR, następny. Tak wygląda tryb wykonawczy. Na tablicy zadań wszystko się w nim zgadza, a jego koszt ponosi firma.</p>
 
 <p><img src="/assets/images/tryb-wykonawczy.webp" alt="Tryb wykonawczy na przykładzie aplikacji do dokumentowania prac na budowie. Co widzi zespół: ticket, kod, PR, wdrożenie, wszystko zamknięte. Co dzieje się po przekazaniu: zdjęcia robione na budowie przy słabej sieci, aplikacja bez pracy offline, część zdjęć nie dociera do firmy, po dwóch latach zgłasza to klient. Co traci firma: wiedzę o rezultacie (w Microsofcie skuteczna okazuje się jedna trzecia pomysłów sprawdzanych w eksperymentach), wartość inżynierów (według szacunku Cagana około połowy, gdy tylko dostarczają) i czas (dwa lata). Na dole pytania: przed ticketem, co firma dzięki temu próbuje osiągnąć; po wdrożeniu, co się zmieniło." /></p>
 
@@ -82,7 +128,7 @@
 
 <p><strong>Wiedza o rezultacie.</strong> Większość pomysłów sprawdzanych w eksperymentach nie działa tak, jak zakładano. Ron Kohavi i Stefan Thomke piszą, że w Microsofcie jedna trzecia testowanych pomysłów okazuje się skuteczna, jedna trzecia nie daje istotnej zmiany, a jedna trzecia pogarsza wyniki. W Google i Bing pozytywny wynik daje około 10–20% eksperymentów. Zespół, który nie patrzy na rezultat, nie wie, do której grupy trafiła jego praca. Kolejne zlecenia powstają wtedy na założeniach, których nikt nie sprawdził.</p>
 
-<p><strong>Wartość inżynierów.</strong> Marty Cagan opisuje zespoły, które dostają listę funkcji do zbudowania (w jego znaczeniu feature teams). Za wartość i opłacalność odpowiada w nich osoba, która zamówiła funkcję, a inżynierowie zostają zepchnięci do dostarczania. Cagan szacuje, że firma dostaje wtedy mniej więcej połowę realnej wartości swoich inżynierów.</p>
+<p><strong>Wartość inżynierów.</strong> Marty Cagan opisuje zespoły, które dostają listę funkcji do zbudowania (w jego znaczeniu feature teams, bo <a href="/blog/2026-11-30-ten-o-dwoch-znaczeniach-feature-teamu/">w LeSS to słowo znaczy coś innego</a>). Za wartość i opłacalność odpowiada w nich osoba, która zamówiła funkcję, a inżynierowie zostają zepchnięci do dostarczania. Cagan szacuje, że firma dostaje wtedy mniej więcej połowę realnej wartości swoich inżynierów.</p>
 
 <p><strong>Czas.</strong> Problem, którego nikt nie szuka, wychodzi późno. W aplikacji budowlanej przez dwa lata wynik wyglądał bez zarzutu, a część dokumentacji prac nie docierała do firmy.</p>
 
@@ -403,53 +449,4 @@
 
 <hr />
 
-<p>💬 <strong>Dołącz do dyskusji na LinkedIn</strong> → <a href="https://lnkd.in/p/dC8Dn6ND">Komentuj i podziel się swoim podejściem</a></p>]]></content><author><name>Tomasz Żelezny</name></author><category term="Zarządzanie" /><category term="Taylor" /><category term="tayloryzm" /><category term="rachunkowość zarządcza" /><category term="koszty" /><category term="historia zarządzania" /><summary type="html"><![CDATA[Rachunkowość w czasach Taylora: koszt pracy trafiał do zapasu, nadprodukcja poprawiała wynik, a czekanie półproduktu w kolejce nie zostawiało śladu w księgach.]]></summary></entry><entry><title type="html">Ten o jednym Agile, którego nie było</title><link href="https://tomaszzelezny.me/blog/2026-11-18-ten-o-jednym-agile/" rel="alternate" type="text/html" title="Ten o jednym Agile, którego nie było" /><published>2026-11-18T00:00:00+00:00</published><updated>2026-11-18T00:00:00+00:00</updated><id>https://tomaszzelezny.me/blog/ten-o-jednym-agile</id><content type="html" xml:base="https://tomaszzelezny.me/blog/2026-11-18-ten-o-jednym-agile/"><![CDATA[<!-- SZKIC 1 z 3 (Tomasz, 9.11.2026, podział szkicu „Ten o śmierci Agile”): dychotomia, że Agile jest jednym i tym samym. 17.11.2026 Tomasz: „powiąż to z tym, że teraz przegrywa walkę o uwagę”. Para: docs/_drafts/ten-o-smierci-agile.md (zwinność umierała kilka razy) i docs/_drafts/ten-o-zwinnosci-w-2030.md (core skill 2030). -->
-<!-- Akapit otwierający z historią Tomasza usunięty na jego prośbę 17.11.2026. Tomasz 17.11.2026: przykładu z praktyki nie będzie. Zdanie „Moim zdaniem AI bez krótkiej pętli…” to opinia Tomasza (17.11.2026), bez źródła. -->
-<!-- Liczby State of Agile sprawdzone 17.11.2026 w komunikacie Digital.ai (Business Wire, 28.10.2025): 84% AI, 76% presja na ROI, 74% modele hybrydowe/własne, ok. 350 uczestników. Pełny raport (stateofagile.com) jest za formularzem. Punkt wyjścia dla AI różni się między źródłami (komunikat: 68%, ITPro: 64%), więc w tekście jest tylko 84%. Scrum.org opisuje 84% jako „używa albo planuje używać AI w cyklu wytwarzania”. -->
-
-<p>Hasło „Agile is dead” stawia sprawę tak, jakby były dwie możliwości: Agile żyje albo umarło. Pod tym wyborem leży założenie, że Agile jest jedną rzeczą, która znaczy wszędzie to samo. Tymczasem wiele założeń Agile jest ciągle żywych: działający produkt dostarczany w małych przyrostach, współpraca z klientem w trakcie pracy, zespół, który regularnie poprawia swój sposób działania. Dzieje się za to coś, czego żadna z dwóch odpowiedzi nie opisuje: Agile przegrywa walkę o uwagę.</p>
-
-<p><img src="/assets/images/jeden-agile.webp" alt="Agile is dead? To pytanie zakłada jedno Agile. Co jest ciągle żywe: działający produkt w małych przyrostach, współpraca z klientem w trakcie pracy, zespół, który regularnie poprawia sposób pracy. 74% firm pracuje w modelu hybrydowym albo własnym. Dlaczego Agile wygląda na martwe: przegrywa walkę o uwagę zarządu i budżet, 84% firm wdraża AI, 76% badanych mówi o presji na zwrot z Agile (State of Agile 2025). Zamiast pytać „tak czy nie”, zapytaj, co boli: gdzie praca utyka najdłużej, które decyzje zapadają za późno, gdzie o błędzie mówi dopiero klient. Pod konkretny problem dobierz praktykę i sprawdź, czy pomaga." /></p>
-
-<h2 id="czy-agile-kiedykolwiek-było-jednym-i-tym-samym">Czy Agile kiedykolwiek było jednym i tym samym?</h2>
-
-<p>Od początku było kilkoma rzeczami naraz. Manifest z 2001 roku to cztery wartości i dwanaście zasad, bez ani jednej praktyki. Praktyki przyszły z różnych stron: <a href="/blog/2026-07-09-ten-o-extreme-programming/">Extreme Programming</a> dał testy, programowanie w parach i ciągłą integrację, Scrum dał rytm sprintów i role, Kanban dał limity pracy w toku. Sama iteracja jest <a href="/blog/2026-10-09-ten-o-iteracji-starszej-niz/">starsza niż jej nazwa</a> o kilkadziesiąt lat.</p>
-
-<p>Dziś jest tak samo. W badaniu State of Agile z 2025 roku 74% firm deklaruje, że pracuje w modelu hybrydowym, mieszanym albo własnym. Pod jedną nazwą działa więc wiele różnych sposobów pracy.</p>
-
-<h2 id="dlaczego-agile-wygląda-na-martwe">Dlaczego Agile wygląda na martwe?</h2>
-
-<p>Bo przegrywa walkę o uwagę zarządu i o budżet, a wygrywa w niej AI. Według tego samego badania odsetek firm, które wdrażają narzędzia AI, wzrósł w ciągu roku do 84%. W tym samym czasie 76% badanych mówi o rosnącej presji, żeby pokazać wpływ Agile na wyniki firmy i zwrot z inwestycji. Zarząd ma przed sobą dwa tematy: jeden jest nowy i obiecuje wyższy zwrot z inwestycji, drugi ma dwadzieścia pięć lat. Moim zdaniem AI bez krótkiej pętli sprawdzania da tylko <a href="/blog/2025-06-17-ten-o-nadprodukcji-z-ai/">szybszą produkcję rzeczy</a>, których nikt nie potrzebuje.</p>
-
-<p>Tymczasem potrzeba, z której Agile powstało, rośnie. Manifest stawia reagowanie na zmianę ponad trzymanie się planu, a chodzi przede wszystkim o zmianę na rynku. Jedna z jego dwunastu zasad mówi wprost, że zmiana wymagań, nawet późna, ma dawać klientowi przewagę konkurencyjną. Praktyki miały pomagać zespołom odpowiadać na świat, który zmienia się szybciej niż plan. W raporcie Future of Jobs 2025 Światowego Forum Ekonomicznego pracodawcy spodziewają się, że do 2030 roku zmieni się 39% kluczowych umiejętności pracowników, a odporność, elastyczność i zwinność są tuż za myśleniem analitycznym na liście najważniejszych.</p>
-
-<p>AI przyspiesza tę zmianę, więc korzyść z krótkiej pętli rośnie razem z nią. Zespół, który przez lata ćwiczył krótkie iteracje, umie weryfikować hipotezy i dostarczać małe, działające przyrosty. Nowe narzędzie szybko sprawdzi i porzuci je, jeśli nie działa.</p>
-
-<h2 id="na-co-patrzeć-zamiast-tego">Na co patrzeć zamiast tego?</h2>
-
-<p>Na praktyki i na korzyści, które z nich mamy. „Czy Agile działa?” to pytanie zamknięte: da się na nie odpowiedzieć tylko „tak” albo „nie”, a żadna z tych odpowiedzi nie mówi, gdzie jesteśmy.</p>
-
-<p>Zamiast pytać, czy Agile żyje, warto zapytać, co boli: w codziennej pracy organizacji albo we wdrażaniu różnych praktyk i narzędzi.</p>
-
-<p>Manifest zaczyna się od zdania, które dobrze tu pasuje:</p>
-
-<blockquote>
-  <p>We are uncovering better ways of developing software by doing it and helping others do it.</p>
-</blockquote>
-
-<hr />
-
-<h2 id="bibliografia">Bibliografia</h2>
-
-<ol>
-  <li>Beck, K. i in. (2001). Manifesto for Agile Software Development. <a href="https://agilemanifesto.org">agilemanifesto.org</a></li>
-  <li>Larman, C., Basili, V. R. (2003). Iterative and Incremental Development: A Brief History. IEEE Computer, 36(6), 47–56. <a href="https://doi.org/10.1109/MC.2003.1204375">DOI: 10.1109/MC.2003.1204375</a></li>
-  <li>World Economic Forum (2025). The Future of Jobs Report 2025, rozdział 3: Skills outlook. <a href="https://www.weforum.org/publications/the-future-of-jobs-report-2025/3-skills-outlook">weforum.org</a></li>
-  <li>Digital.ai (2025). 18th State of Agile Report. Komunikat prasowy: <a href="https://www.businesswire.com/news/home/20251028047166/en">businesswire.com</a></li>
-</ol>
-
-<!-- Liczby WEF jak w szkicu ten-o-zwinnosci-w-2030.md (sprawdzone 9.11 na weforum.org); jeśli oba szkice wejdą, rozważyć, czy WEF zostaje tylko w jednym. -->
-
-<hr />
-
-<p>💬 <strong>Dołącz do dyskusji na LinkedIn</strong> → <a href="https://lnkd.in/p/drrwR8Hm">Komentuj i podziel się swoim podejściem</a></p>]]></content><author><name>Tomasz Żelezny</name></author><category term="Agile" /><category term="Agile" /><category term="Manifest Agile" /><category term="AI" /><category term="kultura organizacji" /><summary type="html"><![CDATA[Agile is dead? Agile żyje czy umarło? Ten wybór zakłada jedno Agile. Tymczasem Agile przegrywa z AI walkę o uwagę zarządów i budżety. Co z tego wynika?]]></summary></entry></feed>
+<p>💬 <strong>Dołącz do dyskusji na LinkedIn</strong> → <a href="https://lnkd.in/p/dC8Dn6ND">Komentuj i podziel się swoim podejściem</a></p>]]></content><author><name>Tomasz Żelezny</name></author><category term="Zarządzanie" /><category term="Taylor" /><category term="tayloryzm" /><category term="rachunkowość zarządcza" /><category term="koszty" /><category term="historia zarządzania" /><summary type="html"><![CDATA[Rachunkowość w czasach Taylora: koszt pracy trafiał do zapasu, nadprodukcja poprawiała wynik, a czekanie półproduktu w kolejce nie zostawiało śladu w księgach.]]></summary></entry></feed>

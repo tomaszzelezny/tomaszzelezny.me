@@ -904,4 +904,10 @@ var store = [{
         "tags": ["LinkedIn","hashtagi","pisanie","AI"],
         "url": "/blog/2026-11-27-ten-o-wykorzystaniu-tagow/",
         "teaser": null
+      },{
+        "title": "Ten o dwóch znaczeniach feature teamu",
+        "excerpt":"Rozmawiałem kiedyś z product managerem o feature teamach. Mówiliśmy o tym samym, ale innymi słowami. On rozumiał przez to zespół, który zajmuje się feature’ami. Ja miałem na myśli zespół z uprawnieniami (empowered), który sam szuka rozwiązania problemu. To słowo ma dwa znaczenia, w LeSS i u Marty’ego Cagana, a u...","categories": ["Zarządzanie produktem"],
+        "tags": ["feature teams","LeSS","Marty Cagan","inżynier produktu","słownik organizacyjny"],
+        "url": "/blog/2026-11-30-ten-o-dwoch-znaczeniach-feature-teamu/",
+        "teaser": null
       }]

@@ -13,6 +13,7 @@ Pracowałem z klientami z Norwegii, Wielkiej Brytanii, USA i Niemiec, z małymi 
 
 ## Wpisy
 
+- [Feature team: znaczenie w LeSS i u Cagana](https://tomaszzelezny.me/blog/2026-11-30-ten-o-dwoch-znaczeniach-feature-teamu/): Feature team u Marty'ego Cagana i w LeSS to dwa różne zespoły. U Cagana buduje feature'y z roadmapy, w LeSS dowozi feature dla klienta od początku do końca.
 - [Hashtag na LinkedIn: dokąd prowadzi?](https://tomaszzelezny.me/blog/2026-11-27-ten-o-wykorzystaniu-tagow/): Hashtag #InżynierProduktu prowadził na LinkedIn do ofert pracy zamiast do mojej serii. Opisuję problem, nowe unikalne tagi i sprawdzanie tagu przed użyciem.
 - [Vibe coding: satysfakcja szybkiego efektu](https://tomaszzelezny.me/blog/2026-11-27-ten-o-satysfakcji-z-vibe-codingu/): Vibe coding daje satysfakcję i szybką gratyfikację: pomysł zamienia się w działającą rzecz w godzinę, bez kolejki. Skąd ta przyjemność i co kosztuje.
 - [Tryb wykonawczy: co traci firma](https://tomaszzelezny.me/blog/2026-11-26-ten-o-trybie-wykonawczym/): Czym jest tryb wykonawczy developera (ticket, kod, PR, następny) i co traci przez niego firma: wiedzę o rezultacie, część wartości inżynierów i czas.
