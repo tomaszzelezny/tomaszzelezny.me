@@ -249,6 +249,23 @@
 .landing .post-head .lead { margin: 20px 0 0; font-size: 20px; }
 
 /* ================================================
+   Prompt z przyciskiem „Kopiuj” (_includes/prompt.html, assets/js/prompt.js)
+   Jasny blok z rdzawym paskiem jak cytaty we wpisach, nad nim etykieta i przycisk.
+   display: block, bo motyw robi z każdego <figure> flexa.
+   ================================================ */
+.landing .prompt { display: block; margin: 28px 0; padding: 0; background: var(--surface); color: var(--ink); border: 1px solid var(--line); border-left: 4px solid var(--accent); }
+.landing .prompt-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 10px 12px 10px 20px; border-bottom: 1px solid var(--line); }
+.landing .prompt-label { font: 700 11px var(--mono); color: var(--accent); text-transform: uppercase; letter-spacing: .12em; }
+.landing .prompt-copy { font: 700 12px var(--mono); text-transform: uppercase; letter-spacing: .08em; color: var(--on-accent); background: var(--accent); border: 0; padding: 8px 14px; cursor: pointer; min-height: 36px; transition: background-color .15s ease, color .15s ease; }
+.landing .prompt-copy:hover, .landing .prompt-copy.is-done { background: var(--ink); color: var(--bg); }
+.landing .prompt-copy:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.landing .prompt-body { margin: 0; padding: 18px 20px; max-height: 420px; overflow: auto; background: transparent; color: var(--ink); border: 0; border-radius: 0; font: 400 14px/1.7 var(--mono); white-space: pre-wrap; overflow-wrap: anywhere; }
+.landing .prompt-body code { font: inherit; color: inherit; background: transparent; border: 0; padding: 0; white-space: inherit; }
+@media (prefers-reduced-motion: reduce) {
+  .landing .prompt-copy { transition: none; }
+}
+
+/* ================================================
    Blog: graf wpisów i szukajka na górze /blog/
    _layouts/blog-list.html, assets/js/graf.js
    ================================================ */
