@@ -13,6 +13,8 @@ Pracowałem z klientami z Norwegii, Wielkiej Brytanii, USA i Niemiec, z małymi 
 
 ## Wpisy
 
+- [Archetypy marki sprawdzone na moich postach](https://tomaszzelezny.me/blog/2026-12-01-ten-o-tym-jak-pisze-tak-mnie-widza/): Sprawdziłem archetypy marki na 89 własnych wpisach z ostatniego roku. Pokazuję prompt do oceny, wynik (Mędrzec, Buntownik, Błazen) i co mogę z nim zrobić.
+- [Ładowanie aut elektrycznych od kuchni](https://tomaszzelezny.me/blog/2026-12-01-ten-o-tym-co-dzieje-sie-za-ladowarka/): Ładowanie auta elektrycznego od kuchni: przetargi, sprzęt 21 marek, płatności, roaming, regulacje, 12 mln sesji rocznie i oszustwa w jednym produkcie InCharge.
 - [Feature team: znaczenie w LeSS i u Cagana](https://tomaszzelezny.me/blog/2026-11-30-ten-o-dwoch-znaczeniach-feature-teamu/): Feature team u Marty'ego Cagana i w LeSS to dwa różne zespoły. U Cagana buduje feature'y z roadmapy, w LeSS dowozi feature dla klienta od początku do końca.
 - [Hashtag na LinkedIn: dokąd prowadzi?](https://tomaszzelezny.me/blog/2026-11-27-ten-o-wykorzystaniu-tagow/): Hashtag #InżynierProduktu prowadził na LinkedIn do ofert pracy zamiast do mojej serii. Opisuję problem, nowe unikalne tagi i sprawdzanie tagu przed użyciem.
 - [Vibe coding: satysfakcja szybkiego efektu](https://tomaszzelezny.me/blog/2026-11-27-ten-o-satysfakcji-z-vibe-codingu/): Vibe coding daje satysfakcję i szybką gratyfikację: pomysł zamienia się w działającą rzecz w godzinę, bez kolejki. Skąd ta przyjemność i co kosztuje.

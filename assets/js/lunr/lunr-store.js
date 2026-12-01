@@ -910,4 +910,16 @@ var store = [{
         "tags": ["feature teams","LeSS","Marty Cagan","inżynier produktu","słownik organizacyjny"],
         "url": "/blog/2026-11-30-ten-o-dwoch-znaczeniach-feature-teamu/",
         "teaser": null
+      },{
+        "title": "Ten o tym, co dzieje się za ładowarką",
+        "excerpt":"Kiedy nie zajmuję się Vattenfall InCharge, platformą do ładowania samochodów elektrycznych, szukam tematów na LinkedIna. O samym InCharge długo nie pisałem, bo co tu pisać: wszyscy wiedzą, jak działa ładowanie. Parkujesz, podłączasz i cyk. Za tym „cyk” stoi produkt, który łączy w sobie wszystko, co najlepsze: kilka wymagających tematów naraz....","categories": ["Zarządzanie produktem"],
+        "tags": ["elektromobilność","ładowanie samochodów elektrycznych","InCharge","Vattenfall","produkt"],
+        "url": "/blog/2026-12-01-ten-o-tym-co-dzieje-sie-za-ladowarka/",
+        "teaser": null
+      },{
+        "title": "Ten o tym, jak piszę, tak mnie widzą",
+        "excerpt":"Natrafiłem na archetypy marki. To dwanaście postaci opisanych przez Mark i Pearson, od Mędrca i Buntownika po Błazna i Opiekuna. Marka osobista też ma swoją postać, a czytelnik rozpoznaje ją po tym, jak piszę. Postanowiłem sprawdzić to na sobie. Jak sprawdziłem archetypy na własnych tekstach? Promptem, który robi z AI...","categories": ["Pisanie"],
+        "tags": ["archetypy marki","marka osobista","pisanie","AI"],
+        "url": "/blog/2026-12-01-ten-o-tym-jak-pisze-tak-mnie-widza/",
+        "teaser": null
       }]
