@@ -40,6 +40,8 @@
 
 
 
+  <meta property="article:modified_time" content="2026-12-02T00:00:00+00:00">
+
 
 
 
@@ -128,14 +130,14 @@
   "url": "https://tomaszzelezny.me/blog/2026-12-01-ten-o-tym-jak-pisze-tak-mnie-widza/",
   "mainEntityOfPage": "https://tomaszzelezny.me/blog/2026-12-01-ten-o-tym-jak-pisze-tak-mnie-widza/",
   "datePublished": "2026-12-01T00:00:00+00:00",
-  "dateModified": "2026-12-01T00:00:00+00:00",
+  "dateModified": "2026-12-02T00:00:00+00:00",
   "inLanguage": "pl-PL",
   "image": "https://tomaszzelezny.me/assets/images/tomasz-zelezny.jpg",
   "author": { "@id": "https://tomaszzelezny.me/#osoba", "@type": "Person", "name": "Tomasz Żelezny", "url": "https://tomaszzelezny.me/" },
   "publisher": { "@id": "https://tomaszzelezny.me/#osoba" },
   "articleSection": "Pisanie",
   "keywords": "archetypy marki, marka osobista, pisanie, AI",
-  "wordCount": 609
+  "wordCount": 763
 }
 </script>
 
@@ -262,7 +264,7 @@
   <article class="post-page h-entry">
     <header class="post-head">
       <p class="post-kicker">
-        <span><time class="dt-published" datetime="2026-12-01T00:00:00+00:00">01.12.2026</time> · 4 min czytania</span></p>
+        <span><time class="dt-published" datetime="2026-12-01T00:00:00+00:00">01.12.2026</time> · 5 min czytania</span></p>
       <h1 class="p-name">Ten o tym, jak piszę, tak mnie <em>widzą</em></h1><p class="lead p-summary">Sprawdziłem archetypy marki na 89 własnych wpisach z ostatniego roku. Pokazuję prompt do oceny, wynik (Mędrzec, Buntownik, Błazen) i co mogę z nim zrobić.</p>
     </header>
     <div class="prose e-content">
@@ -272,7 +274,7 @@
 
 <p>Promptem, który robi z AI redaktora marki. Redaktor rozpoznaje archetypy po sygnałach w tekście: Mędrca po wyjaśnianiu mechanizmu i odwołaniach do źródeł, Buntownika po odwracaniu obiegowych tez, Błazna po suchym humorze i absurdzie opisanym poważnym zdaniem. Claude ocenił nim 89 wpisów z bloga z ostatniego roku, od grudnia 2025 do listopada 2026. Każdy procent musiał mieć cytat z tekstu.</p>
 
-<p>Prompt:</p>
+<p>Prompt poniżej ma sygnały i cienie dla wszystkich dwunastu archetypów. Raport powstał na wcześniejszej wersji, która miała je tylko dla sześciu.</p>
 
 <figure class="prompt" data-prompt="archetypy-marki">
 <div class="prompt-head"><span class="prompt-label">Prompt: redaktor marki</span><button type="button" class="prompt-copy" aria-label="Kopiuj prompt do schowka">Kopiuj</button></div>
@@ -283,13 +285,18 @@ Jesteś redaktorem marki osobistej autora. Oceniasz jego posty i wpisy blogowe p
 Niewinny, Odkrywca, Mędrzec, Bohater, Buntownik, Czarodziej, Zwykły człowiek, Kochanek, Błazen, Opiekun, Twórca, Władca.
 
 # Sygnały do rozpoznawania
+- Niewinny: optymizm, prostota, wiara, że da się pracować dobrze i uczciwie, powrót do podstaw, happy end. Cień: naiwność, lukrowanie, pomijanie napięć i kosztów.
+- Odkrywca: ciekawość, „sprawdziłem”, „zajrzałem”, eksperyment, wchodzenie na nowy teren, otwarte pytanie bez gotowej odpowiedzi. Cień: skakanie po tematach, niedokończone wątki, nowinkarstwo.
 - Mędrzec: wyjaśnianie mechanizmu, rozróżnienia pojęć, odwołania do źródeł, modele, aforystyczne puenty. Cień: dystans, wykład, wysoki próg wejścia, brak konkretnego problemu czytelnika.
+- Bohater: wyzwanie, trudny cel, wysiłek, przezwyciężenie przeszkody, odwaga, wezwanie do działania. Cień: arogancja, kult harówki, autor jako jedyny ratownik.
 - Buntownik: hook, który odwraca obiegową tezę, krytyka dogmatu lub rytuału, nazywanie teatru. Cień: kontra dla samej kontry, wrogość, brak alternatywy.
+- Czarodziej: obietnica transformacji. Cień: obiecywanie cudów.
+- Zwykły człowiek: historia z własnej codziennej pracy, „pracowaliśmy”, „rozmawiałem kiedyś”, przyznanie się do błędu, język kolegi z zespołu. Cień: banał, rozmycie ekspertyzy, anegdota bez puenty.
+- Kochanek: przyjemność, pasja, bliskość i relacje, radość z pracy, estetyka. Cień: przesłodzenie, szukanie aprobaty, emocjonalna presja.
 - Błazen: absurdalne zestawienie, autoironia, deadpan. Cień: żart zamiast treści, wyśmiewanie ludzi, ton memiczny.
 - Opiekun: troska o ludzi, ochrona ich przed złym systemem. Cień: paternalizm, ckliwość.
-- Czarodziej: obietnica transformacji. Cień: obiecywanie cudów.
+- Twórca: budowanie własnego narzędzia, szablonu lub modelu, rzemiosło, kulisy tworzenia, „zrobiłem”, „dodałem”. Cień: perfekcjonizm, chwalenie się narzędziem bez wartości dla czytelnika, changelog zamiast treści.
 - Władca: kontrola, porządek, przewidywalność. Cień: ton nakazowy.
-
 # Zasady stylu (nie oceniaj ich jako wad archetypu, traktuj jako stałe)
 Krótkie zdania oznajmujące, bez emoji, bez pytań retorycznych z oczywistą odpowiedzią, proza zamiast punktów, mocna puenta.
 
@@ -335,6 +342,10 @@ Pisz zwięźle, jak redaktor, a nie jak recenzent szukający problemów na sił�
   <a class="post" href="/blog/2026-12-01-ten-o-tym-co-dzieje-sie-za-ladowarka/">
     <span class="meta">← Starszy wpis</span>
     <h3>Ten o tym, co dzieje się za ładowarką</h3>
+  </a>
+  <a class="post next" href="/blog/2026-12-02-ten-o-tym-kto-wie-jak-pracowac/">
+    <span class="meta">Nowszy wpis →</span>
+    <h3>Ten o tym, kto wie, jak pracować</h3>
   </a>
 </nav>
 

@@ -1,4 +1,52 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="https://tomaszzelezny.me/feed.xml" rel="self" type="application/atom+xml" /><link href="https://tomaszzelezny.me/" rel="alternate" type="text/html" /><updated>2026-12-01T21:19:02+00:00</updated><id>https://tomaszzelezny.me/feed.xml</id><title type="html">Tomasz Żelezny</title><subtitle>Organizacja to nie suma części, tylko iloczyn ich współpracy. Pomagam IT, biznesowi i produktowi pracować razem. Scrum Master i Agile Coach.</subtitle><author><name>Tomasz Żelezny</name></author><entry><title type="html">Ten o tym, co dzieje się za ładowarką</title><link href="https://tomaszzelezny.me/blog/2026-12-01-ten-o-tym-co-dzieje-sie-za-ladowarka/" rel="alternate" type="text/html" title="Ten o tym, co dzieje się za ładowarką" /><published>2026-12-01T00:00:00+00:00</published><updated>2026-12-01T00:00:00+00:00</updated><id>https://tomaszzelezny.me/blog/ten-o-tym-co-dzieje-sie-za-ladowarka</id><content type="html" xml:base="https://tomaszzelezny.me/blog/2026-12-01-ten-o-tym-co-dzieje-sie-za-ladowarka/"><![CDATA[<p>Kiedy nie zajmuję się Vattenfall InCharge, platformą do ładowania samochodów elektrycznych, szukam tematów na LinkedIna. O samym InCharge długo nie pisałem, bo co tu pisać: wszyscy wiedzą, jak działa ładowanie. Parkujesz, podłączasz i cyk.</p>
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="https://tomaszzelezny.me/feed.xml" rel="self" type="application/atom+xml" /><link href="https://tomaszzelezny.me/" rel="alternate" type="text/html" /><updated>2026-12-02T04:53:42+00:00</updated><id>https://tomaszzelezny.me/feed.xml</id><title type="html">Tomasz Żelezny</title><subtitle>Organizacja to nie suma części, tylko iloczyn ich współpracy. Pomagam IT, biznesowi i produktowi pracować razem. Scrum Master i Agile Coach.</subtitle><author><name>Tomasz Żelezny</name></author><entry><title type="html">Ten o tym, kto wie, jak pracować</title><link href="https://tomaszzelezny.me/blog/2026-12-02-ten-o-tym-kto-wie-jak-pracowac/" rel="alternate" type="text/html" title="Ten o tym, kto wie, jak pracować" /><published>2026-12-02T00:00:00+00:00</published><updated>2026-12-02T00:00:00+00:00</updated><id>https://tomaszzelezny.me/blog/ten-o-tym-kto-wie-jak-pracowac</id><content type="html" xml:base="https://tomaszzelezny.me/blog/2026-12-02-ten-o-tym-kto-wie-jak-pracowac/"><![CDATA[<p>Frederick Taylor opisał warsztat, w którym zaczynał, jednym zdaniem: halą w praktyce rządzili robotnicy („the shop was really run by the workmen, and not by the bosses”). Ten wpis opisuje, skąd brała się ta władza i co naukowe zarządzanie z nią zrobiło.</p>
+
+<p>To piąta z ośmiu części serii, która zaczęła się od pytania, <a href="/blog/2026-11-05-ten-o-tym-dlaczego-taylor-mierzyl-operacje/">dlaczego Taylor mierzył operacje</a>. Poprzednia opisywała <a href="/blog/2026-11-23-ten-o-kryzysach-i-wspolnym-interesie/">kryzysy i obietnicę wspólnego interesu</a>. Ta dotyczy socjologii.</p>
+
+<p><img src="/assets/images/taylor-wiedza.webp" alt="Kto wie, jak pracować? Jak wiedza o pracy przeszła z hali do kierownictwa w czterech krokach. 1878, Midvale: halą rządzą robotnicy, razem ustalają, jak szybko idzie każde zlecenie, i wyznaczają tempo maszyn na około jedną trzecią dobrego dnia pracy. Brygadzista wie mniej: jego wiedza i umiejętności są daleko mniejsze niż łączna wiedza robotników, którymi kieruje. 1911, naukowe zarządzanie: kierownictwo zbiera wiedzę robotników i zamienia ją w reguły, prawa i wzory, a robotnik dostaje pisemną instrukcję: co zrobić, jak to zrobić i ile czasu. 1911–1915, opór: w Watertown Arsenal formierze odchodzą od pracy po zwolnieniu kolegi, który nie dał się zmierzyć stoperem; komisja Izby Reprezentantów w 1912 roku sprzeciwia się stoperowi bez zgody robotników; w 1915 roku Kongres zakazuje finansowania pomiarów stoperem w zakładach państwowych. Wniosek: spór o stoper był sporem o to, kto zna normę." /></p>
+
+<h2 id="kto-w-midvale-wiedział-jak-pracować">Kto w Midvale wiedział, jak pracować?</h2>
+
+<p>Robotnicy. Taylor zaczął pracę w zakładach Midvale Steel w 1878 roku. W „The Principles of Scientific Management” z 1911 roku pisał, że tamtejszą halą, jak wtedy większością warsztatów w USA, rządzili robotnicy. Wspólnie i starannie zaplanowali, jak szybko ma iść każde zlecenie, i wyznaczyli tempo każdej maszyny („they had set a pace for each machine throughout the shop”). To tempo dawało około jednej trzeciej dobrego dnia pracy. Tak wyglądał w praktyce <a href="/blog/2026-11-11-ten-o-soldieringu/">soldiering</a>, z którym Taylor walczył jako brygadzista.</p>
+
+<h2 id="dlaczego-brygadzista-nie-mógł-tego-zmienić">Dlaczego brygadzista nie mógł tego zmienić?</h2>
+
+<p>Bo wiedział mniej niż jego ludzie. Taylor pisał, że robotnicy każdego fachu dostawali swoją wiedzę ustnie, z pokolenia na pokolenie, i uczyli się jej, obserwując innych. Nazywał ją głównym majątkiem każdego fachowca („the principal asset or possession of every tradesman”). Pisał też, że brygadziści i kierownicy wiedzą lepiej niż ktokolwiek, że ich własna wiedza i umiejętności są daleko mniejsze niż łączna wiedza i zręczność wszystkich robotników, którymi kierują.</p>
+
+<h2 id="co-taylor-chciał-zrobić-z-tą-wiedzą">Co Taylor chciał zrobić z tą wiedzą?</h2>
+
+<p>Przenieść ją do zarządu. Według „Principles” kierownictwo bierze na siebie zebranie całej tradycyjnej wiedzy, którą dotąd mieli robotnicy, a potem jej sklasyfikowanie, zestawienie w tabelach i zamianę w reguły, prawa i wzory. Tak miała powstać nauka o każdym elemencie pracy, która zastąpi metody „na oko”. Taylor przedstawiał to jako pomoc dla robotnika w codziennej pracy.</p>
+
+<p>Wiedza wracała na halę w nowej formie. Pracę każdego robotnika zarząd planował co najmniej dzień wcześniej, a robotnik dostawał zwykle pisemną instrukcję zadania. Zadanie określało, co zrobić, jak to zrobić i ile dokładnie czasu na to przewidziano („the exact time allowed for doing it”). Normę wyznaczało kierownictwo, a hala ją wykonywała.</p>
+
+<h2 id="kto-przychodził-wtedy-do-fabryk">Kto przychodził wtedy do fabryk?</h2>
+
+<p>Coraz częściej ludzie z drugiego końca Europy. Według oficjalnych statystyk imigracyjnych USA między 1880 a 1910 rokiem przybyło do kraju około 18 milionów imigrantów, a po 1900 roku głównie z Europy Południowej i Wschodniej. Samych Włochów w latach 1880–1909 przyjechało 2,8 miliona. Rekordowy był rok 1907, z 1,29 miliona imigrantów.</p>
+
+<p>W tym samym roku w hucie Carnegie w Homestead pracowało 3603 Słowian, 53,2 procent wszystkich zatrudnionych. Wykwalifikowanych było wśród nich tylko 2,2 procent. Margaret Byington, która badała Homestead w ramach Pittsburgh Survey, pisała, że pracowali pod kierunkiem anglojęzycznego brygadzisty, którego poleceń często nie rozumieli („whose orders they often fail to understand”).</p>
+
+<h2 id="jak-zareagowali-robotnicy">Jak zareagowali robotnicy?</h2>
+
+<p>Oporem, który doszedł aż do Kongresu. W maju 1911 roku do państwowych zakładów zbrojeniowych Watertown Arsenal przyjechał ze stoperem Dwight Merrick, wysłany przez Taylora, żeby mierzyć czas pracy. Jeden z formierzy odmówił pomiaru i został zwolniony za niesubordynację. 11 sierpnia formierze odeszli od pracy. W liście do komendanta nazwali tę metodę sprzeczną z amerykańskimi zasadami („un-American in principle”). Strajk trwał do 18 sierpnia, zwolniony wrócił do pracy, a Departament Uzbrojenia obiecał zbadać nowe metody zarządzania.</p>
+
+<p>Izba Reprezentantów powołała specjalną komisję do zbadania systemu Taylora i innych systemów zarządzania warsztatem. Przesłuchania trwały od października 1911 do lutego 1912 roku. W raporcie z 1912 roku komisja poparła standaryzację i systematyzację pracy, ale sprzeciwiła się pomiarowi stoperem bez zgody robotników. W marcu 1915 roku Kongres wpisał do ustaw o wydatkach na armię i marynarkę zakaz finansowania pomiarów stoperem i premii w zakładach państwowych.</p>
+
+<p>Robert Hoxie, profesor ekonomii politycznej z Uniwersytetu Chicagowskiego, badał w latach 1914–1915 naukowe zarządzanie dla federalnej Komisji Stosunków Przemysłowych. Spisał zarzuty związków zawodowych: system eliminuje rzemiosła wymagające kwalifikacji, wypiera wykwalifikowanych robotników i każe im konkurować z mniej wykwalifikowanymi. Jeden z zarzutów dotyczył wprost wiedzy. Naukowe zarządzanie miało zbierać i przenosić do kierownictwa całą tradycyjną wiedzę, osąd i umiejętności robotników („all the traditional knowledge, the judgment and the skill of the workers”).</p>
+
+<p>Taylor nie ukrywał tego celu. W „Shop Management” pisał, że z hali trzeba usunąć całą pracę umysłową, jaką się da, i skupić ją w dziale planowania („All possible brain work should be removed from the shop”). W Midvale tempo ustalali ci, którzy wiedzieli, jak pracować, a związki w 1915 roku sprzeciwiały się właśnie przeniesieniu tej wiedzy do kierownictwa.</p>
+
+<h2 id="bibliografia">Bibliografia</h2>
+
+<ul>
+  <li>Taylor, F. W. (1911). The Principles of Scientific Management. Harper &amp; Brothers, s. 31–32 (wiedza przekazywana ustnie i przez obserwację, wiedza tradycyjna jako majątek fachowca, wiedza brygadzistów), s. 36 (zbieranie wiedzy robotników i zamiana w reguły, prawa i wzory, nauka w miejsce metod „na oko”), s. 39 (praca planowana dzień wcześniej, zadanie z opisem, co, jak i w jakim czasie), s. 48–49 (początek pracy w Midvale w 1878 roku, halą rządzili robotnicy, tempo każdej maszyny na jedną trzecią dobrego dnia pracy).</li>
+  <li>Taylor, F. W. (1911). Shop Management. Harper &amp; Brothers, s. 98–99 (praca umysłowa przeniesiona z hali do działu planowania; pierwodruk: Transactions ASME, 1903).</li>
+  <li>U.S. Department of Homeland Security (2010). Yearbook of Immigration Statistics: 2009, tabele 1 i 2 (liczba imigrantów 1880–1910, Włosi 1880–1909, rok 1907).</li>
+  <li>Byington, M. F. (1910). Homestead: The Households of a Mill Town. Russell Sage Foundation (The Pittsburgh Survey), s. 131–137 (Słowianie w hucie Homestead w październiku 1907 roku, odsetek wykwalifikowanych, anglojęzyczny brygadzista).</li>
+  <li>Loomis, E. (2014). This Day in Labor History: August 11, 1911. Lawyers, Guns &amp; Money (strajk formierzy w Watertown Arsenal, Dwight Merrick, list do komendanta, zakończenie strajku).</li>
+  <li>Drury, H. B. (1915). Scientific Management: A History and Criticism. Columbia University, s. 20 i 27 (komisja Izby Reprezentantów na podstawie H. Res. 90, Watertown jako arsenał państwowy).</li>
+  <li>Scientific management. Wikipedia (wnioski raportu komisji z 1912 roku za American Economic Review, 1912, s. 443).</li>
+  <li>Act of March 3, 1915, ch. 83 (Naval Appropriations Act), 38 Stat. 928, s. 953; Act of March 4, 1915, ch. 143 (Army Appropriations Act), 38 Stat. 1083 (zakaz finansowania pomiarów stoperem i premii).</li>
+  <li>Hoxie, R. F. (1915). Scientific Management and Labor. D. Appleton and Company, s. 15–18 (zarzuty związków zawodowych).</li>
+</ul>]]></content><author><name>Tomasz Żelezny</name></author><category term="Zarządzanie" /><category term="Taylor" /><category term="tayloryzm" /><category term="socjologia pracy" /><category term="związki zawodowe" /><category term="historia zarządzania" /><summary type="html"><![CDATA[Kto w fabrykach czasów Taylora wiedział, jak pracować: wiedza rzemieślników, karta instrukcji z biura planowania i strajk w Watertown Arsenal w 1911 roku.]]></summary></entry><entry><title type="html">Ten o tym, co dzieje się za ładowarką</title><link href="https://tomaszzelezny.me/blog/2026-12-01-ten-o-tym-co-dzieje-sie-za-ladowarka/" rel="alternate" type="text/html" title="Ten o tym, co dzieje się za ładowarką" /><published>2026-12-01T00:00:00+00:00</published><updated>2026-12-01T00:00:00+00:00</updated><id>https://tomaszzelezny.me/blog/ten-o-tym-co-dzieje-sie-za-ladowarka</id><content type="html" xml:base="https://tomaszzelezny.me/blog/2026-12-01-ten-o-tym-co-dzieje-sie-za-ladowarka/"><![CDATA[<p>Kiedy nie zajmuję się Vattenfall InCharge, platformą do ładowania samochodów elektrycznych, szukam tematów na LinkedIna. O samym InCharge długo nie pisałem, bo co tu pisać: wszyscy wiedzą, jak działa ładowanie. Parkujesz, podłączasz i cyk.</p>
 
 <p>Za tym „cyk” stoi produkt, który łączy w sobie wszystko, co najlepsze: kilka wymagających tematów naraz.</p>
 
@@ -49,13 +97,13 @@
 <ul>
   <li>Vattenfall InCharge. (2026). eMobility Expo 2026. https://myincharge.vattenfall.com/emobility-expo/pl/</li>
   <li>Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2023/1804 z dnia 13 września 2023 r. w sprawie rozwoju infrastruktury paliw alternatywnych (AFIR). https://eur-lex.europa.eu/eli/reg/2023/1804/oj</li>
-</ul>]]></content><author><name>Tomasz Żelezny</name></author><category term="Zarządzanie produktem" /><category term="elektromobilność" /><category term="ładowanie samochodów elektrycznych" /><category term="InCharge" /><category term="Vattenfall" /><category term="produkt" /><summary type="html"><![CDATA[Ładowanie auta elektrycznego od kuchni: przetargi, sprzęt 21 marek, płatności, roaming, regulacje, 12 mln sesji rocznie i oszustwa w jednym produkcie InCharge.]]></summary></entry><entry><title type="html">Ten o tym, jak piszę, tak mnie widzą</title><link href="https://tomaszzelezny.me/blog/2026-12-01-ten-o-tym-jak-pisze-tak-mnie-widza/" rel="alternate" type="text/html" title="Ten o tym, jak piszę, tak mnie widzą" /><published>2026-12-01T00:00:00+00:00</published><updated>2026-12-01T00:00:00+00:00</updated><id>https://tomaszzelezny.me/blog/ten-o-tym-jak-pisze-tak-mnie-widza</id><content type="html" xml:base="https://tomaszzelezny.me/blog/2026-12-01-ten-o-tym-jak-pisze-tak-mnie-widza/"><![CDATA[<p>Natrafiłem na archetypy marki. To dwanaście postaci opisanych przez Mark i Pearson, od Mędrca i Buntownika po Błazna i Opiekuna. Marka osobista też ma swoją postać, a czytelnik rozpoznaje ją po tym, jak piszę. Postanowiłem sprawdzić to na sobie.</p>
+</ul>]]></content><author><name>Tomasz Żelezny</name></author><category term="Zarządzanie produktem" /><category term="elektromobilność" /><category term="ładowanie samochodów elektrycznych" /><category term="InCharge" /><category term="Vattenfall" /><category term="produkt" /><summary type="html"><![CDATA[Ładowanie auta elektrycznego od kuchni: przetargi, sprzęt 21 marek, płatności, roaming, regulacje, 12 mln sesji rocznie i oszustwa w jednym produkcie InCharge.]]></summary></entry><entry><title type="html">Ten o tym, jak piszę, tak mnie widzą</title><link href="https://tomaszzelezny.me/blog/2026-12-01-ten-o-tym-jak-pisze-tak-mnie-widza/" rel="alternate" type="text/html" title="Ten o tym, jak piszę, tak mnie widzą" /><published>2026-12-01T00:00:00+00:00</published><updated>2026-12-02T00:00:00+00:00</updated><id>https://tomaszzelezny.me/blog/ten-o-tym-jak-pisze-tak-mnie-widza</id><content type="html" xml:base="https://tomaszzelezny.me/blog/2026-12-01-ten-o-tym-jak-pisze-tak-mnie-widza/"><![CDATA[<p>Natrafiłem na archetypy marki. To dwanaście postaci opisanych przez Mark i Pearson, od Mędrca i Buntownika po Błazna i Opiekuna. Marka osobista też ma swoją postać, a czytelnik rozpoznaje ją po tym, jak piszę. Postanowiłem sprawdzić to na sobie.</p>
 
 <h2 id="jak-sprawdziłem-archetypy-na-własnych-tekstach">Jak sprawdziłem archetypy na własnych tekstach?</h2>
 
 <p>Promptem, który robi z AI redaktora marki. Redaktor rozpoznaje archetypy po sygnałach w tekście: Mędrca po wyjaśnianiu mechanizmu i odwołaniach do źródeł, Buntownika po odwracaniu obiegowych tez, Błazna po suchym humorze i absurdzie opisanym poważnym zdaniem. Claude ocenił nim 89 wpisów z bloga z ostatniego roku, od grudnia 2025 do listopada 2026. Każdy procent musiał mieć cytat z tekstu.</p>
 
-<p>Prompt:</p>
+<p>Prompt poniżej ma sygnały i cienie dla wszystkich dwunastu archetypów. Raport powstał na wcześniejszej wersji, która miała je tylko dla sześciu.</p>
 
 <figure class="prompt" data-prompt="archetypy-marki">
 <div class="prompt-head"><span class="prompt-label">Prompt: redaktor marki</span><button type="button" class="prompt-copy" aria-label="Kopiuj prompt do schowka">Kopiuj</button></div>
@@ -66,13 +114,18 @@ Jesteś redaktorem marki osobistej autora. Oceniasz jego posty i wpisy blogowe p
 Niewinny, Odkrywca, Mędrzec, Bohater, Buntownik, Czarodziej, Zwykły człowiek, Kochanek, Błazen, Opiekun, Twórca, Władca.
 
 # Sygnały do rozpoznawania
+- Niewinny: optymizm, prostota, wiara, że da się pracować dobrze i uczciwie, powrót do podstaw, happy end. Cień: naiwność, lukrowanie, pomijanie napięć i kosztów.
+- Odkrywca: ciekawość, „sprawdziłem”, „zajrzałem”, eksperyment, wchodzenie na nowy teren, otwarte pytanie bez gotowej odpowiedzi. Cień: skakanie po tematach, niedokończone wątki, nowinkarstwo.
 - Mędrzec: wyjaśnianie mechanizmu, rozróżnienia pojęć, odwołania do źródeł, modele, aforystyczne puenty. Cień: dystans, wykład, wysoki próg wejścia, brak konkretnego problemu czytelnika.
+- Bohater: wyzwanie, trudny cel, wysiłek, przezwyciężenie przeszkody, odwaga, wezwanie do działania. Cień: arogancja, kult harówki, autor jako jedyny ratownik.
 - Buntownik: hook, który odwraca obiegową tezę, krytyka dogmatu lub rytuału, nazywanie teatru. Cień: kontra dla samej kontry, wrogość, brak alternatywy.
+- Czarodziej: obietnica transformacji. Cień: obiecywanie cudów.
+- Zwykły człowiek: historia z własnej codziennej pracy, „pracowaliśmy”, „rozmawiałem kiedyś”, przyznanie się do błędu, język kolegi z zespołu. Cień: banał, rozmycie ekspertyzy, anegdota bez puenty.
+- Kochanek: przyjemność, pasja, bliskość i relacje, radość z pracy, estetyka. Cień: przesłodzenie, szukanie aprobaty, emocjonalna presja.
 - Błazen: absurdalne zestawienie, autoironia, deadpan. Cień: żart zamiast treści, wyśmiewanie ludzi, ton memiczny.
 - Opiekun: troska o ludzi, ochrona ich przed złym systemem. Cień: paternalizm, ckliwość.
-- Czarodziej: obietnica transformacji. Cień: obiecywanie cudów.
+- Twórca: budowanie własnego narzędzia, szablonu lub modelu, rzemiosło, kulisy tworzenia, „zrobiłem”, „dodałem”. Cień: perfekcjonizm, chwalenie się narzędziem bez wartości dla czytelnika, changelog zamiast treści.
 - Władca: kontrola, porządek, przewidywalność. Cień: ton nakazowy.
-
 # Zasady stylu (nie oceniaj ich jako wad archetypu, traktuj jako stałe)
 Krótkie zdania oznajmujące, bez emoji, bez pytań retorycznych z oczywistą odpowiedzią, proza zamiast punktów, mocna puenta.
 
@@ -418,30 +471,4 @@ Pisz zwięźle, jak redaktor, a nie jak recenzent szukający problemów na sił�
 
 <hr />
 
-<p>💬 <strong>Dołącz do dyskusji na LinkedIn</strong> → <a href="https://lnkd.in/p/dDpbtEdh">Komentuj i podziel się swoim podejściem</a></p>]]></content><author><name>Tomasz Żelezny</name></author><category term="Zarządzanie" /><category term="Taylor" /><category term="tayloryzm" /><category term="ekonomia" /><category term="kryzys 1893" /><category term="historia zarządzania" /><summary type="html"><![CDATA[Gospodarka czasów Taylora: panika 1873 i 1893 roku, spadające ceny i wojny cenowe, a w nich obietnica, że tańsza produkcja da większy popyt i więcej pracy.]]></summary></entry><entry><title type="html">Ten o pierwszym cytowaniu</title><link href="https://tomaszzelezny.me/blog/2026-11-20-ten-o-pierwszym-cytowaniu/" rel="alternate" type="text/html" title="Ten o pierwszym cytowaniu" /><published>2026-11-20T00:00:00+00:00</published><updated>2026-11-20T00:00:00+00:00</updated><id>https://tomaszzelezny.me/blog/ten-o-pierwszym-cytowaniu</id><content type="html" xml:base="https://tomaszzelezny.me/blog/2026-11-20-ten-o-pierwszym-cytowaniu/"><![CDATA[<p>Pierwszy raz ktoś w sieci powołał się na mój blog. 20 listopada 2026 roku Grzegorz Szeliga opublikował w iNEWS, cyfrowym tygodniku dla operatorów, tekst „Ile chcesz zarobić w przyszłym roku?”. W jednym z pierwszych akapitów linkuje do mojego wpisu o <a href="/blog/2026-11-12-ten-o-czterech-postawach-wobec-planowania/">czterech postawach wobec planowania</a>, w którym opisałem myśl Russella Ackoffa.</p>
-
-<h2 id="skąd-wiem-że-ktoś-mnie-zacytował">Skąd wiem, że ktoś mnie zacytował?</h2>
-
-<p>Ze statystyk bloga. Używam GoatCounter, który pokazuje między innymi, z jakich stron przychodzą odwiedzający. Na liście źródeł pojawił się adres inews.pl. Wszedłem na niego i dopiero wtedy zobaczyłem, w jakim kontekście ktoś użył mojego tekstu.</p>
-
-<p>Nikt mnie o tym nie uprzedzał i nie musiał. Wpis leży na otwartej stronie, więc każdy może do niego linkować. Bez statystyk pewnie długo bym się o tym nie dowiedział.</p>
-
-<h2 id="do-czego-autor-użył-wpisu">Do czego autor użył wpisu?</h2>
-
-<p>Do pytania o plan roczny w firmie. Artykuł jest skierowany do operatorów sieci i dostawców internetu. Autor pisze, że plan to sposób, w jaki firma zamienia obietnice dla rynku na wydatki pieniędzy i energii: ilu klientów potrzebuje, ile inwestycji w sieć i ile gotówki. Cztery postawy Ackoffa, czyli reaktywna, nieaktywna, preaktywna i interaktywna, służą mu do pokazania, że sposób planowania mówi o firmie więcej niż sam plan.</p>
-
-<p>Każdą postawę opisuje swoimi słowami. Reaktywna to u niego tęsknota za tym, jak było kiedyś. Nieaktywna broni obecnego stanu przed zmianą. Preaktywna przewiduje przyszłość i przygotowuje się na nią. Interaktywna projektuje przyszłość, której chce, i szuka sposobu, żeby do niej dojść.</p>
-
-<p>Wniosek zamyka powiedzeniem „Szukasz powodu, albo sposobu” i zaprasza na warsztat o przekładaniu celów biznesowych na liczby. Pomysł warsztatu wyszedł z jego rozmowy z Andrzejem Koniukiem. Spotkanie z nimi o planowaniu wyniku finansowego firmy odbędzie się 8 grudnia na 21. Wigilii Kablowej. Ostatnie zdanie artykułu brzmi: „Plan jest niczym a planowanie wszystkim”. Tę samą myśl Eisenhowera opisałem we wpisie o <a href="/blog/2026-03-10-ten-o-planie-i-planowaniu/">planie i planowaniu</a>.</p>
-
-<h2 id="co-ten-link-mówi-o-wpisie">Co ten link mówi o wpisie?</h2>
-
-<p>Mówi, że myśl Ackoffa działa też poza IT. Na blogu piszę głównie o zespołach, produktach i organizacjach, które robią oprogramowanie. Wpis trafił do branży, która kładzie kable i sprzedaje łącza, i tam też dało się go użyć. Pytanie o to, jak firma traktuje przyszłość, nie zależy od tego, co firma produkuje.</p>
-
-<h2 id="bibliografia">Bibliografia</h2>
-
-<ol>
-  <li>Szeliga, G. (2026, 20 listopada). Ile chcesz zarobić w przyszłym roku? <em>iNEWS</em>. <a href="https://inews.pl/2026/11/20/ile-chcesz-zarobic-w-przyszlym-roku/">inews.pl</a></li>
-  <li>Redakcja iNEWS (2026, 20 listopada). Ile chcesz zarobić w przyszłym roku? Porozmawiajmy o tym na 21. Wigilii Kablowej. <em>iNEWS</em>. <a href="https://inews.pl/2026/11/20/ile-chcesz-zarobic-w-przyszlym-roku-porozmawiajmy-o-tym-na-21-wigilii-kablowej/">inews.pl</a></li>
-  <li>Ackoff, R. L. (1981). <em>Creating the Corporate Future: Plan or Be Planned For</em>. John Wiley &amp; Sons.</li>
-</ol>]]></content><author><name>Tomasz Żelezny</name></author><category term="Marka osobista" /><category term="pisanie" /><category term="blog" /><category term="Russell Ackoff" /><category term="planowanie" /><summary type="html"><![CDATA[Pierwszy raz ktoś w sieci powołał się na mój blog: iNEWS przywołał wpis o czterech postawach wobec planowania Ackoffa. Skąd o tym wiem i co z tego wynika.]]></summary></entry></feed>
+<p>💬 <strong>Dołącz do dyskusji na LinkedIn</strong> → <a href="https://lnkd.in/p/dDpbtEdh">Komentuj i podziel się swoim podejściem</a></p>]]></content><author><name>Tomasz Żelezny</name></author><category term="Zarządzanie" /><category term="Taylor" /><category term="tayloryzm" /><category term="ekonomia" /><category term="kryzys 1893" /><category term="historia zarządzania" /><summary type="html"><![CDATA[Gospodarka czasów Taylora: panika 1873 i 1893 roku, spadające ceny i wojny cenowe, a w nich obietnica, że tańsza produkcja da większy popyt i więcej pracy.]]></summary></entry></feed>

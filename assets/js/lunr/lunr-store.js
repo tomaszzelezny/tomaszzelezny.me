@@ -922,4 +922,10 @@ var store = [{
         "tags": ["archetypy marki","marka osobista","pisanie","AI"],
         "url": "/blog/2026-12-01-ten-o-tym-jak-pisze-tak-mnie-widza/",
         "teaser": null
+      },{
+        "title": "Ten o tym, kto wie, jak pracować",
+        "excerpt":"Frederick Taylor opisał warsztat, w którym zaczynał, jednym zdaniem: halą w praktyce rządzili robotnicy („the shop was really run by the workmen, and not by the bosses”). Ten wpis opisuje, skąd brała się ta władza i co naukowe zarządzanie z nią zrobiło. To piąta z ośmiu części serii, która zaczęła...","categories": ["Zarządzanie"],
+        "tags": ["Taylor","tayloryzm","socjologia pracy","związki zawodowe","historia zarządzania"],
+        "url": "/blog/2026-12-02-ten-o-tym-kto-wie-jak-pracowac/",
+        "teaser": null
       }]
