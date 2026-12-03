@@ -13,6 +13,7 @@ Pracowałem z klientami z Norwegii, Wielkiej Brytanii, USA i Niemiec, z małymi 
 
 ## Wpisy
 
+- [Jak mierzyć przewidywalność cycle time](https://tomaszzelezny.me/blog/2026-12-03-ten-o-mierzeniu-przewidywalnosci/): Jak mierzyć przewidywalność dostarczania: odstęp między percentylami cycle time, stosunek 98. percentyla do mediany i co Kanban zaleca, gdy ogon jest długi.
 - [Taylor i wiedza robotników o pracy](https://tomaszzelezny.me/blog/2026-12-02-ten-o-tym-kto-wie-jak-pracowac/): Kto w fabrykach czasów Taylora wiedział, jak pracować: wiedza rzemieślników, karta instrukcji z biura planowania i strajk w Watertown Arsenal w 1911 roku.
 - [Archetypy marki sprawdzone na moich postach](https://tomaszzelezny.me/blog/2026-12-01-ten-o-tym-jak-pisze-tak-mnie-widza/): Sprawdziłem archetypy marki na 89 własnych wpisach z ostatniego roku. Pokazuję prompt do oceny, wynik (Mędrzec, Buntownik, Błazen) i co mogę z nim zrobić.
 - [Ładowanie aut elektrycznych od kuchni](https://tomaszzelezny.me/blog/2026-12-01-ten-o-tym-co-dzieje-sie-za-ladowarka/): Ładowanie auta elektrycznego od kuchni: przetargi, sprzęt 21 marek, płatności, roaming, regulacje, 12 mln sesji rocznie i oszustwa w jednym produkcie InCharge.

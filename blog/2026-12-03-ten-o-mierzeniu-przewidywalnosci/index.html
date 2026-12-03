@@ -1,0 +1,384 @@
+<!doctype html>
+<!--
+  Minimal Mistakes Jekyll Theme 4.24.0 by Michael Rose
+  Copyright 2013-2020 Michael Rose - mademistakes.com | @mmistakes
+  Free for personal and commercial use under the MIT license
+  https://github.com/mmistakes/minimal-mistakes/blob/master/LICENSE
+-->
+<html lang="pl" class="no-js">
+  <head>
+    <meta charset="utf-8">
+
+<!-- begin _includes/seo.html --><title>Jak mierzyć przewidywalność cycle time - Tomasz Żelezny</title>
+<meta name="description" content="Jak mierzyć przewidywalność dostarczania: odstęp między percentylami cycle time, stosunek 98. percentyla do mediany i co Kanban zaleca, gdy ogon jest długi.">
+
+
+  <meta name="author" content="Tomasz Żelezny">
+  
+  <meta property="article:author" content="Tomasz Żelezny">
+  
+
+
+<meta property="og:type" content="article">
+<meta property="og:locale" content="pl_PL">
+<meta property="og:site_name" content="Tomasz Żelezny">
+<meta property="og:title" content="Jak mierzyć przewidywalność cycle time">
+<meta property="og:url" content="https://tomaszzelezny.me/blog/2026-12-03-ten-o-mierzeniu-przewidywalnosci/">
+
+
+  <meta property="og:description" content="Jak mierzyć przewidywalność dostarczania: odstęp między percentylami cycle time, stosunek 98. percentyla do mediany i co Kanban zaleca, gdy ogon jest długi.">
+
+
+
+  <meta property="og:image" content="https://tomaszzelezny.me/assets/images/og/mierzenie-przewidywalnosci.jpg">
+
+
+
+
+
+  <meta property="article:published_time" content="2026-12-03T00:00:00+00:00">
+
+
+
+
+
+
+<link rel="canonical" href="https://tomaszzelezny.me/blog/2026-12-03-ten-o-mierzeniu-przewidywalnosci/">
+
+
+
+
+<script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    
+      "@type": "Person",
+      "name": "Tomasz Żelezny",
+      "url": "https://tomaszzelezny.me/",
+      "sameAs": ["https://www.linkedin.com/in/tomasz-zelezny/"]
+    
+  }
+</script>
+
+
+
+
+
+
+
+<!-- end _includes/seo.html -->
+
+
+
+  <link href="/feed.xml" type="application/atom+xml" rel="alternate" title="Tomasz Żelezny Feed">
+
+
+<!-- https://t.co/dKP3o1e -->
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<script>
+  document.documentElement.className = document.documentElement.className.replace(/\bno-js\b/g, '') + ' js ';
+</script>
+
+<!-- For all browsers -->
+<link rel="stylesheet" href="/assets/css/main.css">
+<link rel="preload" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@5/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@5/css/all.min.css"></noscript>
+
+
+
+    <!-- Favicon -->
+<link rel="icon" type="image/svg+xml" href="/assets/images/favicon.svg">
+<link rel="shortcut icon" type="image/svg+xml" href="/assets/images/favicon.svg">
+
+<!-- Design tokens: self-hosted fonts (no third-party requests) -->
+<link rel="stylesheet" href="/assets/css/fonts.css">
+
+<!-- Design tokens: CSS custom properties -->
+<link rel="stylesheet" href="/assets/css/tokens.css">
+
+<!-- Design tokens: theme overrides -->
+<link rel="stylesheet" href="/assets/css/custom.css">
+
+<!-- Komponenty podstron landingowych (.landing) -->
+<link rel="stylesheet" href="/assets/css/landing.css">
+
+<!-- Dane strukturalne (JSON-LD): Person na każdej stronie, BlogPosting we wpisach -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "@id": "https://tomaszzelezny.me/#osoba",
+  "name": "Tomasz Żelezny",
+  "url": "https://tomaszzelezny.me/",
+  "image": "https://tomaszzelezny.me/assets/images/tomasz-zelezny.jpg",
+  "description": "Organizacja to nie suma części, tylko iloczyn ich współpracy. Pomagam IT, biznesowi i produktowi pracować razem. Scrum Master i Agile Coach.",
+  "jobTitle": "Scrum Master, Agile Coach",
+  "knowsAbout": ["Scrum", "Agile", "Kanban", "Lean", "Zarządzanie produktem", "Przepływ pracy", "Prognozowanie dostaw", "Zespoły IT", "Transformacja organizacji"],
+  "sameAs": [
+    "https://www.linkedin.com/in/tomasz-zelezny/"
+  ]
+}
+</script><script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Jak mierzyć przewidywalność cycle time",
+  "description": "Jak mierzyć przewidywalność dostarczania: odstęp między percentylami cycle time, stosunek 98. percentyla do mediany i co Kanban zaleca, gdy ogon jest długi.",
+  "url": "https://tomaszzelezny.me/blog/2026-12-03-ten-o-mierzeniu-przewidywalnosci/",
+  "mainEntityOfPage": "https://tomaszzelezny.me/blog/2026-12-03-ten-o-mierzeniu-przewidywalnosci/",
+  "datePublished": "2026-12-03T00:00:00+00:00",
+  "dateModified": "2026-12-03T00:00:00+00:00",
+  "inLanguage": "pl-PL",
+  "image": "https://tomaszzelezny.me/assets/images/og/mierzenie-przewidywalnosci.jpg",
+  "author": { "@id": "https://tomaszzelezny.me/#osoba", "@type": "Person", "name": "Tomasz Żelezny", "url": "https://tomaszzelezny.me/" },
+  "publisher": { "@id": "https://tomaszzelezny.me/#osoba" },
+  "articleSection": "Zarządzanie produktem",
+  "keywords": "przewidywalność, cycle time, percentyle, Kanban, AI",
+  "wordCount": 988
+}
+</script>
+
+
+<!-- Analytics -->
+
+<script data-goatcounter="https://tomaszzelezny.goatcounter.com/count"
+        async src="https://gc.zgo.at/count.js"></script>
+
+
+<!-- Elementy .landing pojawiające się przy przewijaniu -->
+<script src="/assets/js/reveal.js" defer></script>
+
+<!-- Przycisk „Kopiuj” przy promptach (_includes/prompt.html) + zdarzenie w GoatCounter -->
+<script src="/assets/js/prompt.js" defer></script>
+
+  </head>
+
+  <body class="layout--post">
+    <nav class="skip-links">
+  <ul>
+    <li><a href="#site-nav" class="screen-reader-shortcut">Skip to primary navigation</a></li>
+    <li><a href="#main" class="screen-reader-shortcut">Skip to content</a></li>
+    <li><a href="#footer" class="screen-reader-shortcut">Skip to footer</a></li>
+  </ul>
+</nav>
+
+    <!--[if lt IE 9]>
+<div class="notice--danger align-center" style="margin: 0;">You are using an <strong>outdated</strong> browser. Please <a href="https://browsehappy.com/">upgrade your browser</a> to improve your experience.</div>
+<![endif]-->
+
+    
+
+
+<div class="masthead">
+  <div class="masthead__inner-wrap">
+    <div class="masthead__menu">
+      <nav id="site-nav" class="greedy-nav" aria-label="Primary navigation">
+        
+        <a class="site-title" href="/">
+          Tomasz Żelezny
+          
+        </a>
+        <ul class="visible-links"><li class="masthead__menu-item">
+              <a
+                href="/"
+                
+                
+              >Tomasz Żelezny</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/blog/"
+                
+                
+              >Blog</a>
+            </li><li class="masthead__menu-item masthead__menu-item--sub">
+              <details class="masthead__sub">
+                <summary>Współpraca</summary>
+                <ul>
+                  <li><a href="/mentoring/"><span class="masthead__sub-title">Mentoring</span><span class="masthead__sub-desc">Rozmowy jeden na jeden o pracy i rozwoju.</span></a></li>
+                  <li><a href="/twoj-zespol-moze-wiecej/"><span class="masthead__sub-title">Twój zespół może więcej</span><span class="masthead__sub-desc">Zespół jest zajęty, a efektów nie widać.</span></a></li>
+                  <li><a href="/inzynier-produktu/"><span class="masthead__sub-title">Inżynier produktu</span><span class="masthead__sub-desc">Od ticketu i kodu do rezultatu u klienta.</span></a></li>
+                </ul>
+              </details>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/o-mnie/"
+                
+                
+              >O mnie</a>
+            </li></ul>
+        
+        <button class="greedy-nav__toggle hidden" type="button">
+          <span class="visually-hidden">Przełącz menu</span>
+          <div class="navicon"></div>
+        </button>
+        <ul class="hidden-links hidden"></ul>
+      </nav>
+    </div>
+  </div>
+</div>
+
+<script>
+  // Menu rozwijane: kliknięcie w nagłówek nie zamyka menu pod hamburgerem (motyw chowa je po każdym kliknięciu w środku)
+  document.querySelectorAll('.masthead__sub summary').forEach(function (s) {
+    s.addEventListener('click', function (e) { e.stopPropagation(); });
+  });
+  // Menu rozwijane: zamknij po kliknięciu poza nim albo po Esc
+  document.addEventListener('click', function (e) {
+    document.querySelectorAll('.masthead__sub[open]').forEach(function (d) {
+      if (!d.contains(e.target)) d.removeAttribute('open');
+    });
+  });
+  // Menu rozwijane: na komputerze (mysz) otwiera się po najechaniu i zamyka chwilę po zjechaniu.
+  // Na telefonie i w menu pod hamburgerem działa jak dotąd, po kliknięciu.
+  if (window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
+    document.querySelectorAll('.masthead__sub').forEach(function (d) {
+      var timer, hovered = false;
+      var desktop = function () { return d.closest('.visible-links'); };
+      d.addEventListener('mouseenter', function () {
+        if (!desktop()) return;
+        clearTimeout(timer);
+        if (!d.open) { d.open = true; hovered = true; }
+      });
+      d.addEventListener('mouseleave', function () {
+        if (!desktop()) return;
+        timer = setTimeout(function () { d.removeAttribute('open'); hovered = false; }, 200);
+      });
+      // Kliknięcie w nagłówek tuż po otwarciu najechaniem nie zamyka menu
+      d.querySelector('summary').addEventListener('click', function (e) {
+        if (desktop() && hovered) { e.preventDefault(); hovered = false; }
+      });
+    });
+  }
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape') document.querySelectorAll('.masthead__sub[open]').forEach(function (d) { d.removeAttribute('open'); });
+  });
+</script>
+
+
+    <div class="initial-content">
+      <div class="landing">
+<div class="wrap">
+  <article class="post-page h-entry">
+    <header class="post-head">
+      <p class="post-kicker">
+        <span><time class="dt-published" datetime="2026-12-03T00:00:00+00:00">03.12.2026</time> · 7 min czytania</span></p>
+      <h1 class="p-name">Ten o mierzeniu <em>przewidywalności</em></h1><p class="lead p-summary">Jak mierzyć przewidywalność dostarczania: odstęp między percentylami cycle time, stosunek 98. percentyla do mediany i co Kanban zaleca, gdy ogon jest długi.</p>
+    </header>
+    <div class="prose e-content">
+      <p>Mediana cycle time spadła, wykres na przegląd kwartalny wygląda dobrze, a klient czeka dłużej niż rok temu. Mediana nie widzi ogona rozkładu, a to w nim leży przewidywalność.</p>
+
+<p><img src="/assets/images/mierzenie-przewidywalnosci.webp" alt="Przewidywalność mierzysz ogonem. Dwa zespoły z tą samą medianą cycle time 12 dni i tą samą obietnicą 85% w 40 dni. Zespół A: 95. percentyl 55 dni, 98. percentyl 65, stosunek 98. percentyla do mediany 5,4, cienki ogon. Zespół B: 95. percentyl 150 dni, 98. percentyl 200, stosunek 16,7, gruby ogon. Granica 5,6 według Kanban Maturity Model. Co zaleca literatura: ogranicz WIP, odblokowuj zablokowaną pracę, pilnuj wieku pracy wobec obietnicy, najpierw przytnij ogon, potem prognozuj." /></p>
+
+<p>Dwa zespoły mają tę samą medianę cycle time: 12 dni. Mają też ten sam 85. percentyl, 40 dni, więc mogą złożyć tę samą obietnicę: „w 85% przypadków skończymy w 40 dni”. Różnią się tym, co dzieje się dalej. W pierwszym zespole 95. percentyl wynosi 55 dni, a 98. percentyl 65. W drugim 95. percentyl to 150 dni, a 98. aż 200.</p>
+
+<h2 id="jak-literatura-mierzy-przewidywalność">Jak literatura mierzy przewidywalność?</h2>
+
+<p>Odstępem między percentylami cycle time. Daniel Vacanti rysuje na wykresie punktowym cycle time trzy linie: 50., 85. i 95. percentyl. Nave opisuje ten wykres wprost: im szerszy odstęp między liniami percentyli, tym mniej przewidywalny system. Duża różnica między 50. a 95. percentylem oznacza, że część pracy przechodzi szybko, a część trwa dużo dłużej.</p>
+
+<p>Kanban Maturity Model, rozwijany przez Kanban University, ujmuje to jedną liczbą. Dzieli 98. percentyl przez medianę i stawia granicę przy 5,6. Rozkład o niższym stosunku ma cienki ogon: dobrą przewidywalność i krótkie opóźnienia. Rozkład o wyższym ma gruby ogon: słabą przewidywalność i duże skutki długich opóźnień. W przykładzie pierwszy zespół ma 65 do 12, czyli około 5,4. Drugi ma 200 do 12, czyli prawie 17.</p>
+
+<h2 id="po-co-mierzyć-ogon-skoro-obietnica-stoi-na-85-percentylu">Po co mierzyć ogon, skoro obietnica stoi na 85. percentylu?</h2>
+
+<p>Bo ogon decyduje o tym, ile kosztuje obietnica, która nie wyszła. Kanban Guide nazywa obietnicę zespołu Service Level Expectation i podaje przykład „85% w ciągu 8 dni”. Wylicza się ją z historii cycle time. Przy 85% mniej więcej co siódmy element skończy się później, a długość ogona mówi, o ile później. W pierwszym zespole spóźniona praca kończy się zwykle w ciągu kolejnych dwóch tygodni. W drugim może czekać jeszcze kilka miesięcy.</p>
+
+<p>Sam trafiłem w taki ogon, kiedy <a href="/blog/2026-06-18-ten-o-paczce-w-ogonie-rozkladu/">moja paczka</a>, wysłana z 98-procentową szansą na doręczenie następnego dnia, utknęła w paczkomacie, w którym ją nadałem. Procent dostaw na czas mówił o zbiorowości, a o moim kłopocie zdecydowała długość ogona. Anna Radzikowska ujmuje to krótko na blogu szkoły Davida J. Andersona: ryzyko jest zawsze w ogonie.</p>
+
+<p>Gruby ogon psuje też same prognozy. Według Radzikowskiej przy cienkim ogonie wystarcza do 100 pomiarów, a przy grubym średnia zaczyna coś znaczyć dopiero przy 2–10 tysiącach. Zespół, który zamyka 40 elementów na kwartał, zbierze 2000 pomiarów w dwanaście i pół roku. Średnia z jego danych zacznie więc coś znaczyć mniej więcej wtedy, gdy nikt nie będzie pamiętał, czego dotyczyła.</p>
+
+<h2 id="co-literatura-zaleca-gdy-ogon-jest-długi">Co literatura zaleca, gdy ogon jest długi?</h2>
+
+<p>Najpierw przyciąć ogon, a dopiero potem prognozować. Tak brzmi główna rada Radzikowskiej. Kanban Guide opisuje, jak to robić na co dzień, w praktyce aktywnego zarządzania pracą w toku: ograniczać WIP, unikać kolejek, pilnować wieku elementów względem Service Level Expectation i odblokowywać zablokowaną pracę.</p>
+
+<p>Za elementem w ogonie często stoi ktoś, kto czeka na decyzję, na inny zespół albo na środowisko testowe, a na przeglądzie tłumaczy się z opóźnienia, na które nie miał wpływu. Pilnowanie wieku pracy chroni też jego.</p>
+
+<p>Najwięcej daje wiek pracy w toku, bo ogon powstaje z elementów, które jeszcze się nie skończyły. Kanban Guide definiuje Work Item Age jako czas od rozpoczęcia niedokończonego elementu. Element, który zbliża się do granicy obietnicy, jest sygnałem do działania. Vacanti proponuje wtedy pracę w parze albo całym zespołem nad jednym elementem i dzielenie pracy na mniejsze kawałki. Nave radzi to samo od strony wykresu: gdy linie percentyli idą w górę, przejrzeć pracę w toku i wprowadzić limity WIP, a elementy, które przekroczyły ustalony percentyl, ustawić z góry jako pierwsze do wspólnej pracy.</p>
+
+<p>Część ogona zostanie, bo niektóre opóźnienia są poza wpływem zespołu. Na taką sytuację Radzikowska radzi plany awaryjne i mechanizmy „stop-loss”, ustalone, zanim opóźnienie się wydarzy.</p>
+
+<h2 id="co-ma-do-tego-ai-i-raport-dora">Co ma do tego AI i raport DORA?</h2>
+
+<p>DORA widzi w swoich danych, że wraz z wykorzystaniem AI spada stabilność dostarczania. W raporcie z 2024 roku wzrost wykorzystania AI o 25% szedł w parze z szacowanym spadkiem stabilności dostarczania o 7,2% i przepustowości o 1,5%. W raporcie z 2025 roku, opartym na odpowiedziach prawie 5000 osób, związek AI z przepustowością jest już dodatni, a z niestabilnością dalej niekorzystny. Autorzy piszą, że AI wzmacnia to, co już jest w zespole, zarówno mocne strony, jak i problemy. Już w 2024 roku przypominali o podstawach: małych porcjach pracy i solidnym testowaniu.</p>
+
+<p>DORA mierzy stabilność wdrożeń, czyli awarie po zmianach i pracę naprawczą, więc jej liczb nie da się wprost przełożyć na cycle time. Pokazuje jednak wzór, który widać też w percentylach: tempo może rosnąć razem z rozrzutem. We wpisie o <a href="/blog/2026-09-25-szybkosc-robi-wrazenie-przewidywalnosc-buduje/">przewidywalności, która buduje zaufanie</a>, mediana spadała, a 85. percentyl rósł. Jeśli zespół z AI przyspiesza, mediana to pokaże. Stosunek 98. percentyla do mediany pokaże, czy przy okazji nie urósł ogon.</p>
+
+<h2 id="jak-zacząć-we-własnym-zespole">Jak zacząć we własnym zespole?</h2>
+
+<p>Od danych, które są już w narzędziu do zadań. Weź zamknięte elementy jednego typu, na przykład User Story, i podziel je na okresy według daty zamknięcia. Dla każdego okresu policz medianę oraz 85., 95. i 98. percentyl, a potem stosunek 98. percentyla do mediany. Wynik powyżej 5,6 oznacza według Kanban Maturity Model gruby ogon. Wtedy wróć do rady Radzikowskiej: zajmij się najpierw ogonem.</p>
+
+<p>Z 85. percentyla zrób obietnicę i pokaż ją na tablicy. Codziennie sprawdzaj wiek pracy w toku względem tej obietnicy. Element, który do niej dochodzi, dostaje pomoc całego zespołu, zanim <a href="/blog/2026-03-24-na-kiedy-to-bedzie/">dołączy do ogona</a> i wydłuży kolejną prognozę. Na start wystarczy jeden ruch: weźcie najstarszy element z tablicy i doprowadźcie go do końca, zanim ktokolwiek weźmie nowy.</p>
+
+<h2 id="bibliografia">Bibliografia</h2>
+
+<ol>
+  <li>Vacanti, D. S. (2015). <em>Actionable Agile Metrics for Predictability: An Introduction</em>. ActionableAgile Press.</li>
+  <li>Coleman, J., Vacanti, D. i in. (2020). <em>The Kanban Guide</em>, wersja 2020.7. <a href="https://kanbanguides.org/the-kanban-guide/2020.7">kanbanguides.org</a></li>
+  <li>Vacanti, D. (2024). <em>The Kanban Pocket Guide: Chapter 3, Actively Managing Items in a Workflow</em>. <a href="https://prokanban.org/blog/the-kanban-pocket-guide-chapter-3-actively-managing-items-in-a-workflow">prokanban.org</a></li>
+  <li>Kanban University. <em>Understanding Lead Time</em>. Kanban Maturity Model. <a href="https://djaa.com/wp-content/uploads/2021/01/Understanding-Lead-Time.pdf">djaa.com</a></li>
+  <li>Radzikowska, A. (2022). <em>Trim the Tail! Understanding Lead Time Distribution with Kanban</em>. <a href="https://djaa.com/trim-the-tail/">djaa.com</a></li>
+  <li>Nave. <em>Cycle Time Scatterplot</em>. <a href="https://getnave.com/cycle-time-scatterplot">getnave.com</a></li>
+  <li>DORA (2024). <em>Accelerate State of DevOps Report 2024</em>. Google Cloud. <a href="https://cloud.google.com/blog/products/devops-sre/announcing-the-2024-dora-report">Podsumowanie</a></li>
+  <li>DORA (2025). <em>State of AI-assisted Software Development</em>. Google Cloud. <a href="https://cloud.google.com/blog/products/ai-machine-learning/announcing-the-2025-dora-report">Podsumowanie</a></li>
+</ol>
+
+    </div>
+    
+<ul class="post-tags" aria-label="Tagi"><li>przewidywalność</li><li>cycle time</li><li>percentyle</li><li>Kanban</li><li>AI</li>
+</ul>
+<nav class="post-nav" aria-label="Sąsiednie wpisy">
+  <a class="post" href="/blog/2026-12-02-ten-o-tym-kto-wie-jak-pracowac/">
+    <span class="meta">← Starszy wpis</span>
+    <h3>Ten o tym, kto wie, jak pracować</h3>
+  </a>
+</nav>
+
+<section class="post-author">
+  <div class="about">
+    <img class="avatar" src="/assets/images/tomasz-zelezny-240.jpg" alt="" width="120" height="120">
+    <div>
+      <h2>Tomasz Żelezny</h2>
+      <p class="role">Scrum Master · Agile Coach</p>
+      <p>Pomagam zespołom robić mniej rzeczy naraz i kończyć więcej. Piszę o przepływie pracy, decyzjach i o tym, gdzie znika wysiłek zespołów.</p>
+      <p><a href="/o-mnie/">Więcej o mnie</a></p>
+    </div>
+  </div>
+  <div class="inline-cta">
+    <p>Twój zespół może więcej niż dowozi.</p>
+    <a class="btn btn-primary" href="/twoj-zespol-moze-wiecej/">Zobacz, jak pomagam</a>
+  </div>
+</section>
+
+  </article>
+</div>
+</div>
+
+    </div>
+
+    
+
+    <div id="footer" class="page__footer">
+      <footer>
+        <!-- start custom footer snippets -->
+
+<!-- end custom footer snippets -->
+        
+
+<div class="page__footer-copyright">&copy; 2026 Tomasz Żelezny. Powstało dzięki <a href="https://jekyllrb.com" rel="nofollow">Jekyll</a> &amp; <a href="https://mademistakes.com/work/minimal-mistakes-jekyll-theme/" rel="nofollow">Minimal Mistakes</a>.</div>
+
+      </footer>
+    </div>
+
+    
+  <script src="/assets/js/main.min.js"></script>
+
+
+
+
+
+
+
+
+
+
+  </body>
+</html>

@@ -928,4 +928,10 @@ var store = [{
         "tags": ["Taylor","tayloryzm","socjologia pracy","związki zawodowe","historia zarządzania"],
         "url": "/blog/2026-12-02-ten-o-tym-kto-wie-jak-pracowac/",
         "teaser": null
+      },{
+        "title": "Ten o mierzeniu przewidywalności",
+        "excerpt":"Mediana cycle time spadła, wykres na przegląd kwartalny wygląda dobrze, a klient czeka dłużej niż rok temu. Mediana nie widzi ogona rozkładu, a to w nim leży przewidywalność. Dwa zespoły mają tę samą medianę cycle time: 12 dni. Mają też ten sam 85. percentyl, 40 dni, więc mogą złożyć tę...","categories": ["Zarządzanie produktem"],
+        "tags": ["przewidywalność","cycle time","percentyle","Kanban","AI"],
+        "url": "/blog/2026-12-03-ten-o-mierzeniu-przewidywalnosci/",
+        "teaser": null
       }]
