@@ -13,6 +13,7 @@ Pracowałem z klientami z Norwegii, Wielkiej Brytanii, USA i Niemiec, z małymi 
 
 ## Wpisy
 
+- [Jaki problem rozwiązują specjalizacje?](https://tomaszzelezny.me/blog/2026-12-04-ten-o-wczorajszych-rozwiazaniach/): Jaki problem rozwiązują specjalizacje? Powstały jako odpowiedź na nadmiar wiedzy po wynalezieniu druku. Czy w czasach AI ten problem dalej istnieje?
 - [Jak mierzyć przewidywalność cycle time](https://tomaszzelezny.me/blog/2026-12-03-ten-o-mierzeniu-przewidywalnosci/): Jak mierzyć przewidywalność dostarczania: odstęp między percentylami cycle time, stosunek 98. percentyla do mediany i co Kanban zaleca, gdy ogon jest długi.
 - [Taylor i wiedza robotników o pracy](https://tomaszzelezny.me/blog/2026-12-02-ten-o-tym-kto-wie-jak-pracowac/): Kto w fabrykach czasów Taylora wiedział, jak pracować: wiedza rzemieślników, karta instrukcji z biura planowania i strajk w Watertown Arsenal w 1911 roku.
 - [Archetypy marki sprawdzone na moich postach](https://tomaszzelezny.me/blog/2026-12-01-ten-o-tym-jak-pisze-tak-mnie-widza/): Sprawdziłem archetypy marki na 89 własnych wpisach z ostatniego roku. Pokazuję prompt do oceny, wynik (Mędrzec, Buntownik, Błazen) i co mogę z nim zrobić.
@@ -163,6 +164,7 @@ Pracowałem z klientami z Norwegii, Wielkiej Brytanii, USA i Niemiec, z małymi 
 - [Żargon ekspertów: pętla bańki językowej](https://tomaszzelezny.me/blog/2025-04-17-ten-o-bance-jezykowej/): Dlaczego żargon ekspertów sam się wzmacnia? Pętle, w których rozmowy w zamkniętej grupie, tożsamość i izolacja tworzą bańkę językową, i jak ją przerwać.
 - [Test Coopera a Sprint w Scrumie](https://tomaszzelezny.me/blog/2025-04-10-ten-o-tescie-coopera/): Test Coopera to 12 minut biegu, które pokazują kondycję. Co ma wspólnego ze Sprintem w Scrumie i dlaczego w obu liczy się tempo, które da się utrzymać.
 - [Oprogramowanie nigdy nie jest skończone](https://tomaszzelezny.me/blog/2025-04-01-ten-o-oprogramowaniu-ktore-nigdy/): Dlaczego oprogramowanie nigdy nie jest skończone: system IT jako zasób, który musi ewoluować razem z potrzebami użytkowników i strategią firmy.
+- [Mentoring w ScrumDzielni: trzecia edycja](https://tomaszzelezny.me/blog/2025-03-25-ten-o-trzecim-razie-w-roli-mentora/): Trzeci raz w roli mentora w programie ScrumDzielnia: product management, rola Product Ownera, facylitacja spotkań i Liberating Structures w praktyce.
 - [Lean i Agile: sztuka niewykonywania pracy](https://tomaszzelezny.me/blog/2025-03-19-ten-o-niewykonanej-pracy/): Zasada prostoty z Manifestu Agile, czyli sztuka niewykonywania pracy. Jak Lean i eliminacja marnotrawstwa (muda) przyspieszają zwinne zespoły.
 - [Czym jest wartość w IT i jak ją nazywać](https://tomaszzelezny.me/blog/2025-03-12-ten-o-wartosci-jak-kot/): Czym jest wartość w IT? Dlaczego „value” bywa pustym hasłem i jak nazywać ją konkretnie: przychód, retencja, koszty, mniej błędów, lepsze doświadczenie.
 - [Myślenie zerojedynkowe w decyzjach w IT](https://tomaszzelezny.me/blog/2025-03-03-ten-o-zerojedynkowym-mysleniu/): Myślenie zerojedynkowe w decyzjach technologicznych: dlaczego wybór między dwiema skrajnościami pomija rozwiązania pośrednie i wydłuża decyzje.

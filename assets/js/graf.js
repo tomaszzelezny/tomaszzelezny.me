@@ -13,9 +13,9 @@
   var NS = 'http://www.w3.org/2000/svg';
   /* Na telefonie (do 700 px) graf ma osobny, pionowy układ: tematy w siatce 3 × 3, mniejsze kropki z większym polem do dotknięcia */
   var mobile = window.matchMedia('(max-width: 700px)').matches;
-  var W = mobile ? 400 : 1120, H = mobile ? 460 : 560;
-  var SHORT = { flow: 'Przepływ', prog: 'Prognozy', agile: 'Agile', prod: 'Produkt', team: 'Zespół', org: 'Organizacja', lean: 'Lean', risk: 'Bezpieczeństwo', me: 'Pisanie', inne: 'Inne' };
-  if (mobile) { svg.setAttribute('viewBox', '0 0 ' + W + ' ' + H); box.classList.add('mobile'); }
+  var W = mobile ? 400 : 1120, H = 560;
+  var SHORT = { flow: 'Przepływ', prog: 'Prognozy', agile: 'Agile', prod: 'Produkt', team: 'Zespół', org: 'Organizacja', lean: 'Lean', risk: 'Bezpieczeństwo', me: 'Pisanie', ai: 'AI', inne: 'Inne' };
+  if (mobile) box.classList.add('mobile');
 
   var norm = function (s) {
     return String(s || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/ł/g, 'l');
@@ -67,16 +67,21 @@
     /* Układ: tematy na elipsie, w środku prosta symulacja sił (odpychanie, sprężyny linków, przyciąganie do tematu) */
     var keys = Object.keys(T).filter(function (k) { return P.some(function (p) { return p.c === k; }); });
     var C = {};
+    /* Na telefonie siatka 3 kolumn, wysokość rośnie z liczbą rzędów tematów */
+    if (mobile) { H = 160 + (Math.ceil(keys.length / 3) - 1) * 150; svg.setAttribute('viewBox', '0 0 ' + W + ' ' + H); }
     keys.forEach(function (k, i) {
-      if (mobile) { C[k] = { x: 68 + (i % 3) * 132, y: 85 + Math.floor(i / 3) * 150 }; return; }
+      /* Niepełny ostatni rząd siatki na telefonie jest wyśrodkowany */
+      if (mobile) { var row = Math.floor(i / 3), inRow = Math.min(3, keys.length - row * 3); C[k] = { x: 68 + ((i % 3) + (3 - inRow) / 2) * 132, y: 85 + row * 150 }; return; }
       var a = -Math.PI / 2 + i * 2 * Math.PI / keys.length;
       C[k] = { x: W / 2 + Math.cos(a) * 380, y: H / 2 + 12 + Math.sin(a) * 190 };
     });
     var REP = mobile ? 70 : 90, CUT = mobile ? 10000 : 22500, PULL = mobile ? .012 : .012, SPREAD = mobile ? 30 : 60;
     var seed = 7, rnd = function () { seed = (seed * 16807) % 2147483647; return seed / 2147483647; };
+    /* Wpis stoi przy pierwszym temacie; drugi temat („c2” w danych) widać tylko jako obwódkę, żeby środek grafu nie był zatłoczony */
+    P.forEach(function (p) { p.home = C[p.c]; });
     P.forEach(function (p) {
       p.r = mobile ? 3 + Math.sqrt(p.in) * 1.9 : 4 + Math.sqrt(p.in) * 3.2;
-      p.x = C[p.c].x + (rnd() - .5) * SPREAD; p.y = C[p.c].y + (rnd() - .5) * SPREAD; p.vx = 0; p.vy = 0;
+      p.x = p.home.x + (rnd() - .5) * SPREAD; p.y = p.home.y + (rnd() - .5) * SPREAD; p.vx = 0; p.vy = 0;
     });
     for (var it = 0; it < 300; it++) {
       var alpha = 1 - it / 300;
@@ -89,7 +94,7 @@
           if (d < min) f += (min - d) / d * .5;
           a.vx -= dx * f * alpha; a.vy -= dy * f * alpha; b.vx += dx * f * alpha; b.vy += dy * f * alpha;
         }
-        a.vx += (C[a.c].x - a.x) * PULL; a.vy += (C[a.c].y - a.y) * PULL;
+        a.vx += (a.home.x - a.x) * PULL; a.vy += (a.home.y - a.y) * PULL;
       }
       E.forEach(function (e) {
         var dx = e[1].x - e[0].x, dy = e[1].y - e[0].y;
@@ -111,6 +116,8 @@
     });
     P.forEach(function (p) {
       var a = el('a', { href: p.u, 'aria-label': p.t, 'class': 't-' + p.c });
+      /* Drugi temat: obwódka wokół kropki w jego kolorze */
+      if (p.c2 && T[p.c2]) a.appendChild(el('circle', { cx: p.x.toFixed(1), cy: p.y.toFixed(1), r: (p.r + (mobile ? 2 : 3)).toFixed(1), 'class': 'ring t-' + p.c2 }));
       a.appendChild(el('circle', { cx: p.x.toFixed(1), cy: p.y.toFixed(1), r: p.r.toFixed(1) }));
       var t = el('title', {}); t.textContent = p.t; a.appendChild(t);
       a.addEventListener('click', function (e) { e.preventDefault(); select(p.id); });
@@ -121,7 +128,9 @@
     keys.forEach(function (k) {
       var ns = P.filter(function (p) { return p.c === k; });
       var x = ns.reduce(function (s, p) { return s + p.x; }, 0) / ns.length;
-      var y = Math.min.apply(null, ns.map(function (p) { return p.y - p.r; })) - (mobile ? 8 : 12);
+      /* Nazwa nad zwartą częścią tematu: wpisy odciągnięte linkami daleko od środka nie przesuwają jej na inny temat */
+      var cy = ns.reduce(function (s, p) { return s + p.y; }, 0) / ns.length, near = ns.filter(function (p) { return Math.hypot(p.x - x, p.y - cy) < (mobile ? 70 : 110); });
+      var y = Math.min.apply(null, (near.length ? near : ns).map(function (p) { return p.y - p.r; })) - (mobile ? 8 : 12);
       var t = el('text', { x: x.toFixed(0), y: Math.max(16, y).toFixed(0), 'text-anchor': 'middle', 'class': 't-' + k });
       t.textContent = mobile ? (SHORT[k] || T[k]) : T[k]; gL.appendChild(t);
     });
@@ -147,7 +156,8 @@
       var rel = [], seenRel = {};
       p.l.concat(p.ins).forEach(function (l) { if (byId[l] && !seenRel[l]) { seenRel[l] = 1; rel.push(l); } });
       rel.sort(function (x, y) { return byId[y].d.localeCompare(byId[x].d); });
-      panel.innerHTML = '<span class="meta t-' + esc(p.c) + '">' + esc(T[p.c]) + '</span><h3>' + esc(p.t) + '</h3><time>' + fmt(p.d) + '</time><p>' + esc(p.e) + '</p>' +
+      var tag = function (k) { return '<span class="meta t-' + esc(k) + '">' + esc(T[k]) + '</span>'; };
+      panel.innerHTML = tag(p.c) + (p.c2 && T[p.c2] ? ' <span class="meta-sep">·</span> ' + tag(p.c2) : '') + '<h3>' + esc(p.t) + '</h3><time>' + fmt(p.d) + '</time><p>' + esc(p.e) + '</p>' +
         '<a class="open" href="' + esc(p.u) + '" data-id="' + esc(p.id) + '">Otwórz wpis →</a>' +
         '<h4>Powiązane (' + rel.length + ')</h4>' + (rel.length ? '<ul>' + rel.map(item).join('') + '</ul>' : '<p>Ten wpis nie ma jeszcze powiązanych wpisów.</p>');
     }

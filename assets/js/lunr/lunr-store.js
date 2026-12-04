@@ -35,6 +35,12 @@ var store = [{
         "url": "/blog/2025-03-19-ten-o-niewykonanej-pracy/",
         "teaser": null
       },{
+        "title": "Ten o trzecim razie w roli mentora",
+        "excerpt":"To już 3. raz, kiedy miałem przyjemność sprawdzić się w roli mentora, a wszystko dzięki inicjatywie ScrumDzielnia. Mentoring to świetna okazja do sprawdzenia siebie i swojej wiedzy, czasem w zupełnie innym kontekście, i wyjścia naprzeciw syndromowi oszusta. W tym roku razem z niezwykle dociekliwą i doświadczoną mentee poruszaliśmy tematy związane...","categories": ["Pisanie"],
+        "tags": ["mentoring","ScrumDzielnia","facylitacja","Liberating Structures"],
+        "url": "/blog/2025-03-25-ten-o-trzecim-razie-w-roli-mentora/",
+        "teaser": null
+      },{
         "title": "Ten o oprogramowaniu, które nigdy nie jest skończone",
         "excerpt":"Współczesny biznes wymaga elastyczności i zdolności szybkiego dostosowania się do zmian. Oprogramowanie to kluczowy zasób wspierający cele firmy – narzędzie, które powinno budować przewagę konkurencyjną. Aby spełniało tę rolę, jego rozwój musi nadążać za potrzebami użytkowników i strategią biznesową. Systemy IT rzadko są czymś skończonym – powinny pozostać otwarte na...","categories": ["Zarządzanie produktem"],
         "tags": ["oprogramowanie","rozwój produktu","zwinność"],
@@ -933,5 +939,11 @@ var store = [{
         "excerpt":"Mediana cycle time spadła, wykres na przegląd kwartalny wygląda dobrze, a klient czeka dłużej niż rok temu. Mediana nie widzi ogona rozkładu, a to w nim leży przewidywalność. Dwa zespoły mają tę samą medianę cycle time: 12 dni. Mają też ten sam 85. percentyl, 40 dni, więc mogą złożyć tę...","categories": ["Zarządzanie produktem"],
         "tags": ["przewidywalność","cycle time","percentyle","Kanban","AI"],
         "url": "/blog/2026-12-03-ten-o-mierzeniu-przewidywalnosci/",
+        "teaser": null
+      },{
+        "title": "Ten o wczorajszych rozwiązaniach",
+        "excerpt":"Zastanawialiście się kiedyś, jaki problem rozwiązują specjalizacje? W IT to analityk, projektant, frontend, backend i tester, a w innych działach księgowy, prawnik, handlowiec czy specjalista od zakupów. Każdy zna swoją dziedzinę lepiej niż reszta firmy. Przyzwyczailiśmy się do tego tak bardzo, że rzadko pytamy, skąd ten podział się wziął i...","categories": ["Zarządzanie produktem"],
+        "tags": ["inżynier produktu","developer","specjalizacja","myślenie systemowe","AI"],
+        "url": "/blog/2026-12-04-ten-o-wczorajszych-rozwiazaniach/",
         "teaser": null
       }]

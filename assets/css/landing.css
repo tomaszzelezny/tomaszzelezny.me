@@ -274,6 +274,7 @@
 .landing .t-flow { --c: #c2400c; } .landing .t-prog { --c: #2f5d8a; } .landing .t-prod { --c: #0f766e; }
 .landing .t-agile { --c: #8b3a8f; } .landing .t-lean { --c: #5f7313; } .landing .t-org { --c: #1e2a3a; }
 .landing .t-team { --c: #a16207; } .landing .t-risk { --c: #9f1239; } .landing .t-me { --c: #78716c; } .landing .t-inne { --c: #a8a29e; }
+.landing .t-ai { --c: #4f46e5; }
 .landing .graf-legenda { list-style: none; margin: 0 0 14px; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
 .landing .graf-legenda li { display: inline-flex; align-items: center; gap: 7px; margin: 0; border: 1px solid var(--line); padding: 5px 10px; font: 500 13px var(--body); }
 .landing .graf-legenda small { color: var(--muted); font-size: 12px; }
@@ -311,7 +312,7 @@
 .landing .graf-panel p + .open { margin-top: 0; }
 .landing .graf.selecting .nodes a circle { opacity: .14; }
 .landing .graf.selecting .nodes a.nb circle { opacity: 1; }
-.landing .graf.selecting .nodes a.sel circle { stroke: var(--ink); stroke-width: 3; }
+.landing .graf.selecting .nodes a.sel circle:not(.ring) { stroke: var(--ink); stroke-width: 3; }
 .landing .graf.selecting .edges line { stroke-opacity: .05; }
 .landing .graf.selecting .edges line.on { stroke: var(--accent); stroke-opacity: .8; stroke-width: 1.5; }
 @media (max-width: 1000px) {
@@ -321,7 +322,7 @@
 .landing .graf svg { display: block; width: 100%; height: 100%; min-height: 0; }
 .landing .graf .edges line { stroke: var(--muted); stroke-opacity: .28; stroke-width: 1; }
 .landing .graf .nodes circle { fill: var(--c, var(--block)); stroke: var(--bg); stroke-width: 1.5; transition: fill .15s, opacity .15s; }
-.landing .graf .nodes a:hover circle, .landing .graf .nodes a:focus-visible circle { stroke: var(--ink); stroke-width: 3; }
+.landing .graf .nodes a:hover circle:not(.ring), .landing .graf .nodes a:focus-visible circle:not(.ring) { stroke: var(--ink); stroke-width: 3; }
 .landing .graf .nodes a:focus-visible { outline: none; }
 .landing .graf .topics text { font: 700 12px var(--mono); text-transform: uppercase; letter-spacing: .08em; fill: var(--c, var(--ink)); paint-order: stroke; stroke: var(--bg); stroke-width: 5px; stroke-linejoin: round; pointer-events: none; }
 .landing .graf.searching .nodes a circle { opacity: .14; }
@@ -331,9 +332,12 @@
 /* Najechanie myszą (graf.js: hover): połączenia kropki albo wpisu z panelu, ma pierwszeństwo przed wyborem i szukaniem */
 .landing .graf.hovering .nodes a:not(.hn) circle { opacity: .14; }
 .landing .graf.hovering .nodes a.hn circle { opacity: 1; }
-.landing .graf.hovering .nodes a.hsel circle { stroke: var(--ink); stroke-width: 3; }
+.landing .graf.hovering .nodes a.hsel circle:not(.ring) { stroke: var(--ink); stroke-width: 3; }
 .landing .graf.hovering .edges line:not(.hon) { stroke: var(--muted); stroke-opacity: .05; stroke-width: 1; }
 .landing .graf.hovering .edges line.hon { stroke: var(--accent); stroke-opacity: .85; stroke-width: 2; }
+/* Drugi temat wpisu (_data/tematy.yml, „drugi”): obwódka w kolorze tego tematu */
+.landing .graf .nodes circle.ring { fill: none; stroke: var(--c); stroke-width: 2; pointer-events: none; }
+.landing .graf-panel .meta-sep { color: var(--muted); font-size: 11px; }
 .landing .graf-hint { margin: 0; padding: 10px 14px; border-top: 1px solid var(--line); font: 400 13px var(--body); color: var(--muted); }
 /* Telefon: pionowy układ grafu (graf.js liczy go osobno), panel pod grafem, bez legendy (nazwy tematów są na grafie) */
 .landing .graf-toggle { display: none; }
