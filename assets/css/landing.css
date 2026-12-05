@@ -354,3 +354,8 @@
 @media (prefers-reduced-motion: reduce) {
   .landing .graf .nodes circle { transition: none; }
 }
+
+/* ================================================
+   Strona 404 (docs/404.html)
+   ================================================ */
+.landing .error-head .ctas { margin-top: 28px; }
