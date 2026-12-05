@@ -127,8 +127,14 @@
 <!-- Elementy .landing pojawiające się przy przewijaniu -->
 <script src="/assets/js/reveal.js" defer></script>
 
+<!-- Kliknięcia w linki z data-klik (kafelki i oferty na stronie głównej) jako zdarzenia w GoatCounter -->
+<script src="/assets/js/klik.js" defer></script>
+
 <!-- Przycisk „Kopiuj” przy promptach (_includes/prompt.html) + zdarzenie w GoatCounter -->
 <script src="/assets/js/prompt.js" defer></script>
+
+<!-- Rozwinięcia sekcji i kliknięcia kart z data-track (np. /mentoring/) jako zdarzenia w GoatCounter -->
+<script src="/assets/js/sledzenie.js" defer></script>
 
   </head>
 
@@ -252,8 +258,8 @@
       <div class="block"><h1>Twoje zespoły mogą więcej. <em>System</em> im nie pozwala.</h1></div>
       <p class="lead"><strong>Organizacja to nie suma części, tylko iloczyn ich współpracy. Pomagam IT, biznesowi i produktowi pracować razem.</strong></p>
       <div class="ctas">
-        <a class="btn btn-primary" href="https://www.linkedin.com/in/tomasz-zelezny/" target="_blank" rel="noopener">Porozmawiajmy</a>
-        <a class="btn btn-ghost" href="/blog/">Czytaj bloga</a>
+        <a class="btn btn-primary" href="https://www.linkedin.com/in/tomasz-zelezny/" target="_blank" rel="noopener" data-klik="glowna-klik/porozmawiajmy">Porozmawiajmy</a>
+        <a class="btn btn-ghost" href="/blog/" data-klik="glowna-klik/czytaj-bloga">Czytaj bloga</a>
       </div>
     </div>
     <figure class="portrait">
@@ -272,47 +278,51 @@
       <li><h3>Produkt</h3><p>Mniej funkcji, których nikt nie używa. Więcej takich, które rozwiązują problem klienta.</p></li>
     </ol>
     <div class="inline-cta">
+      <p>Rośniesz szybciej, gdy masz z kim o tym rozmawiać.</p>
+      <a class="btn btn-primary" href="/mentoring/" data-klik="glowna-klik/oferta/mentoring">Mentoring</a>
+    </div>
+    <div class="inline-cta">
       <p>Twój zespół może więcej niż dowozi.</p>
-      <a class="btn btn-primary" href="/twoj-zespol-moze-wiecej/">Zobacz, jak pomagam</a>
+      <a class="btn btn-primary" href="/twoj-zespol-moze-wiecej/" data-klik="glowna-klik/oferta/twoj-zespol-moze-wiecej">Zobacz, jak pomagam</a>
     </div>
     <div class="inline-cta">
       <p>AI redefiniuje rolę developera. Wykorzystaj to mądrze.</p>
-      <a class="btn btn-primary" href="/inzynier-produktu/">Inżynier produktu</a>
+      <a class="btn btn-primary" href="/inzynier-produktu/" data-klik="glowna-klik/oferta/inzynier-produktu">Inżynier produktu</a>
     </div>
   </section>
 
   <section>
     <div class="sec-head">
       <h2>Najnowsze <em>wpisy</em></h2>
-      <p>Zbiór przemyśleń opartych na doświadczeniu, teorii i ciekawości. <a href="/blog/">Wszystkie wpisy</a></p>
+      <p>Zbiór przemyśleń opartych na doświadczeniu, teorii i ciekawości. <a href="/blog/" data-klik="glowna-klik/wszystkie-wpisy">Wszystkie wpisy</a></p>
     </div>
     <div class="posts">
-      <a class="post" href="/blog/2026-12-04-ten-o-wczorajszych-rozwiazaniach/">
+      <a class="post" href="/blog/2026-12-04-ten-o-wczorajszych-rozwiazaniach/" data-klik="glowna-klik/wpis/ten-o-wczorajszych-rozwiazaniach">
         <h3>Ten o wczorajszych rozwiązaniach</h3>
         <p>Jaki problem rozwiązują specjalizacje? Powstały jako odpowiedź na nadmiar wiedzy po wynalezieniu druku. Czy w czasach...</p>
         <span class="meta">inżynier produktu</span>
       </a>
-      <a class="post" href="/blog/2026-12-03-ten-o-mierzeniu-przewidywalnosci/">
+      <a class="post" href="/blog/2026-12-03-ten-o-mierzeniu-przewidywalnosci/" data-klik="glowna-klik/wpis/ten-o-mierzeniu-przewidywalnosci">
         <h3>Ten o mierzeniu przewidywalności</h3>
         <p>Jak mierzyć przewidywalność dostarczania: odstęp między percentylami cycle time, stosunek 98. percentyla do mediany i...</p>
         <span class="meta">przewidywalność</span>
       </a>
-      <a class="post" href="/blog/2026-12-02-ten-o-tym-kto-wie-jak-pracowac/">
+      <a class="post" href="/blog/2026-12-02-ten-o-tym-kto-wie-jak-pracowac/" data-klik="glowna-klik/wpis/ten-o-tym-kto-wie-jak-pracowac">
         <h3>Ten o tym, kto wie, jak pracować</h3>
         <p>Kto w fabrykach czasów Taylora wiedział, jak pracować: wiedza rzemieślników, karta instrukcji z biura planowania i st...</p>
         <span class="meta">Taylor</span>
       </a>
-      <a class="post" href="/blog/2026-12-01-ten-o-tym-jak-pisze-tak-mnie-widza/">
+      <a class="post" href="/blog/2026-12-01-ten-o-tym-jak-pisze-tak-mnie-widza/" data-klik="glowna-klik/wpis/ten-o-tym-jak-pisze-tak-mnie-widza">
         <h3>Ten o tym, jak piszę, tak mnie widzą</h3>
         <p>Sprawdziłem archetypy marki na 89 własnych wpisach z ostatniego roku. Pokazuję prompt do oceny, wynik (Mędrzec, Bunto...</p>
         <span class="meta">archetypy marki</span>
       </a>
-      <a class="post" href="/blog/2026-12-01-ten-o-tym-co-dzieje-sie-za-ladowarka/">
+      <a class="post" href="/blog/2026-12-01-ten-o-tym-co-dzieje-sie-za-ladowarka/" data-klik="glowna-klik/wpis/ten-o-tym-co-dzieje-sie-za-ladowarka">
         <h3>Ten o tym, co dzieje się za ładowarką</h3>
         <p>Ładowanie auta elektrycznego od kuchni: przetargi, sprzęt 21 marek, płatności, roaming, regulacje, 12 mln sesji roczn...</p>
         <span class="meta">elektromobilność</span>
       </a>
-      <a class="post" href="/blog/2026-11-30-ten-o-dwoch-znaczeniach-feature-teamu/">
+      <a class="post" href="/blog/2026-11-30-ten-o-dwoch-znaczeniach-feature-teamu/" data-klik="glowna-klik/wpis/ten-o-dwoch-znaczeniach-feature-teamu">
         <h3>Ten o dwóch znaczeniach feature teamu</h3>
         <p>Feature team u Marty'ego Cagana i w LeSS to dwa różne zespoły. U Cagana buduje feature'y z roadmapy, w LeSS dowozi fe...</p>
         <span class="meta">feature teams</span>
@@ -327,7 +337,7 @@
         <h2>Tomasz Żelezny</h2>
         <p class="role">Scrum Master · Agile Coach</p>
         <p>Inżynier z wykształcenia. Lubię rozumieć systemy i szukać wąskich gardeł, tylko zamiast kodu pracuję z ludźmi i organizacjami.</p>
-        <p><a href="/o-mnie/">Więcej o mnie</a></p>
+        <p><a href="/o-mnie/" data-klik="glowna-klik/o-mnie">Więcej o mnie</a></p>
       </div>
     </div>
   </section>
@@ -337,7 +347,7 @@
       <h2>Masz wyzwanie w zespole lub <em>produkcie</em>?</h2>
       <p>Napisz na LinkedIn. Zacznijmy od rozmowy.</p>
     </div>
-    <a class="btn" href="https://www.linkedin.com/in/tomasz-zelezny/" target="_blank" rel="noopener">Napisz do mnie</a>
+    <a class="btn" href="https://www.linkedin.com/in/tomasz-zelezny/" target="_blank" rel="noopener" data-klik="glowna-klik/napisz-do-mnie">Napisz do mnie</a>
   </div>
 </div>
 </div>

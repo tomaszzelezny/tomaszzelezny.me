@@ -10,7 +10,7 @@
     <meta charset="utf-8">
 
 <!-- begin _includes/seo.html --><title>Nie ma takiej strony - Tomasz Żelezny</title>
-<meta name="description" content="Strona, której szukasz, nie istnieje albo zmieniła adres. Zajrzyj na bloga o pracy zespołów, przepływie i Agile albo wróć na stronę główną.">
+<meta name="description" content="Strona, której szukasz, nie istnieje albo zmieniła adres. Zajrzyj na bloga o pracy zespołów, przepływie i Agile albo napisz do mnie na LinkedIn.">
 
 
   <meta name="author" content="Tomasz Żelezny">
@@ -24,7 +24,7 @@
 <meta property="og:url" content="https://tomaszzelezny.me/404.html">
 
 
-  <meta property="og:description" content="Strona, której szukasz, nie istnieje albo zmieniła adres. Zajrzyj na bloga o pracy zespołów, przepływie i Agile albo wróć na stronę główną.">
+  <meta property="og:description" content="Strona, której szukasz, nie istnieje albo zmieniła adres. Zajrzyj na bloga o pracy zespołów, przepływie i Agile albo napisz do mnie na LinkedIn.">
 
 
 
@@ -127,8 +127,14 @@
 <!-- Elementy .landing pojawiające się przy przewijaniu -->
 <script src="/assets/js/reveal.js" defer></script>
 
+<!-- Kliknięcia w linki z data-klik (kafelki i oferty na stronie głównej) jako zdarzenia w GoatCounter -->
+<script src="/assets/js/klik.js" defer></script>
+
 <!-- Przycisk „Kopiuj” przy promptach (_includes/prompt.html) + zdarzenie w GoatCounter -->
 <script src="/assets/js/prompt.js" defer></script>
+
+<!-- Rozwinięcia sekcji i kliknięcia kart z data-track (np. /mentoring/) jako zdarzenia w GoatCounter -->
+<script src="/assets/js/sledzenie.js" defer></script>
 
   </head>
 
@@ -249,11 +255,10 @@
 <div class="wrap">
   <header class="blog-head error-head">
     <span class="eyebrow">Błąd 404</span>
-    <div class="block"><h1>Coś poszło nie <em>tak</em></h1></div>
-    <p class="lead">Tej strony nie ma albo zmieniła adres. <strong>To, czego szukasz, da się znaleźć: napisz do mnie na LinkedIn albo zajrzyj na stronę główną.</strong></p>
+    <div class="block"><h1>Coś poszło nie tak, ale to nie <em>koniec</em></h1></div>
+    <p class="lead">Tej strony nie ma albo zmieniła adres. <strong>To, czego szukasz, da się znaleźć: napisz do mnie na LinkedIn.</strong></p>
     <div class="ctas">
       <a class="btn btn-primary" href="https://www.linkedin.com/in/tomasz-zelezny/" target="_blank" rel="noopener">Napisz na LinkedIn</a>
-      <a class="btn btn-ghost" href="/">Strona główna</a>
     </div>
   </header>
 
