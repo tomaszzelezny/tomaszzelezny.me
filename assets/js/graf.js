@@ -49,8 +49,12 @@
   fetch(box.getAttribute('data-src')).then(function (r) { return r.json(); }).then(init).catch(function () {});
 
   function init(data) {
-    var P = data.wpisy, T = data.tematy, byId = {};
-    P.forEach(function (p) { byId[p.id] = p; p.in = 0; p.ins = []; p.s = norm(p.t + ' ' + p.e + ' ' + p.g.join(' ')); });
+    /* Tematy z „poza_grafem” (_data/tematy.yml, np. Pisanie) nie mają kropek na grafie; ich wpisy są tylko w szukajce (ALL) */
+    var ALL = data.wpisy, T = {}, byId = {}, poza = data.poza || [];
+    Object.keys(data.tematy).forEach(function (k) { if (poza.indexOf(k) < 0) T[k] = data.tematy[k]; });
+    var P = ALL.filter(function (p) { return T[p.c]; });
+    ALL.forEach(function (p) { p.s = norm(p.t + ' ' + p.e + ' ' + p.g.join(' ')); });
+    P.forEach(function (p) { byId[p.id] = p; p.in = 0; p.ins = []; });
     var E = [], seen = {};
     P.forEach(function (p) {
       p.l.forEach(function (l) {
@@ -228,7 +232,7 @@
       lastQ = input.value;
       if (selected) select(selected);
       var words = q.split(/\s+/).filter(Boolean);
-      var hit = words.length ? P.filter(function (p) { return words.every(function (w) { return p.s.indexOf(w) > -1; }); }) : [];
+      var hit = words.length ? ALL.filter(function (p) { return words.every(function (w) { return p.s.indexOf(w) > -1; }); }) : [];
       var on = {}; hit.forEach(function (p) { on[p.id] = 1; });
       lastN = hit.length;
       box.classList.toggle('searching', words.length > 0);

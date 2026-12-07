@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="https://tomaszzelezny.me/feed.xml" rel="self" type="application/atom+xml" /><link href="https://tomaszzelezny.me/" rel="alternate" type="text/html" /><updated>2026-12-07T04:53:00+00:00</updated><id>https://tomaszzelezny.me/feed.xml</id><title type="html">Tomasz Żelezny</title><subtitle>Organizacja to nie suma części, tylko iloczyn ich współpracy. Pomagam IT, biznesowi i produktowi pracować razem. Scrum Master i Agile Coach.</subtitle><author><name>Tomasz Żelezny</name></author><entry><title type="html">Ten o trójkącie dramatycznym</title><link href="https://tomaszzelezny.me/blog/2026-12-07-ten-o-trojkacie-dramatycznym/" rel="alternate" type="text/html" title="Ten o trójkącie dramatycznym" /><published>2026-12-07T00:00:00+00:00</published><updated>2026-12-07T00:00:00+00:00</updated><id>https://tomaszzelezny.me/blog/ten-o-trojkacie-dramatycznym</id><content type="html" xml:base="https://tomaszzelezny.me/blog/2026-12-07-ten-o-trojkacie-dramatycznym/"><![CDATA[<p>Wydanie znowu się opóźnia. Manager przychodzi do zespołu z pytaniem, kto zawalił. Zespół odpowiada, że priorytety zmieniały się trzy razy w miesiącu, więc nie dało się nic dowieźć. Scrum Master staje pośrodku: tłumaczy zespół managerowi, osłania ludzi przed kolejnym pytaniem i obiecuje, że „to załatwi”. Obie strony mają trochę racji, a cały układ ma swoją nazwę: w 1968 roku Stephen Karpman opisał go jako trójkąt dramatyczny.</p>
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="https://tomaszzelezny.me/feed.xml" rel="self" type="application/atom+xml" /><link href="https://tomaszzelezny.me/" rel="alternate" type="text/html" /><updated>2026-12-07T14:56:42+00:00</updated><id>https://tomaszzelezny.me/feed.xml</id><title type="html">Tomasz Żelezny</title><subtitle>Organizacja to nie suma części, tylko iloczyn ich współpracy. Pomagam IT, biznesowi i produktowi pracować razem. Scrum Master i Agile Coach.</subtitle><author><name>Tomasz Żelezny</name></author><entry><title type="html">Ten o trójkącie dramatycznym</title><link href="https://tomaszzelezny.me/blog/2026-12-07-ten-o-trojkacie-dramatycznym/" rel="alternate" type="text/html" title="Ten o trójkącie dramatycznym" /><published>2026-12-07T00:00:00+00:00</published><updated>2026-12-07T00:00:00+00:00</updated><id>https://tomaszzelezny.me/blog/ten-o-trojkacie-dramatycznym</id><content type="html" xml:base="https://tomaszzelezny.me/blog/2026-12-07-ten-o-trojkacie-dramatycznym/"><![CDATA[<p>Wydanie znowu się opóźnia. Manager przychodzi do zespołu z pytaniem, kto zawalił. Zespół odpowiada, że priorytety zmieniały się trzy razy w miesiącu, więc nie dało się nic dowieźć. Scrum Master staje pośrodku: tłumaczy zespół managerowi, osłania ludzi przed kolejnym pytaniem i obiecuje, że „to załatwi”. Obie strony mają trochę racji, a cały układ ma swoją nazwę: w 1968 roku Stephen Karpman opisał go jako trójkąt dramatyczny.</p>
 
 <h2 id="czym-jest-trójkąt-dramatyczny-karpmana">Czym jest trójkąt dramatyczny Karpmana?</h2>
 
@@ -6,7 +6,7 @@
 
 <p>Model opisuje ruch. Karpman pisze wprost, że nie ma dramatu bez zamiany ról: kto wszedł na trójkąt, prędzej czy później zmienia pozycję. Wybawca, któremu ratunek się nie udaje, szybko staje się Ofiarą Prześladowcy. Trójkąt to najsztywniejsza figura, bo nie da się zmienić jego kształtu bez zmiany długości boków, dlatego inżynierowie składają z trójkątów kratownice mostów. Ten od Karpmana trzyma się równie dobrze, tylko nikt tej stabilności nie zamawiał: role krążą, a konflikt stoi w miejscu solidnie jak most.</p>
 
-<p><img src="/assets/images/trojkat-dramatyczny.webp" alt="Trójkąt dramatyczny Karpmana w zespole: manager jako Prześladowca („Kto zawalił?”), zespół jako Ofiara („Priorytety zmieniały się trzy razy”) i Scrum Master jako Wybawca („Zostawcie to mnie, załatwię”). Role się zamieniają. Zamiast nosić wiadomości Scrum Master prowadzi rozmowę managera z zespołem przy jednym stole o wspólnym celu." /></p>
+<p><img src="/assets/images/trojkat-dramatyczny.webp" alt="Trójkąt dramatyczny Karpmana w zespole: manager jako Prześladowca („Kto zawalił?”), zespół jako Ofiara („Priorytety zmieniały się trzy razy”) i Scrum Master jako Wybawca („Zostawcie to mnie, załatwię”). Role się zamieniają, a konflikt stoi w miejscu." /></p>
 
 <h2 id="jak-wygląda-trójkąt-między-managerem-a-zespołem">Jak wygląda trójkąt między managerem a zespołem?</h2>
 
@@ -19,6 +19,20 @@
 <p>Bo jego rola wprost dotyczy przeszkód i barier. Scrum Guide wymienia wśród zadań Scrum Mastera usuwanie barier między interesariuszami a Scrum Teamami oraz doprowadzanie do usunięcia przeszkód, które blokują postęp zespołu. Łatwo przeczytać to jako „załatwię to za was”. Ten sam przewodnik zaczyna jednak listę pracy z zespołem od coachingu w samozarządzaniu, a przy przeszkodach pisze „causing the removal”, czyli o doprowadzeniu do ich usunięcia.</p>
 
 <p>Burgess opisuje Wybawcę jako kogoś, kto przejmuje odpowiedzialność za drugą osobę, a sam Karpman pisał później, że ratując, Wybawca podtrzymuje grę. Zespół, za który Scrum Master negocjuje z managerem, nie uczy się rozmawiać z managerem sam. Manager, któremu Scrum Master tłumaczy zespół, zna zespół tylko z drugiej ręki. Gdy ratunek nie działa, Scrum Master zaczyna mieć pretensje: do managera, że „nie rozumie Scruma”, albo do zespołu, że znowu nie dowiózł. Wtedy sam przechodzi na pozycję Prześladowcy i trójkąt obraca się dalej.</p>
+
+<h2 id="co-w-takim-razie-robi-scrum-master-skoro-nie-ratuje">Co w takim razie robi Scrum Master, skoro nie ratuje?</h2>
+
+<p>Usuwa bariery między stronami i zostawia im problem do rozwiązania. Tu pada naturalny zarzut: przecież Scrum Master jest właśnie po to, żeby załatwiać, i zespół tego od niego oczekuje. Scrum Guide daje mu jednak konkretną listę. Organizacji usuwa bariery między interesariuszami a Scrum Teamami, a manager, który przychodzi do zespołu z pytaniem o termin, jest jednym z tych interesariuszy. W trójkącie barierą jest to, że strony rozmawiają przez pośrednika. Teoria systemów rodzinnych Bowena nazywa ten mechanizm triangulacją: napięta relacja dwóch osób wciąga trzecią, żeby rozładować napięcie. Scrum Master, który nosi wiadomości, sam staje się tą barierą.</p>
+
+<p>Różnicę widać po tym, kto z kim rozmawia. Wybawca idzie do managera w imieniu zespołu i wraca z odpowiedzią. Scrum Master, który usuwa barierę, prowadzi rozmowę zespołu i managera przy jednym stole. Jego praca idzie w to, żeby następną taką rozmowę strony umówiły już bez niego.</p>
+
+<h2 id="co-zrobić-gdy-czujesz-że-trójkąt-cię-wciąga">Co zrobić, gdy czujesz, że trójkąt cię wciąga?</h2>
+
+<p>Najpierw rozpoznaj rolę po zdaniu, które masz na końcu języka. „Zostawcie to mnie, porozmawiam z managerem” to głos Wybawcy. „Znowu nie dali nam szansy” to głos Ofiary. „Gdyby manager trzymał się procesu, nie byłoby problemu” to głos Prześladowcy.</p>
+
+<p>Acey Choy zaproponowała w 1990 roku trójkąt zwycięzcy, w którym każda rola ma zdrowy odpowiednik. Wybawca staje się Troskliwym: okazuje zainteresowanie, ale nie rozwiązuje problemów za innych. Prześladowca staje się Asertywnym, który mówi wprost, czego chce, zamiast karać. Ofiara staje się Wrażliwą: przyznaje, że ma problem, i bierze udział w jego rozwiązaniu.</p>
+
+<p>Trójkąt zwycięzcy pomaga każdemu z osobna wyjść z roli. Spór między managerem a zespołem zostaje jednak tam, gdzie był, i przy następnym opóźnieniu role łatwo wrócą. Psychologia społeczna od lat 50. bada coś, co zmienia cały układ naraz.</p>
 
 <h2 id="jak-wyjść-z-trójkąta-przez-wspólny-cel">Jak wyjść z trójkąta przez wspólny cel?</h2>
 
@@ -33,18 +47,6 @@
 <p>Scrum daje do tego dwa narzędzia. Cel Produktu to według Scrum Guide długoterminowy cel Scrum Teamu. Cel Sprintu daje spójność i skupienie, które zachęcają zespół do pracy razem zamiast nad osobnymi inicjatywami. Oba działają w trójkącie dopiero wtedy, gdy manager potrafi <a href="/blog/2026-08-19-cel-sprintu/">dokończyć zdanie „robimy to, żeby…”</a> tak samo jak zespół. Różnicę między ludźmi, którzy dzielą zadania, a ludźmi, którzy dzielą cel, opisałem we wpisie o <a href="/blog/2026-08-18-grupa-vs-zespol-wspolny-cel/">różnicy między grupą a zespołem</a>.</p>
 
 <p>Taki ruch przypomina to, co Ackoff nazywał rozpuszczaniem problemu: zmienia się układ tak, żeby spór stracił przyczynę, zamiast rozstrzygać, kto ma rację. Więcej o tym w tekście o <a href="/blog/2025-09-23-ten-o-rozpuszczaniu-konfliktow/">rozpuszczaniu konfliktów</a>.</p>
-
-<h2 id="co-w-takim-razie-robi-scrum-master-skoro-nie-ratuje">Co w takim razie robi Scrum Master, skoro nie ratuje?</h2>
-
-<p>Usuwa bariery między stronami i zostawia im problem do rozwiązania. Tu pada naturalny zarzut: przecież Scrum Master jest właśnie po to, żeby załatwiać, i zespół tego od niego oczekuje. Scrum Guide daje mu jednak konkretną listę. Organizacji usuwa bariery między interesariuszami a Scrum Teamami, a manager, który przychodzi do zespołu z pytaniem o termin, jest jednym z tych interesariuszy. W trójkącie barierą jest to, że strony rozmawiają przez pośrednika. Teoria systemów rodzinnych Bowena nazywa ten mechanizm triangulacją: napięta relacja dwóch osób wciąga trzecią, żeby rozładować napięcie. Scrum Master, który nosi wiadomości, sam staje się tą barierą.</p>
-
-<p>Różnicę widać po tym, kto z kim rozmawia. Wybawca idzie do managera w imieniu zespołu i wraca z odpowiedzią. Scrum Master, który usuwa barierę, prowadzi rozmowę zespołu i managera przy jednym stole i pilnuje, żeby skończyła się wspólnym celem. Jego praca idzie w to, żeby następną taką rozmowę strony umówiły już bez niego.</p>
-
-<h2 id="co-zrobić-gdy-czujesz-że-trójkąt-cię-wciąga">Co zrobić, gdy czujesz, że trójkąt cię wciąga?</h2>
-
-<p>Najpierw rozpoznaj rolę po zdaniu, które masz na końcu języka. „Zostawcie to mnie, porozmawiam z managerem” to głos Wybawcy. „Znowu nie dali nam szansy” to głos Ofiary. „Gdyby manager trzymał się procesu, nie byłoby problemu” to głos Prześladowcy.</p>
-
-<p>Acey Choy zaproponowała w 1990 roku trójkąt zwycięzcy, w którym każda rola ma zdrowy odpowiednik. Wybawca staje się Troskliwym: okazuje zainteresowanie, ale nie rozwiązuje problemów za innych. Prześladowca staje się Asertywnym, który mówi wprost, czego chce, zamiast karać. Ofiara staje się Wrażliwą: przyznaje, że ma problem, i bierze udział w jego rozwiązaniu.</p>
 
 <p>Na start wystarczy jedna zmiana. Kiedy następnym razem ktoś przyjdzie do ciebie z problemem, który ma z kimś trzecim, zapytaj, jaki wspólny cel ten problem blokuje. Potem umów tę rozmowę z obiema stronami, zamiast iść na nią sam.</p>
 
