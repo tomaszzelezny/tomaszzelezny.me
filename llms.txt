@@ -13,6 +13,7 @@ Pracowałem z klientami z Norwegii, Wielkiej Brytanii, USA i Niemiec, z małymi 
 
 ## Wpisy
 
+- [Trójkąt dramatyczny Karpmana w Scrumie](https://tomaszzelezny.me/blog/2026-12-07-ten-o-trojkacie-dramatycznym/): Trójkąt dramatyczny Karpmana w Scrumie: jak Scrum Master wpada w rolę Wybawcy między managerem a zespołem i jak wyjść z niej przez wspólny cel.
 - [Jaki problem rozwiązują specjalizacje?](https://tomaszzelezny.me/blog/2026-12-04-ten-o-wczorajszych-rozwiazaniach/): Jaki problem rozwiązują specjalizacje? Powstały jako odpowiedź na nadmiar wiedzy po wynalezieniu druku. Czy w czasach AI ten problem dalej istnieje?
 - [Jak mierzyć przewidywalność cycle time](https://tomaszzelezny.me/blog/2026-12-03-ten-o-mierzeniu-przewidywalnosci/): Jak mierzyć przewidywalność dostarczania: odstęp między percentylami cycle time, stosunek 98. percentyla do mediany i co Kanban zaleca, gdy ogon jest długi.
 - [Taylor i wiedza robotników o pracy](https://tomaszzelezny.me/blog/2026-12-02-ten-o-tym-kto-wie-jak-pracowac/): Kto w fabrykach czasów Taylora wiedział, jak pracować: wiedza rzemieślników, karta instrukcji z biura planowania i strajk w Watertown Arsenal w 1911 roku.

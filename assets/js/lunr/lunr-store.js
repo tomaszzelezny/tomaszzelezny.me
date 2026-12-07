@@ -946,4 +946,10 @@ var store = [{
         "tags": ["inżynier produktu","developer","specjalizacja","myślenie systemowe","AI"],
         "url": "/blog/2026-12-04-ten-o-wczorajszych-rozwiazaniach/",
         "teaser": null
+      },{
+        "title": "Ten o trójkącie dramatycznym",
+        "excerpt":"Wydanie znowu się opóźnia. Manager przychodzi do zespołu z pytaniem, kto zawalił. Zespół odpowiada, że priorytety zmieniały się trzy razy w miesiącu, więc nie dało się nic dowieźć. Scrum Master staje pośrodku: tłumaczy zespół managerowi, osłania ludzi przed kolejnym pytaniem i obiecuje, że „to załatwi”. Obie strony mają trochę racji,...","categories": ["Kultura organizacyjna"],
+        "tags": ["trójkąt dramatyczny","Scrum Master","konflikt","wspólny cel","manager"],
+        "url": "/blog/2026-12-07-ten-o-trojkacie-dramatycznym/",
+        "teaser": null
       }]
