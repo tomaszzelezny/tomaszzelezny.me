@@ -155,6 +155,9 @@
 <!-- Przycisk „Kopiuj” przy promptach (_includes/prompt.html) + zdarzenie w GoatCounter -->
 <script src="/assets/js/prompt.js" defer></script>
 
+<!-- Pasek „Podaj dalej” na górze wpisu (_includes/share.html) + zdarzenia w GoatCounter -->
+<script src="/assets/js/share.js" defer></script>
+
   </head>
 
   <body class="layout--post">
@@ -269,6 +272,19 @@
       <p class="post-kicker">
         <span><time class="dt-published" datetime="2026-11-04T00:00:00+00:00">04.11.2026</time> · 7 min czytania</span></p>
       <h1 class="p-name">Ten o tablicy <em>tablic</em></h1><p class="lead p-summary">Ukryte kolejki pracy w organizacji przypominają tablicę tablic z C++: widać liczbę zespołów, a nie pracę, która czeka w ich kolejkach. Jak je policzyć.</p>
+      <div class="share" data-share="ten-o-tablicy-tablic" data-url="https://tomaszzelezny.me/blog/2026-11-04-ten-o-tablicy-tablic/" data-title="Ten o tablicy tablic">
+  <span class="share-label">Podaj dalej</span>
+  <ul class="share-list">
+    <li class="share-channel"><a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Ftomaszzelezny.me%2Fblog%2F2026-11-04-ten-o-tablicy-tablic%2F" target="_blank" rel="noopener" data-klik="udostepnij/linkedin/ten-o-tablicy-tablic">LinkedIn</a></li>
+    <li class="share-channel"><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Ftomaszzelezny.me%2Fblog%2F2026-11-04-ten-o-tablicy-tablic%2F" target="_blank" rel="noopener" data-klik="udostepnij/facebook/ten-o-tablicy-tablic">Facebook</a></li>
+    <li class="share-channel"><a href="https://x.com/intent/post?text=Ten%20o%20tablicy%20tablic&amp;url=https%3A%2F%2Ftomaszzelezny.me%2Fblog%2F2026-11-04-ten-o-tablicy-tablic%2F" target="_blank" rel="noopener" data-klik="udostepnij/x/ten-o-tablicy-tablic">X</a></li>
+    <li class="share-channel"><a href="mailto:?subject=Ten%20o%20tablicy%20tablic&amp;body=https%3A%2F%2Ftomaszzelezny.me%2Fblog%2F2026-11-04-ten-o-tablicy-tablic%2F" data-klik="udostepnij/email/ten-o-tablicy-tablic">E-mail</a></li>
+    <li><button type="button" class="share-copy">Kopiuj link</button></li>
+    <li class="share-native-item" hidden><button type="button" class="share-native">Udostępnij…</button></li>
+  </ul>
+  <span class="share-status" role="status" aria-live="polite"></span>
+</div>
+
     </header>
     <div class="prose e-content">
       <p>Kto pisał w C++, zna tablicę tablic, czyli <code class="language-plaintext highlighter-rouge">std::vector&lt;std::vector&lt;T&gt;&gt;</code>. Zewnętrzna tablica nie trzyma danych, tylko kolejne tablice, a każda z nich może mieć inną długość. (Zwykła tablica dwuwymiarowa, <code class="language-plaintext highlighter-rouge">int t[3][4]</code>, ma wszystkie wiersze równe, więc tu chodzi o tę pierwszą.) Na pierwszy rzut oka to zwykła lista z kilkoma pozycjami. Prawdziwa ilość danych siedzi poziom niżej i nie widać jej, dopóki nie zajrzysz do środka.</p>
