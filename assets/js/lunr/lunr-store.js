@@ -952,4 +952,10 @@ var store = [{
         "tags": ["trójkąt dramatyczny","Scrum Master","konflikt","wspólny cel","manager"],
         "url": "/blog/2026-12-07-ten-o-trojkacie-dramatycznym/",
         "teaser": null
+      },{
+        "title": "Ten o tym, po co jest ten blog",
+        "excerpt":"Na tym blogu zebrałem to, co wcześniej wrzucałem na LinkedIn. Są tu rzeczy, którymi chciałem się podzielić, i ciekawostki, które chciałem zbadać i pogłębić. Większość zaczęła się jako post: ze 159 wpisów, które były tu przed tym, 149 kończy się linkiem do dyskusji na LinkedIn. Dlaczego nie zostawić tych tekstów...","categories": ["Pisanie"],
+        "tags": ["blog","LinkedIn","pisanie"],
+        "url": "/blog/2026-12-08-ten-o-tym-po-co-jest-ten-blog/",
+        "teaser": null
       }]
