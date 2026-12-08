@@ -1,7 +1,9 @@
 /* Graf wpisów i szukajka na górze /blog/ (_layouts/blog-list.html).
    Dane: assets/data/graf.json (budowane z _posts). Style: landing.css, sekcja „Blog: graf”.
    Kropka to wpis, linia to link w treści jednego wpisu do drugiego, większa kropka = więcej linków do wpisu.
-   Wyszukiwane frazy idą do GoatCounter jako zdarzenia „szukaj/<fraza>”, kliknięte wyniki jako „szukaj-klik/<wpis>”. */
+   Wyszukiwane frazy idą do GoatCounter jako zdarzenia „szukaj/<fraza>”, kliknięte wyniki jako „szukaj-klik/<wpis>”.
+   Przeglądanie grafu: najechanie myszą na wpis (kropka albo pozycja w panelu) na co najmniej 0,8 s to „graf-hover/<temat>/<wpis>”,
+   wybranie wpisu kliknięciem lub dotknięciem to „graf-wybor/<temat>/<wpis>”. Każde raz na wizytę. */
 (function () {
   var box = document.getElementById('graf');
   if (!box) return;
@@ -173,13 +175,18 @@
       P.forEach(function (q) { q.el.classList.toggle('hn', !!on[q.id]); });
       E.forEach(function (e) { e.el.classList.toggle('hon', edges.indexOf(e) > -1); });
     }
+    /* GoatCounter: wpis oglądany myszą dłużej niż 0,8 s (krótkie przejechanie kursorem po grafie się nie liczy) */
+    var hoverTimer = null;
     function hoverPost(id) {
       var p = byId[id]; if (!p) return;
+      clearTimeout(hoverTimer);
+      hoverTimer = setTimeout(function () { track('graf-hover/' + p.c + '/' + p.id, p.t + ' (' + T[p.c] + ')'); }, 800);
       var ids = [p.id].concat(p.l, p.ins);
       hover(ids, E.filter(function (e) { return e[0] === p || e[1] === p; }));
       p.el.classList.add('hsel');
     }
     function unhover() {
+      clearTimeout(hoverTimer);
       if (!box.classList.contains('hovering')) return;
       box.classList.remove('hovering');
       P.forEach(function (q) { q.el.classList.remove('hn', 'hsel'); });
@@ -200,6 +207,7 @@
       box.classList.toggle('selecting', !!p);
       P.forEach(function (q) { q.el.classList.toggle('nb', !!nb[q.id]); q.el.classList.toggle('sel', q.id === selected); });
       E.forEach(function (e) { e.el.classList.toggle('on', !!(p && (e[0] === p || e[1] === p))); });
+      if (p) track('graf-wybor/' + p.c + '/' + p.id, p.t + ' (' + T[p.c] + ')');
       renderPanel();
     }
     panel.addEventListener('click', function (e) {
