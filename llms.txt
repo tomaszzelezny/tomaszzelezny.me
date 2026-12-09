@@ -13,6 +13,7 @@ Pracowałem z klientami z Norwegii, Wielkiej Brytanii, USA i Niemiec, z małymi 
 
 ## Wpisy
 
+- [Taylor i jeden najlepszy sposób pracy](https://tomaszzelezny.me/blog/2026-12-09-ten-o-calosci-jako-sumie-czesci/): Jak Taylor szukał jednego najlepszego sposobu pracy: rozkład zadania na ruchy, 26 lat badań skrawania metali i spojrzenie na zmienność Shewharta z 1924 roku.
 - [Po co przenoszę posty z LinkedIn na bloga](https://tomaszzelezny.me/blog/2026-12-08-ten-o-tym-po-co-jest-ten-blog/): Po co przenoszę posty z LinkedIn na bloga: post żyje tam krótko, a wpis na blogu ma stały adres, źródła i linki, więc można do niego wrócić i go znaleźć.
 - [Trójkąt dramatyczny Karpmana w Scrumie](https://tomaszzelezny.me/blog/2026-12-07-ten-o-trojkacie-dramatycznym/): Trójkąt dramatyczny Karpmana w Scrumie: jak Scrum Master wpada w rolę Wybawcy między managerem a zespołem i jak wyjść z niej przez wspólny cel.
 - [Jaki problem rozwiązują specjalizacje?](https://tomaszzelezny.me/blog/2026-12-04-ten-o-wczorajszych-rozwiazaniach/): Jaki problem rozwiązują specjalizacje? Powstały jako odpowiedź na nadmiar wiedzy po wynalezieniu druku. Czy w czasach AI ten problem dalej istnieje?

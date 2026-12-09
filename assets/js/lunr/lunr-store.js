@@ -958,4 +958,10 @@ var store = [{
         "tags": ["blog","LinkedIn","pisanie"],
         "url": "/blog/2026-12-08-ten-o-tym-po-co-jest-ten-blog/",
         "teaser": null
+      },{
+        "title": "Ten o całości jako sumie części",
+        "excerpt":"Frederick Taylor chciał udowodnić, że dobre zarządzanie jest prawdziwą nauką, opartą na jasno określonych prawach, regułach i zasadach („a true science, resting upon clearly defined laws, rules, and principles”). Ten wpis opisuje, jak ta nauka wyglądała w praktyce: jak rozkładała pracę na części i co robiła z różnicami między ludźmi....","categories": ["Zarządzanie"],
+        "tags": ["Taylor","tayloryzm","Shewhart","zmienność","historia zarządzania"],
+        "url": "/blog/2026-12-09-ten-o-calosci-jako-sumie-czesci/",
+        "teaser": null
       }]
