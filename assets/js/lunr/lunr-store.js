@@ -964,4 +964,10 @@ var store = [{
         "tags": ["Taylor","tayloryzm","Shewhart","zmienność","historia zarządzania"],
         "url": "/blog/2026-12-09-ten-o-calosci-jako-sumie-czesci/",
         "teaser": null
+      },{
+        "title": "Ten o bezpieczeństwie przed featurem",
+        "excerpt":"15 stycznia 2002 roku Bill Gates wysłał do wszystkich pracowników Microsoftu memo zatytułowane „Trustworthy computing”. Najczęściej cytuje się z niego jedno zdanie: „So now, when we face a choice between adding features and resolving security issues, we need to choose security”. Kiedy trzeba wybrać między dodaniem feature’a a usunięciem problemu...","categories": ["Zarządzanie"],
+        "tags": ["bezpieczeństwo","podatności","priorytety","AI","Bill Gates"],
+        "url": "/blog/2026-12-10-ten-o-bezpieczenstwie-przed-featurem/",
+        "teaser": null
       }]

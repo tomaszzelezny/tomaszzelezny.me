@@ -1,0 +1,399 @@
+<!doctype html>
+<!--
+  Minimal Mistakes Jekyll Theme 4.24.0 by Michael Rose
+  Copyright 2013-2020 Michael Rose - mademistakes.com | @mmistakes
+  Free for personal and commercial use under the MIT license
+  https://github.com/mmistakes/minimal-mistakes/blob/master/LICENSE
+-->
+<html lang="pl" class="no-js">
+  <head>
+    <meta charset="utf-8">
+
+<!-- begin _includes/seo.html --><title>Feature czy bezpieczeństwo? Memo Gatesa - Tomasz Żelezny</title>
+<meta name="description" content="Feature czy poprawka bezpieczeństwa? Memo Billa Gatesa z 2002 roku, podatności znajdowane przez AI i jak porównać opóźniony feature z kosztem incydentu.">
+
+
+  <meta name="author" content="Tomasz Żelezny">
+  
+  <meta property="article:author" content="Tomasz Żelezny">
+  
+
+
+<meta property="og:type" content="article">
+<meta property="og:locale" content="pl_PL">
+<meta property="og:site_name" content="Tomasz Żelezny">
+<meta property="og:title" content="Feature czy bezpieczeństwo? Memo Gatesa">
+<meta property="og:url" content="https://tomaszzelezny.me/blog/2026-12-10-ten-o-bezpieczenstwie-przed-featurem/">
+
+
+  <meta property="og:description" content="Feature czy poprawka bezpieczeństwa? Memo Billa Gatesa z 2002 roku, podatności znajdowane przez AI i jak porównać opóźniony feature z kosztem incydentu.">
+
+
+
+  <meta property="og:image" content="https://tomaszzelezny.me/assets/images/og/bezpieczenstwo-przed-featurem.jpg">
+
+
+
+
+
+  <meta property="article:published_time" content="2026-12-10T00:00:00+00:00">
+
+
+
+
+
+
+<link rel="canonical" href="https://tomaszzelezny.me/blog/2026-12-10-ten-o-bezpieczenstwie-przed-featurem/">
+
+
+
+
+<script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    
+      "@type": "Person",
+      "name": "Tomasz Żelezny",
+      "url": "https://tomaszzelezny.me/",
+      "sameAs": ["https://www.linkedin.com/in/tomasz-zelezny/"]
+    
+  }
+</script>
+
+
+
+
+
+
+
+<!-- end _includes/seo.html -->
+
+
+
+  <link href="/feed.xml" type="application/atom+xml" rel="alternate" title="Tomasz Żelezny Feed">
+
+
+<!-- https://t.co/dKP3o1e -->
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<script>
+  document.documentElement.className = document.documentElement.className.replace(/\bno-js\b/g, '') + ' js ';
+</script>
+
+<!-- For all browsers -->
+<link rel="stylesheet" href="/assets/css/main.css">
+<link rel="preload" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@5/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@5/css/all.min.css"></noscript>
+
+
+
+    <!-- Favicon -->
+<link rel="icon" type="image/svg+xml" href="/assets/images/favicon.svg">
+<link rel="shortcut icon" type="image/svg+xml" href="/assets/images/favicon.svg">
+
+<!-- Design tokens: self-hosted fonts (no third-party requests) -->
+<link rel="stylesheet" href="/assets/css/fonts.css">
+
+<!-- Design tokens: CSS custom properties -->
+<link rel="stylesheet" href="/assets/css/tokens.css">
+
+<!-- Design tokens: theme overrides -->
+<link rel="stylesheet" href="/assets/css/custom.css">
+
+<!-- Komponenty podstron landingowych (.landing) -->
+<link rel="stylesheet" href="/assets/css/landing.css">
+
+<!-- Dane strukturalne (JSON-LD): Person na każdej stronie, BlogPosting we wpisach -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "@id": "https://tomaszzelezny.me/#osoba",
+  "name": "Tomasz Żelezny",
+  "url": "https://tomaszzelezny.me/",
+  "image": "https://tomaszzelezny.me/assets/images/tomasz-zelezny.jpg",
+  "description": "Organizacja to nie suma części, tylko iloczyn ich współpracy. Pomagam IT, biznesowi i produktowi pracować razem. Scrum Master i Agile Coach.",
+  "jobTitle": "Scrum Master, Agile Coach",
+  "knowsAbout": ["Scrum", "Agile", "Kanban", "Lean", "Zarządzanie produktem", "Przepływ pracy", "Prognozowanie dostaw", "Zespoły IT", "Transformacja organizacji"],
+  "sameAs": [
+    "https://www.linkedin.com/in/tomasz-zelezny/"
+  ]
+}
+</script><script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Feature czy bezpieczeństwo? Memo Gatesa",
+  "description": "Feature czy poprawka bezpieczeństwa? Memo Billa Gatesa z 2002 roku, podatności znajdowane przez AI i jak porównać opóźniony feature z kosztem incydentu.",
+  "url": "https://tomaszzelezny.me/blog/2026-12-10-ten-o-bezpieczenstwie-przed-featurem/",
+  "mainEntityOfPage": "https://tomaszzelezny.me/blog/2026-12-10-ten-o-bezpieczenstwie-przed-featurem/",
+  "datePublished": "2026-12-10T00:00:00+00:00",
+  "dateModified": "2026-12-10T00:00:00+00:00",
+  "inLanguage": "pl-PL",
+  "image": "https://tomaszzelezny.me/assets/images/og/bezpieczenstwo-przed-featurem.jpg",
+  "author": { "@id": "https://tomaszzelezny.me/#osoba", "@type": "Person", "name": "Tomasz Żelezny", "url": "https://tomaszzelezny.me/" },
+  "publisher": { "@id": "https://tomaszzelezny.me/#osoba" },
+  "articleSection": "Zarządzanie",
+  "keywords": "bezpieczeństwo, podatności, priorytety, AI, Bill Gates",
+  "wordCount": 912
+}
+</script>
+
+
+<!-- Analytics -->
+
+<script data-goatcounter="https://tomaszzelezny.goatcounter.com/count"
+        async src="https://gc.zgo.at/count.js"></script>
+
+
+<!-- Elementy .landing pojawiające się przy przewijaniu -->
+<script src="/assets/js/reveal.js" defer></script>
+
+<!-- Kliknięcia w linki z data-klik (kafelki i oferty na stronie głównej) jako zdarzenia w GoatCounter -->
+<script src="/assets/js/klik.js" defer></script>
+
+<!-- Przycisk „Kopiuj” przy promptach (_includes/prompt.html) + zdarzenie w GoatCounter -->
+<script src="/assets/js/prompt.js" defer></script>
+
+<!-- Pasek „Podaj dalej” na górze wpisu (_includes/share.html) + zdarzenia w GoatCounter -->
+<script src="/assets/js/share.js" defer></script>
+
+  </head>
+
+  <body class="layout--post">
+    <nav class="skip-links">
+  <ul>
+    <li><a href="#site-nav" class="screen-reader-shortcut">Skip to primary navigation</a></li>
+    <li><a href="#main" class="screen-reader-shortcut">Skip to content</a></li>
+    <li><a href="#footer" class="screen-reader-shortcut">Skip to footer</a></li>
+  </ul>
+</nav>
+
+    <!--[if lt IE 9]>
+<div class="notice--danger align-center" style="margin: 0;">You are using an <strong>outdated</strong> browser. Please <a href="https://browsehappy.com/">upgrade your browser</a> to improve your experience.</div>
+<![endif]-->
+
+    
+
+
+<div class="masthead">
+  <div class="masthead__inner-wrap">
+    <div class="masthead__menu">
+      <nav id="site-nav" class="greedy-nav" aria-label="Primary navigation">
+        
+        <a class="site-title" href="/">
+          Tomasz Żelezny
+          
+        </a>
+        <ul class="visible-links"><li class="masthead__menu-item">
+              <a
+                href="/"
+                
+                
+              >Tomasz Żelezny</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/blog/"
+                
+                
+              >Blog</a>
+            </li><li class="masthead__menu-item masthead__menu-item--sub">
+              <details class="masthead__sub">
+                <summary>Współpraca</summary>
+                <ul>
+                  <li><a href="/mentoring/"><span class="masthead__sub-title">Mentoring</span><span class="masthead__sub-desc">Rozmowy jeden na jeden o pracy i rozwoju.</span></a></li>
+                  <li><a href="/twoj-zespol-moze-wiecej/"><span class="masthead__sub-title">Twój zespół może więcej</span><span class="masthead__sub-desc">Zespół jest zajęty, a efektów nie widać.</span></a></li>
+                  <li><a href="/inzynier-produktu/"><span class="masthead__sub-title">Inżynier produktu</span><span class="masthead__sub-desc">Od ticketu i kodu do rezultatu u klienta.</span></a></li>
+                </ul>
+              </details>
+            </li><li class="masthead__menu-item masthead__menu-item--sub">
+              <details class="masthead__sub">
+                <summary>O mnie</summary>
+                <ul>
+                  <li><a href="/o-mnie/"><span class="masthead__sub-title">O mnie</span><span class="masthead__sub-desc">Kim jestem i jak pracuję.</span></a></li>
+                  <li><a href="/warsztat/"><span class="masthead__sub-title">Warsztat</span><span class="masthead__sub-desc">Różności: piszę, buduję, występuję.</span></a></li>
+                </ul>
+              </details>
+            </li></ul>
+        
+        <button class="greedy-nav__toggle hidden" type="button">
+          <span class="visually-hidden">Przełącz menu</span>
+          <div class="navicon"></div>
+        </button>
+        <ul class="hidden-links hidden"></ul>
+      </nav>
+    </div>
+  </div>
+</div>
+
+<script>
+  // Menu rozwijane: kliknięcie w nagłówek nie zamyka menu pod hamburgerem (motyw chowa je po każdym kliknięciu w środku)
+  document.querySelectorAll('.masthead__sub summary').forEach(function (s) {
+    s.addEventListener('click', function (e) { e.stopPropagation(); });
+  });
+  // Menu rozwijane: zamknij po kliknięciu poza nim albo po Esc
+  document.addEventListener('click', function (e) {
+    document.querySelectorAll('.masthead__sub[open]').forEach(function (d) {
+      if (!d.contains(e.target)) d.removeAttribute('open');
+    });
+  });
+  // Menu rozwijane: na komputerze (mysz) otwiera się po najechaniu i zamyka chwilę po zjechaniu.
+  // Na telefonie i w menu pod hamburgerem działa jak dotąd, po kliknięciu.
+  if (window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
+    document.querySelectorAll('.masthead__sub').forEach(function (d) {
+      var timer, hovered = false;
+      var desktop = function () { return d.closest('.visible-links'); };
+      d.addEventListener('mouseenter', function () {
+        if (!desktop()) return;
+        clearTimeout(timer);
+        if (!d.open) { d.open = true; hovered = true; }
+      });
+      d.addEventListener('mouseleave', function () {
+        if (!desktop()) return;
+        timer = setTimeout(function () { d.removeAttribute('open'); hovered = false; }, 200);
+      });
+      // Kliknięcie w nagłówek tuż po otwarciu najechaniem nie zamyka menu
+      d.querySelector('summary').addEventListener('click', function (e) {
+        if (desktop() && hovered) { e.preventDefault(); hovered = false; }
+      });
+    });
+  }
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape') document.querySelectorAll('.masthead__sub[open]').forEach(function (d) { d.removeAttribute('open'); });
+  });
+</script>
+
+
+    <div class="initial-content">
+      <div class="landing">
+<div class="wrap">
+  <article class="post-page h-entry">
+    <header class="post-head">
+      <p class="post-kicker">
+        <span><time class="dt-published" datetime="2026-12-10T00:00:00+00:00">10.12.2026</time> · 6 min czytania</span></p>
+      <h1 class="p-name">Ten o bezpieczeństwie przed <em>featurem</em></h1><p class="lead p-summary">Feature czy poprawka bezpieczeństwa? Memo Billa Gatesa z 2002 roku, podatności znajdowane przez AI i jak porównać opóźniony feature z kosztem incydentu.</p>
+      <div class="share" data-share="ten-o-bezpieczenstwie-przed-featurem" data-url="https://tomaszzelezny.me/blog/2026-12-10-ten-o-bezpieczenstwie-przed-featurem/" data-title="Ten o bezpieczeństwie przed featurem">
+  <span class="share-label">Podaj dalej</span>
+  <ul class="share-list">
+    <li class="share-channel"><a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Ftomaszzelezny.me%2Fblog%2F2026-12-10-ten-o-bezpieczenstwie-przed-featurem%2F" target="_blank" rel="noopener" data-klik="udostepnij/linkedin/ten-o-bezpieczenstwie-przed-featurem">LinkedIn</a></li>
+    <li class="share-channel"><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Ftomaszzelezny.me%2Fblog%2F2026-12-10-ten-o-bezpieczenstwie-przed-featurem%2F" target="_blank" rel="noopener" data-klik="udostepnij/facebook/ten-o-bezpieczenstwie-przed-featurem">Facebook</a></li>
+    <li class="share-channel"><a href="https://x.com/intent/post?text=Ten%20o%20bezpiecze%C5%84stwie%20przed%20featurem&amp;url=https%3A%2F%2Ftomaszzelezny.me%2Fblog%2F2026-12-10-ten-o-bezpieczenstwie-przed-featurem%2F" target="_blank" rel="noopener" data-klik="udostepnij/x/ten-o-bezpieczenstwie-przed-featurem">X</a></li>
+    <li class="share-channel"><a href="mailto:?subject=Ten%20o%20bezpiecze%C5%84stwie%20przed%20featurem&amp;body=https%3A%2F%2Ftomaszzelezny.me%2Fblog%2F2026-12-10-ten-o-bezpieczenstwie-przed-featurem%2F" data-klik="udostepnij/email/ten-o-bezpieczenstwie-przed-featurem">E-mail</a></li>
+    <li><button type="button" class="share-copy">Kopiuj link</button></li>
+    <li class="share-native-item" hidden><button type="button" class="share-native">Udostępnij…</button></li>
+  </ul>
+  <span class="share-status" role="status" aria-live="polite"></span>
+</div>
+
+    </header>
+    <div class="prose e-content">
+      <p>15 stycznia 2002 roku Bill Gates wysłał do wszystkich pracowników Microsoftu memo zatytułowane „Trustworthy computing”. Najczęściej cytuje się z niego jedno zdanie: „So now, when we face a choice between adding features and resolving security issues, we need to choose security”. Kiedy trzeba wybrać między dodaniem feature’a a usunięciem problemu z bezpieczeństwem, wybieramy bezpieczeństwo. Ponad dwadzieścia lat później to zdanie wraca, bo zmieniło się tempo, w jakim znajduje się podatności.</p>
+
+<p><img src="/assets/images/bezpieczenstwo-przed-featurem.webp" alt="Feature czy poprawka? 15 stycznia 2002: memo Billa Gatesa do pracowników Microsoftu, „when we face a choice between adding features and resolving security issues, we need to choose security”. Luty 2002: dział Windows wstrzymuje prace rozwojowe, wszyscy programiści zajmują się bezpieczeństwem. 2025–2026: podatności szuka AI, ponad 500 poważnych w open source (Anthropic), 14 poważnych w Firefoksie w dwa tygodnie, prawie jedna piąta całego 2025, luka w SQLite znana już atakującym (Google). Porównaj zawczasu: feature wydany tydzień później (przychód, umowa, termin, zna to właściciel produktu) i poważny incydent (średnio 4,99 mln dolarów i 247 dni do opanowania według IBM 2026)." /></p>
+
+<h2 id="co-dokładnie-napisał-gates">Co dokładnie napisał Gates?</h2>
+
+<p>Napisał, że godne zaufania przetwarzanie danych (Trustworthy Computing) jest najwyższym priorytetem całej pracy Microsoftu („the highest priority for all the work we are doing”). Zdefiniował je jako przetwarzanie „as available, reliable and secure as electricity, water services and telephony”, czyli tak dostępne, niezawodne i bezpieczne jak prąd, woda i telefon. Memo powstało po roku, w którym, jak pisał, zamachy z września i głośne wirusy komputerowe („highly publicized computer viruses”) przypomniały wszystkim, jak ważne jest bezpieczeństwo infrastruktury krytycznej. Gates zapowiedział w nim intensywne przeglądy bezpieczeństwa w dziale Windows i w całej firmie.</p>
+
+<p>Zdanie Gatesa opisuje konkretną sytuację i mówi, co w niej zrobić: kiedy feature i poprawka konkurują o ten sam czas, wygrywa poprawka. Taka reguła rozstrzyga spór, zanim się zacznie.</p>
+
+<h2 id="co-microsoft-zrobił-po-tym-memo">Co Microsoft zrobił po tym memo?</h2>
+
+<p>Postawił bezpieczeństwo przed nowymi feature’ami w swoim największym produkcie. Według informacji, które Microsoft przekazał w 2014 roku serwisowi SecurityWeek, na początku lutego 2002 roku cały dział Windows wstrzymał prace rozwojowe i skierował wszystkich programistów do pracy nad bezpieczeństwem. Microsoft łączy z tymi pracami początek Security Development Lifecycle, czyli procesu, w którym bezpieczeństwo jest częścią każdego etapu wytwarzania oprogramowania.</p>
+
+<h2 id="co-się-zmieniło-od-2002-roku">Co się zmieniło od 2002 roku?</h2>
+
+<p>Zmieniło się to, kto i jak szybko szuka podatności. W lutym 2026 roku zespół Frontier Red Team w Anthropic opisał, jak model Claude Opus 4.6 znalazł i potwierdził ponad 500 podatności o wysokiej wadze w dobrze przetestowanym oprogramowaniu open source, między innymi w GhostScripcie i OpenSC. W marcu Anthropic opisał współpracę z Mozillą: w ciągu dwóch tygodni model znalazł 22 podatności w Firefoksie, z czego Mozilla oceniła 14 jako poważne. To prawie jedna piąta poważnych podatności Firefoksa naprawionych w całym 2025 roku.</p>
+
+<p>Google opisał w lipcu 2025 roku, że jego agent Big Sleep znalazł w SQLite podatność CVE-2025-6965, o której według Google wiedzieli już atakujący. Według Google był to pierwszy raz, kiedy agent AI bezpośrednio udaremnił próbę wykorzystania podatności. W sierpniu 2026 roku Unit 42 z Palo Alto Networks opisał własne narzędzie, które w dwa miesiące przeanalizowało 3915 projektów open source i zgłosiło ponad 14 tysięcy potwierdzonych podatności. Autor pisze wprost: „the patch window has collapsed”, czyli czas na załatanie się skurczył.</p>
+
+<p>Z tych przykładów wynikają dwie rzeczy: lista poprawek do wdrożenia będzie dłuższa, a po te same podatności sięgają też atakujący.</p>
+
+<h2 id="dlaczego-warto-ustalić-ten-priorytet-teraz">Dlaczego warto ustalić ten priorytet teraz?</h2>
+
+<p>Bo spór „feature czy poprawka” wraca przy każdej podatności, a rozstrzyganie go za każdym razem od nowa zabiera czas, którego jest coraz mniej. O tym, jak trudno trzymać się priorytetów, kiedy co chwilę przychodzi coś pilnego, pisałem we wpisie <a href="/blog/2025-08-22-ten-o-trzymaniu-sie-priorytetow/">o trzymaniu się priorytetów</a>. Przy bezpieczeństwie zwłoka liczy się w dniach, przez które system zostaje odsłonięty.</p>
+
+<p>Jeśli zespół i jego interesariusze nie odrobili tego zadania domowego, to teraz jest najwyższy czas, żeby usiąść i to przegadać. Gates zrobił to za cały Microsoft jednym zdaniem. Zespół może zrobić to samo dla swojego produktu: ustalić, co się dzieje, kiedy poprawka bezpieczeństwa i zaplanowany feature chcą tego samego tygodnia pracy. Odłożenie tej rozmowy też jest decyzją, tyle że wtedy podejmuje ją za zespół pierwsza podatność, która wypłynie.</p>
+
+<h2 id="jak-porównać-feature-z-incydentem">Jak porównać feature z incydentem?</h2>
+
+<p>Najprościej zestawić dwie liczby: ile da feature wydany tydzień czy dwa później i ile może kosztować poważny incydent bezpieczeństwa. Pierwszą zna właściciel produktu: wie, czy przesunięcie wydania zmienia przychód, umowę z klientem albo termin, którego nie da się przesunąć. Drugą można oprzeć na danych z zewnątrz.</p>
+
+<p>Według raportu IBM „Cost of a Data Breach” z lipca 2026 roku średni koszt wycieku danych na świecie wyniósł rekordowe 4,99 mln dolarów, a w Stanach Zjednoczonych ponad dwa razy więcej. Od włamania do wykrycia i opanowania wycieku mijało średnio 247 dni. To średnie z wielu firm, więc nie zastąpią oceny ryzyka we własnym systemie, ale pokazują rząd wielkości. Ten sam raport podaje, że tylko 18% firm używa agentów AI w zarządzaniu podatnościami. Według IBM znane luki zostają przez to otwarte dłużej, choć AI skraca czas do ich wykorzystania. O tym, dlaczego w bezpieczeństwie koszt pominiętego zabezpieczenia jest tak wysoki, pisałem też we wpisie <a href="/blog/2025-07-16-ten-o-nadprodukcji-w-security/">o nadprodukcji w security</a>.</p>
+
+<p>Takie zestawienie zrobione zawczasu pokaże też wyjątki, czyli feature’y, których opóźnienie ma wysoką cenę. Lepiej poznać je przy stole niż w środku incydentu.</p>
+
+<h2 id="bibliografia">Bibliografia</h2>
+
+<ul>
+  <li>Gates, B. (2002, 15 stycznia). Trustworthy computing [memo do pracowników Microsoftu]. Pełny tekst w: The Register, 17.01.2002, https://www.theregister.com/2002/01/17/ms_highest_priority_must/</li>
+  <li>Lennon, M. (2014, 5 marca). Microsoft shares untold story behind Security Development Lifecycle. SecurityWeek. https://www.securityweek.com/microsoft-shares-untold-story-behind-security-development-lifecycle/</li>
+  <li>Carlini, N., Lucas, K., Ben Asher, E., Cheng, N., Lakhani, H., Forsythe, D., Guru, K. (2026, 5 lutego). Zero-days. Anthropic Frontier Red Team. https://www.anthropic.com/research/zero-days</li>
+  <li>Anthropic (2026, 6 marca). Mozilla Firefox security. https://www.anthropic.com/news/mozilla-firefox-security</li>
+  <li>Lakshmanan, R. (2025, 16 lipca). Google AI „Big Sleep” stops exploitation of critical SQLite vulnerability. The Hacker News. https://thehackernews.com/2025/07/google-ai-big-sleep-stops-exploitation.html</li>
+  <li>Zou, X. (2026, 4 sierpnia). The Frontier AI Vulnerability Burst: Industrializing Autonomous Zero-Day Discovery in Open-Source Software. Palo Alto Networks Unit 42. https://unit42.paloaltonetworks.com/frontier-ai-vulnerability-burst/</li>
+  <li>IBM (2026, 29 lipca). IBM study: one in four malicious breaches are AI-enabled, costing companies $6 million on average [komunikat o raporcie Cost of a Data Breach 2026]. https://newsroom.ibm.com/2026-07-29-ibm-study-one-in-four-malicious-breaches-are-ai-enabled,-costing-companies-6-million-on-average</li>
+  <li>Help Net Security (2026, 30 lipca). Data breach cost 2026 averaged $4.99 million, AI attacks ran higher. https://www.helpnetsecurity.com/2026/07/30/ibm-cost-of-a-data-breach-2026/</li>
+</ul>
+
+    </div>
+    
+<ul class="post-tags" aria-label="Tagi"><li>bezpieczeństwo</li><li>podatności</li><li>priorytety</li><li>AI</li><li>Bill Gates</li>
+</ul>
+<nav class="post-nav" aria-label="Sąsiednie wpisy">
+  <a class="post" href="/blog/2026-12-09-ten-o-calosci-jako-sumie-czesci/">
+    <span class="meta">← Starszy wpis</span>
+    <h3>Ten o całości jako sumie części</h3>
+  </a>
+</nav>
+
+<section class="post-author">
+  <div class="about">
+    <img class="avatar" src="/assets/images/tomasz-zelezny-240.jpg" alt="" width="120" height="120">
+    <div>
+      <h2>Tomasz Żelezny</h2>
+      <p class="role">Scrum Master · Agile Coach</p>
+      <p>Pomagam zespołom robić mniej rzeczy naraz i kończyć więcej. Piszę o przepływie pracy, decyzjach i o tym, gdzie znika wysiłek zespołów.</p>
+      <p><a href="/o-mnie/">Więcej o mnie</a></p>
+    </div>
+  </div>
+  <div class="inline-cta">
+    <p>Twój zespół może więcej niż dowozi.</p>
+    <a class="btn btn-primary" href="/twoj-zespol-moze-wiecej/">Zobacz, jak pomagam</a>
+  </div>
+</section>
+
+  </article>
+</div>
+</div>
+
+    </div>
+
+    
+
+    <div id="footer" class="page__footer">
+      <footer>
+        <!-- start custom footer snippets -->
+
+<!-- end custom footer snippets -->
+        
+
+<div class="page__footer-copyright">&copy; 2026 Tomasz Żelezny. Powstało dzięki <a href="https://jekyllrb.com" rel="nofollow">Jekyll</a> &amp; <a href="https://mademistakes.com/work/minimal-mistakes-jekyll-theme/" rel="nofollow">Minimal Mistakes</a>.</div>
+
+      </footer>
+    </div>
+
+    
+  <script src="/assets/js/main.min.js"></script>
+
+
+
+
+
+
+
+
+
+
+  </body>
+</html>
