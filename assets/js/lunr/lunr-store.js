@@ -970,4 +970,10 @@ var store = [{
         "tags": ["bezpieczeństwo","podatności","priorytety","AI","Bill Gates"],
         "url": "/blog/2026-12-10-ten-o-bezpieczenstwie-przed-featurem/",
         "teaser": null
+      },{
+        "title": "Ten o tym, co zmieniło AI",
+        "excerpt":"W poprzednim wpisie serii zostawiłem pytanie: co da więcej korzyści, użyć AI do pogłębienia swojej specjalizacji czy do poszerzenia umiejętności o sąsiednie dziedziny? Na slajdzie „Co mamy dziś?” wymieniam trzy zmiany: szybki i szeroki dostęp do informacji, tworzenie rozwiązań cyfrowych, które przestaje być domeną wyłącznie specjalistów, i łatwe uzupełnianie własnych...","categories": ["Zarządzanie produktem"],
+        "tags": ["inżynier produktu","developer","AI","specjalizacja","produktywność"],
+        "url": "/blog/2026-12-11-ten-o-tym-co-zmienilo-ai/",
+        "teaser": null
       }]
