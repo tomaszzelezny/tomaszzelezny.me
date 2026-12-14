@@ -44,16 +44,28 @@
     }, { passive: true });
     window.addEventListener('resize', odswiez);
 
-    // Pełny ekran: <dialog> leży w górnej warstwie, więc transformy animacji mu nie szkodzą; klik zamyka
+    // Pełny ekran: <dialog> leży w górnej warstwie, więc transformy animacji mu nie szkodzą.
+    // Strzałki, ←/→ i przesunięcie palcem zmieniają krok; klik w grafikę, ✕ albo Esc zamyka; strona pod spodem stoi.
     var dlg = g.querySelector('.galeria-zoom');
     var zbtn = g.querySelector('.galeria-zoom-btn');
     if (dlg && dlg.showModal && zbtn) {
       var zimg = dlg.querySelector('img');
-      var zliczone = false;
-      function otworz(i) {
-        var src = slajdy[i].querySelector('img');
+      var fprev = dlg.querySelector('.galeria-fs-prev');
+      var fnext = dlg.querySelector('.galeria-fs-next');
+      var flicz = dlg.querySelector('.galeria-fs-licznik');
+      var zi = 0, zliczone = false, html = document.documentElement;
+      function pokaz(i) {
+        zi = Math.min(Math.max(i, 0), n - 1);
+        var src = slajdy[zi].querySelector('img');
         zimg.src = src.currentSrc || src.src;
         zimg.alt = src.alt;
+        flicz.textContent = (zi + 1) + ' / ' + n;
+        fprev.disabled = zi === 0;
+        fnext.disabled = zi === n - 1;
+      }
+      function otworz(i) {
+        pokaz(i);
+        html.style.overflow = 'hidden'; document.body.style.overflow = 'hidden';
         dlg.showModal();
         if (!zliczone) {
           zliczone = true;
@@ -65,8 +77,30 @@
       Array.prototype.forEach.call(slajdy, function (sl, i) {
         sl.querySelector('img').addEventListener('click', function () { otworz(i); });
       });
-      dlg.addEventListener('click', function () { dlg.close(); });
-      dlg.addEventListener('close', function () { zbtn.focus(); });
+      fprev.addEventListener('click', function (e) { e.stopPropagation(); pokaz(zi - 1); track(); });
+      fnext.addEventListener('click', function (e) { e.stopPropagation(); pokaz(zi + 1); track(); });
+      dlg.querySelector('.galeria-fs-zamknij').addEventListener('click', function (e) { e.stopPropagation(); dlg.close(); });
+      var sx = null, sy = 0, przesuniecie = 0;
+      dlg.addEventListener('touchstart', function (e) { sx = e.touches[0].clientX; sy = e.touches[0].clientY; }, { passive: true });
+      dlg.addEventListener('touchend', function (e) {
+        if (sx === null) return;
+        var dx = e.changedTouches[0].clientX - sx, dy = e.changedTouches[0].clientY - sy;
+        sx = null;
+        if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy)) { przesuniecie = Date.now(); pokaz(zi + (dx < 0 ? 1 : -1)); track(); }
+      });
+      dlg.addEventListener('click', function () {
+        if (Date.now() - przesuniecie < 500) return; // klik po przesunięciu palcem nie zamyka
+        dlg.close();
+      });
+      dlg.addEventListener('keydown', function (e) {
+        if (e.key === 'ArrowRight') { e.preventDefault(); pokaz(zi + 1); track(); }
+        if (e.key === 'ArrowLeft') { e.preventDefault(); pokaz(zi - 1); track(); }
+      });
+      dlg.addEventListener('close', function () {
+        html.style.overflow = ''; document.body.style.overflow = '';
+        tor.scrollTo({ left: zi * tor.clientWidth, behavior: 'instant' });
+        zbtn.focus({ preventScroll: true });
+      });
     } else if (zbtn) {
       zbtn.hidden = true;
     }
