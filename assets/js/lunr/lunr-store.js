@@ -6,19 +6,19 @@ var store = [{
         "teaser": null
       },{
         "title": "Ten o effortcie i timelinie",
-        "excerpt":"Jedną z rzeczy, na które zwracam uwagę podczas różnych rozmów, jest rozróżnianie “effortu” od “timeline’u”. Jakoś tak naturalnie wychodzi, że na pytanie “Jak to jest duże?” często słyszy się odpowiedź: “4h” albo “No, tak z tydzień pracy”. W moim mniemaniu używanie jednostki związanej z czasem wprowadza nas w myślenie: “Na...","categories": ["Zarządzanie produktem"],
+        "excerpt":"Jedną z rzeczy, na które zwracam uwagę podczas różnych rozmów, jest rozróżnianie “effortu” od “timeline’u”. Jakoś tak naturalnie wychodzi, że na pytanie “Jak to jest duże?” często słyszy się odpowiedź: “4h” albo “No, tak z tydzień pracy”. W moim mniemaniu używanie jednostki związanej z czasem wprowadza nas w myślenie: “Na...","categories": ["Zarządzanie projektami"],
         "tags": ["estymacje","effort","timeline","koszty"],
         "url": "/blog/2025-02-13-ten-o-effortcie-i-timelinie/",
         "teaser": null
       },{
         "title": "Ten o efektywności w cieniu",
-        "excerpt":"Efektywność naraża bezpieczeństwo? Zazwyczaj uważamy jednak, że to bezpieczeństwo ogranicza efektywność. Więc jak to jest? Ostatnio wpadł mi w ręce temat związany z Shadow IT – w skrócie, chodzi o używanie w firmach narzędzi niezaakceptowanych do użytku. Przypadki i przyczyny bywają różne. Jednym z ciekawszych powodów używania narzędzi z grupy...","categories": ["Zarządzanie produktem"],
+        "excerpt":"Efektywność naraża bezpieczeństwo? Zazwyczaj uważamy jednak, że to bezpieczeństwo ogranicza efektywność. Więc jak to jest? Ostatnio wpadł mi w ręce temat związany z Shadow IT – w skrócie, chodzi o używanie w firmach narzędzi niezaakceptowanych do użytku. Przypadki i przyczyny bywają różne. Jednym z ciekawszych powodów używania narzędzi z grupy...","categories": ["Organizacja i systemy"],
         "tags": ["Shadow IT","bezpieczeństwo","efektywność"],
         "url": "/blog/2025-02-21-ten-o-efektywnosci-w-cieniu/",
         "teaser": null
       },{
         "title": "Ten o zerojedynkowym myśleniu",
-        "excerpt":"Moim zdaniem, interesujące jest to, jak często w rozmowach o rozwiązaniach technologicznych widzimy podejścia oparte na dwóch skrajnych opcjach. Skupianie się wyłącznie na tych przeciwstawnych biegunach pomija całe spektrum możliwości, które istnieją pomiędzy nimi. To zjawisko, znane jako „dychotomia myślenia”, jest jednym z błędów poznawczych. Natknąłem się na to pojęcie...","categories": ["Zarządzanie produktem"],
+        "excerpt":"Moim zdaniem, interesujące jest to, jak często w rozmowach o rozwiązaniach technologicznych widzimy podejścia oparte na dwóch skrajnych opcjach. Skupianie się wyłącznie na tych przeciwstawnych biegunach pomija całe spektrum możliwości, które istnieją pomiędzy nimi. To zjawisko, znane jako „dychotomia myślenia”, jest jednym z błędów poznawczych. Natknąłem się na to pojęcie...","categories": ["Myślenie i nauka"],
         "tags": ["dychotomia myślenia","błędy poznawcze","podejmowanie decyzji"],
         "url": "/blog/2025-03-03-ten-o-zerojedynkowym-mysleniu/",
         "teaser": null
@@ -30,7 +30,7 @@ var store = [{
         "teaser": null
       },{
         "title": "Ten o niewykonanej pracy",
-        "excerpt":"Dużo mówimy o Agile, aby tam dojść trzeba najpierw zrozumieć Lean. To nie przypadek, że zwinne podejścia czerpią z lean managementu - obie filozofie dzielą wspólne DNA. Ten, kto zajrzał w Zasady Zwinnego Manifestu zauważył (lub mógł zauważyć) zasadę “Simplicity—the art of maximizing the amount of work not done—is essential”...","categories": ["Zarządzanie produktem"],
+        "excerpt":"Dużo mówimy o Agile, aby tam dojść trzeba najpierw zrozumieć Lean. To nie przypadek, że zwinne podejścia czerpią z lean managementu - obie filozofie dzielą wspólne DNA. Ten, kto zajrzał w Zasady Zwinnego Manifestu zauważył (lub mógł zauważyć) zasadę “Simplicity—the art of maximizing the amount of work not done—is essential”...","categories": ["Zarządzanie projektami"],
         "tags": ["Lean","Agile","marnotrawstwo"],
         "url": "/blog/2025-03-19-ten-o-niewykonanej-pracy/",
         "teaser": null
@@ -108,7 +108,7 @@ var store = [{
         "teaser": null
       },{
         "title": "Ten o modelach mentalnych",
-        "excerpt":"Masz je Ty, mam i ja. Modele mentalne, czyli nasze niewidzialne, uproszczone obrazy świata. Czym są modele mentalne? Naszymi „mapami” rzeczywistości. Pomagają interpretować świat, podejmować decyzje i przewidywać skutki działań. To jednak tylko uproszczenia rzeczywistości. Psycholog Philip Johnson-Laird opisał w 1983 roku, że rozumujemy, budując w głowie małe modele sytuacji...","categories": ["Zarządzanie produktem"],
+        "excerpt":"Masz je Ty, mam i ja. Modele mentalne, czyli nasze niewidzialne, uproszczone obrazy świata. Czym są modele mentalne? Naszymi „mapami” rzeczywistości. Pomagają interpretować świat, podejmować decyzje i przewidywać skutki działań. To jednak tylko uproszczenia rzeczywistości. Psycholog Philip Johnson-Laird opisał w 1983 roku, że rozumujemy, budując w głowie małe modele sytuacji...","categories": ["Myślenie i nauka"],
         "tags": ["modele mentalne","myślenie","UX","zmiana","Peter Senge"],
         "url": "/blog/2025-06-24-ten-o-modelach-mentalnych/",
         "teaser": null
@@ -126,7 +126,7 @@ var store = [{
         "teaser": null
       },{
         "title": "Ten o nadprodukcji w security",
-        "excerpt":"Pracowałem nad materiałami o marnotrawstwach w Lean i zatrzymałem się na jednej myśli. Lean uczy ograniczania nadprodukcji, czyli tworzenia dokładnie tyle, ile potrzeba, i dokładnie wtedy, kiedy potrzeba. Czy to podejście da się stosować wszędzie? Czym jest nadprodukcja w Lean? Robieniem więcej, wcześniej albo szybciej, niż potrzebuje następny krok. Taiichi...","categories": ["Zarządzanie produktem"],
+        "excerpt":"Pracowałem nad materiałami o marnotrawstwach w Lean i zatrzymałem się na jednej myśli. Lean uczy ograniczania nadprodukcji, czyli tworzenia dokładnie tyle, ile potrzeba, i dokładnie wtedy, kiedy potrzeba. Czy to podejście da się stosować wszędzie? Czym jest nadprodukcja w Lean? Robieniem więcej, wcześniej albo szybciej, niż potrzebuje następny krok. Taiichi...","categories": ["Zarządzanie projektami"],
         "tags": ["Lean","marnotrawstwo","nadprodukcja","bezpieczeństwo","ryzyko"],
         "url": "/blog/2025-07-16-ten-o-nadprodukcji-w-security/",
         "teaser": null
@@ -156,7 +156,7 @@ var store = [{
         "teaser": null
       },{
         "title": "Ten o adopcji w czasach AI",
-        "excerpt":"AI zmienia tworzenie produktów cyfrowych. Czy rozwiązuje jednak problem, który naprawdę nas ogranicza? Coraz częściej słyszymy, że AI pozwala budować szybciej, taniej i przy mniejszym zaangażowaniu zespołów technicznych. Brzmi jak przyszłość. Jest jednak temat, który ginie w tym entuzjazmie: adopcja. Dlaczego więcej produktów nie oznacza większej konsumpcji? Bo ograniczenie leży...","categories": ["Zarządzanie produktem"],
+        "excerpt":"AI zmienia tworzenie produktów cyfrowych. Czy rozwiązuje jednak problem, który naprawdę nas ogranicza? Coraz częściej słyszymy, że AI pozwala budować szybciej, taniej i przy mniejszym zaangażowaniu zespołów technicznych. Brzmi jak przyszłość. Jest jednak temat, który ginie w tym entuzjazmie: adopcja. Dlaczego więcej produktów nie oznacza większej konsumpcji? Bo ograniczenie leży...","categories": ["Myślenie i nauka"],
         "tags": ["AI","adopcja","zarządzanie zmianą","produkt cyfrowy","dyfuzja innowacji"],
         "url": "/blog/2025-08-06-ten-o-adopcji-w-czasach-ai/",
         "teaser": null
@@ -306,7 +306,7 @@ var store = [{
         "teaser": null
       },{
         "title": "Ten o czekaniu między zespołami",
-        "excerpt":"Ostatnio siedzę z managerem przy kawie, a on tak do mnie: „Każdy zespół robi swoje, szybko, efektywnie, ale jakoś tematy się ciągną”. Spojrzałem mu w oczy i powiedziałem: DELAY. Ten niewidzialny zabójca każdego Value Streamu. Składnik, którego nikt nie planuje, ale który jest wszędzie. Pamiętam projekt sprzed roku. Zespół A...","categories": ["Zarządzanie produktem"],
+        "excerpt":"Ostatnio siedzę z managerem przy kawie, a on tak do mnie: „Każdy zespół robi swoje, szybko, efektywnie, ale jakoś tematy się ciągną”. Spojrzałem mu w oczy i powiedziałem: DELAY. Ten niewidzialny zabójca każdego Value Streamu. Składnik, którego nikt nie planuje, ale który jest wszędzie. Pamiętam projekt sprzed roku. Zespół A...","categories": ["Zarządzanie projektami"],
         "tags": ["value stream","przepływ pracy","opóźnienia","zespoły"],
         "url": "/blog/2025-11-04-ten-o-czekaniu-miedzy-zespolami/",
         "teaser": null
@@ -354,7 +354,7 @@ var store = [{
         "teaser": null
       },{
         "title": "Ten o małych poprawkach",
-        "excerpt":"Małych poprawek się nie świętuje, a to one dają przewagę. Wczoraj ktoś w teamie skrócił proces onboardingu o 10 minut. Inny uprościł formularz o jedno pole. Kolejny zaktualizował przestarzałą dokumentację. Nikt tego nie zauważył. Nikt nie gratulował. Za 6 miesięcy, kiedy suma takich „niewidocznych” zmian sprawi, że klienci przestaną uciekać...","categories": ["Zarządzanie produktem"],
+        "excerpt":"Małych poprawek się nie świętuje, a to one dają przewagę. Wczoraj ktoś w teamie skrócił proces onboardingu o 10 minut. Inny uprościł formularz o jedno pole. Kolejny zaktualizował przestarzałą dokumentację. Nikt tego nie zauważył. Nikt nie gratulował. Za 6 miesięcy, kiedy suma takich „niewidocznych” zmian sprawi, że klienci przestaną uciekać...","categories": ["Scrum i Agile"],
         "tags": ["ciągłe doskonalenie","świętowanie","zespół"],
         "url": "/blog/2026-01-20-ten-o-malych-poprawkach/",
         "teaser": null
@@ -396,7 +396,7 @@ var store = [{
         "teaser": null
       },{
         "title": "Ten o 10% na refinement",
-        "excerpt":"Czy pamiętasz jeszcze te 10% na refinement? W starszych wersjach Scrum Guide’a widniał zapis: „Refinement zazwyczaj nie zajmuje więcej niż 10% pojemności zespołu deweloperskiego”. Liczba ta u różnych osób, z różną dbałością o literę prawa, była pilnowana niemal religijnie. Skąd się wzięło 10%? Dziś warto zadać sobie pytanie: czym właściwie...","categories": ["Zarządzanie produktem"],
+        "excerpt":"Czy pamiętasz jeszcze te 10% na refinement? W starszych wersjach Scrum Guide’a widniał zapis: „Refinement zazwyczaj nie zajmuje więcej niż 10% pojemności zespołu deweloperskiego”. Liczba ta u różnych osób, z różną dbałością o literę prawa, była pilnowana niemal religijnie. Skąd się wzięło 10%? Dziś warto zadać sobie pytanie: czym właściwie...","categories": ["Scrum i Agile"],
         "tags": ["Scrum","refinement","backlog","Takeuchi i Nonaka"],
         "url": "/blog/2026-02-12-ten-o-10-procentach-na-refinement/",
         "teaser": null
@@ -474,7 +474,7 @@ var store = [{
         "teaser": null
       },{
         "title": "Ten o świętowaniu",
-        "excerpt":"W ciągłym dostarczaniu nie ma mety. Rozmawiałem kiedyś z Product Ownerem, który powiedział: „Nie ma dużych okazji do świętowania.” I to zdanie zostało ze mną. Możliwe, że miał rację. W ciągłym dostarczaniu i rozwoju nie ma mety. Backlog nie znika. Każda domknięta funkcja otwiera trzy kolejne. Nie ma dnia, w...","categories": ["Zarządzanie produktem"],
+        "excerpt":"W ciągłym dostarczaniu nie ma mety. Rozmawiałem kiedyś z Product Ownerem, który powiedział: „Nie ma dużych okazji do świętowania.” I to zdanie zostało ze mną. Możliwe, że miał rację. W ciągłym dostarczaniu i rozwoju nie ma mety. Backlog nie znika. Każda domknięta funkcja otwiera trzy kolejne. Nie ma dnia, w...","categories": ["Scrum i Agile"],
         "tags": ["Continuous Delivery","Zespół","Kultura","Agile"],
         "url": "/blog/2026-03-31-nie-ma-duzych-okazji/",
         "teaser": null
@@ -486,19 +486,19 @@ var store = [{
         "teaser": null
       },{
         "title": "Ten o przedwczesnej optymalizacji",
-        "excerpt":"Przedwczesna optymalizacja jest źródłem wszelkiego zła — Donald Knuth, 1974 Knuth napisał to w 1974, o kodzie. Część ludzi zna ten cytat. Mało kto stosuje go poza programowaniem. A szkoda — bo ten sam błąd pojawia się w produktach, procesach i zespołach. Pod innymi nazwami. Zanim cokolwiek usprawnisz — zadaj...","categories": ["Zarządzanie produktem"],
+        "excerpt":"Przedwczesna optymalizacja jest źródłem wszelkiego zła — Donald Knuth, 1974 Knuth napisał to w 1974, o kodzie. Część ludzi zna ten cytat. Mało kto stosuje go poza programowaniem. A szkoda — bo ten sam błąd pojawia się w produktach, procesach i zespołach. Pod innymi nazwami. Zanim cokolwiek usprawnisz — zadaj...","categories": ["Zarządzanie projektami"],
         "tags": ["Optymalizacja","Procesy","Zarządzanie zespołem"],
         "url": "/blog/2026-04-07-przedwczesna-optymalizacja/",
         "teaser": null
       },{
         "title": "Ten o agile i opcjonalności",
-        "excerpt":"Agile nie jest zwinny. Jest opcjonalny. Agile nie jest zwinny. Jest opcjonalny. I to jest całkowicie inna rzecz. Jest takie pojęcie z finansów: opcjonalność. Opcja to prawo — ale nie obowiązek — do zrobienia czegoś w przyszłości. Płacisz za tę możliwość z góry, niewiele. W zamian twoja strata jest ograniczona,...","categories": ["Zarządzanie produktem"],
+        "excerpt":"Agile nie jest zwinny. Jest opcjonalny. Agile nie jest zwinny. Jest opcjonalny. I to jest całkowicie inna rzecz. Jest takie pojęcie z finansów: opcjonalność. Opcja to prawo — ale nie obowiązek — do zrobienia czegoś w przyszłości. Płacisz za tę możliwość z góry, niewiele. W zamian twoja strata jest ograniczona,...","categories": ["Scrum i Agile"],
         "tags": ["Agile","Procesy","Zarządzanie zespołem"],
         "url": "/blog/2026-04-09-agile-opcjonalnosc/",
         "teaser": null
       },{
         "title": "Ten o tym, co jest ważniejsze",
-        "excerpt":"Mózg czy serce? Które jest ważniejsze? Można by się zastanawiać, co jest ważniejsze — IT czy biznes. Ale to złe pytanie. To jak pytać, czy ważniejszy jest mózg czy serce. Mózg przetwarza informacje, podejmuje decyzje, steruje. Serce pompuje krew, dostarcza tlen, utrzymuje wszystko przy życiu. Każde ma swoją rolę. Żadne...","categories": ["Zarządzanie produktem"],
+        "excerpt":"Mózg czy serce? Które jest ważniejsze? Można by się zastanawiać, co jest ważniejsze — IT czy biznes. Ale to złe pytanie. To jak pytać, czy ważniejszy jest mózg czy serce. Mózg przetwarza informacje, podejmuje decyzje, steruje. Serce pompuje krew, dostarcza tlen, utrzymuje wszystko przy życiu. Każde ma swoją rolę. Żadne...","categories": ["Myślenie i nauka"],
         "tags": ["IT","Biznes","Współpraca"],
         "url": "/blog/2026-04-14-mozg-czy-serce/",
         "teaser": null
@@ -510,7 +510,7 @@ var store = [{
         "teaser": null
       },{
         "title": "Ten o zrozumieniu kontekstu",
-        "excerpt":"&ldquo;Dlaczego to działa?&rdquo; zamiast &ldquo;Jak to działa?&rdquo; U innych działa. U mnie już niekoniecznie. Nie dlatego, że naśladowanie jest złe. Dlatego, że naśladowanie bez rozumienia kontekstu to heurystyka użyta ślepo. Heurystyka to skrót poznawczy — uproszczona reguła, która pozwala podjąć decyzję bez analizowania wszystkiego od zera. Zamiast rozumieć problem głęboko,...","categories": ["Zarządzanie produktem"],
+        "excerpt":"&ldquo;Dlaczego to działa?&rdquo; zamiast &ldquo;Jak to działa?&rdquo; U innych działa. U mnie już niekoniecznie. Nie dlatego, że naśladowanie jest złe. Dlatego, że naśladowanie bez rozumienia kontekstu to heurystyka użyta ślepo. Heurystyka to skrót poznawczy — uproszczona reguła, która pozwala podjąć decyzję bez analizowania wszystkiego od zera. Zamiast rozumieć problem głęboko,...","categories": ["Myślenie i nauka"],
         "tags": ["Kontekst","Heurystyka","Myślenie","Nauka"],
         "url": "/blog/2026-04-21-zrozumienie-kontekstu/",
         "teaser": null
@@ -528,7 +528,7 @@ var store = [{
         "teaser": null
       },{
         "title": "Ten o niewidocznej transparencji",
-        "excerpt":"Widoczność to nie transparencja Widoczność to tablica z taskami. Transparencja to wiedzieć, dlaczego ten task w ogóle istnieje. Widoczność to raport ze statusem. Transparencja to wiedzieć, co rozważano i odrzucono zanim ten status powstał. Transparencja nie jest synonimem “wszyscy widzą wszystko”. Jest synonimem: wiemy, dlaczego takie decyzje zostały podjęte. Bez...","categories": ["Zarządzanie produktem"],
+        "excerpt":"Widoczność to nie transparencja Widoczność to tablica z taskami. Transparencja to wiedzieć, dlaczego ten task w ogóle istnieje. Widoczność to raport ze statusem. Transparencja to wiedzieć, co rozważano i odrzucono zanim ten status powstał. Transparencja nie jest synonimem “wszyscy widzą wszystko”. Jest synonimem: wiemy, dlaczego takie decyzje zostały podjęte. Bez...","categories": ["Organizacja i systemy"],
         "tags": ["Transparencja","Komunikacja","Organizacja","Procesy","Zarządzanie"],
         "url": "/blog/2026-04-30-ten-o-niewidocznej-transparencji/",
         "teaser": null
@@ -540,13 +540,13 @@ var store = [{
         "teaser": null
       },{
         "title": "Ten o spotkaniu, które nie mogło być mailem",
-        "excerpt":"Przy muralu można dyskutować i decydować w tym samym momencie. Widać, gdzie jest zgoda. Widać, gdzie jest napięcie. To spotkanie nie mogło być mailem.” Słyszysz to rzadko. Znacznie częściej słyszysz odwrotne twierdzenie. Cytat: “To spotkanie nie mogło być mailem. Ale bywa, że to prawda. Ustalaliśmy nowy kierunek strony. Piętnaście osób...","categories": ["Zarządzanie produktem"],
+        "excerpt":"Przy muralu można dyskutować i decydować w tym samym momencie. Widać, gdzie jest zgoda. Widać, gdzie jest napięcie. To spotkanie nie mogło być mailem.” Słyszysz to rzadko. Znacznie częściej słyszysz odwrotne twierdzenie. Cytat: “To spotkanie nie mogło być mailem. Ale bywa, że to prawda. Ustalaliśmy nowy kierunek strony. Piętnaście osób...","categories": ["Organizacja i systemy"],
         "tags": ["komunikacja","decyzje","zespoły","synchronizacja"],
         "url": "/blog/2026-05-12-ten-o-spotkaniu-ktore/",
         "teaser": null
       },{
         "title": "Ten o stylu zarządzania",
-        "excerpt":"Deming widział to inaczej: około 94% problemów należy do systemu, a nie do ludzi. Tayloryzm dał nam normy i czas pracy mierzony w sekundach. Mierzenie miało sens — stanowisko można było usprawnić. Problem w tym, co z tymi pomiarami zrobiono potem: założono, że człowiek jest elementem do zoptymalizowania, nie źródłem...","categories": ["Zarządzanie produktem"],
+        "excerpt":"Deming widział to inaczej: około 94% problemów należy do systemu, a nie do ludzi. Tayloryzm dał nam normy i czas pracy mierzony w sekundach. Mierzenie miało sens — stanowisko można było usprawnić. Problem w tym, co z tymi pomiarami zrobiono potem: założono, że człowiek jest elementem do zoptymalizowania, nie źródłem...","categories": ["Zarządzanie"],
         "tags": ["Deming","Tayloryzm","kultura organizacyjna"],
         "url": "/blog/2026-05-12-ten-o-stylu-zarzadzania/",
         "teaser": null
@@ -600,7 +600,7 @@ var store = [{
         "teaser": null
       },{
         "title": "Ten o Scrumie i ryzyku",
-        "excerpt":"Scrum nie jest metodyką zarządzania. Jest sposobem na pozyskiwanie informacji zwrotnej i korektę. Sprint ma określoną długość, żeby zobaczyć, czy idziesz w dobrym kierunku, zanim zajdziesz za daleko. Iteracyjno-inkrementalne podejście to sposób na mitygację ryzyka. Skupiasz się na tym, co najważniejsze, zanim zajmiesz się resztą tematów. Budujesz kawałek, sprawdzasz, czy...","categories": ["Zarządzanie produktem"],
+        "excerpt":"Scrum nie jest metodyką zarządzania. Jest sposobem na pozyskiwanie informacji zwrotnej i korektę. Sprint ma określoną długość, żeby zobaczyć, czy idziesz w dobrym kierunku, zanim zajdziesz za daleko. Iteracyjno-inkrementalne podejście to sposób na mitygację ryzyka. Skupiasz się na tym, co najważniejsze, zanim zajmiesz się resztą tematów. Budujesz kawałek, sprawdzasz, czy...","categories": ["Scrum i Agile"],
         "tags": ["Scrum","Agile","ryzyko","iteracja"],
         "url": "/blog/2026-06-23-ten-o-scrumie-i-ryzyku/",
         "teaser": null
@@ -660,31 +660,31 @@ var store = [{
         "teaser": null
       },{
         "title": "Ten o sudoku",
-        "excerpt":"Piątek, głowa w połowie już przy weekendzie, i wpada mi do ręki sudoku. I tak myślę, że organizacja działa podobnie. To, że wypełniłeś jeden kwadrat poprawnie, nie znaczy, że rozwiązałeś całą planszę. Dlaczego w sudoku nie ma ruchu lokalnego? Bo każda cyfra działa w trzech wymiarach naraz. Kiedy wpisujesz cyfrę,...","categories": ["Organizacja i systemy"],
+        "excerpt":"Piątek, głowa w połowie już przy weekendzie, i wpada mi do ręki sudoku. I tak myślę, że organizacja działa podobnie. To, że wypełniłeś jeden kwadrat poprawnie, nie znaczy, że rozwiązałeś całą planszę. Dlaczego w sudoku nie ma ruchu lokalnego? Bo każda cyfra działa w trzech wymiarach naraz. Kiedy wpisujesz cyfrę,...","categories": ["Organizacja i systemy","Marka osobista"],
         "tags": ["kultura organizacyjna","myślenie systemowe","zmiana","złożoność"],
         "url": "/blog/2026-08-07-ten-o-sudoku/",
         "teaser": null
       },{
         "title": "Ten o resolverze z wyboru i z przymusu",
-        "excerpt":"Resolver z wyboru? Na Kubie z niedoboru wyłoniło się pewne podejście: resolver. Dosłownie znaczy „rozwiązać”. W praktyce znaczy coś więcej — załatwić, ogarnąć, dorwać, sklecić z tego, co akurat jest pod ręką. Zepsuł się alternator w Ładzie z 1983 roku? Ktoś w dzielnicy ma kuzyna, który wie, gdzie leży część...","categories": ["Zarządzanie produktem","Kultura organizacyjna"],
+        "excerpt":"Resolver z wyboru? Na Kubie z niedoboru wyłoniło się pewne podejście: resolver. Dosłownie znaczy „rozwiązać”. W praktyce znaczy coś więcej — załatwić, ogarnąć, dorwać, sklecić z tego, co akurat jest pod ręką. Zepsuł się alternator w Ładzie z 1983 roku? Ktoś w dzielnicy ma kuzyna, który wie, gdzie leży część...","categories": ["Organizacja i systemy","Kultura organizacyjna"],
         "tags": ["autonomia","odpowiedzialność","systemy","decyzje"],
         "url": "/blog/2026-08-11-resolver-choice-vs-necessity/",
         "teaser": null
       },{
         "title": "Ten o specjalistach i rozmytej odpowiedzialności",
-        "excerpt":"Wyobraź sobie zespół złożony z samych świetnych specjalistów. Wyobraź sobie zespół złożony z samych świetnych specjalistów. Każdy jest najlepszy w swojej wąskiej działce. Brzmi jak marzenie — a jednak im lepiej dobrana specjalizacja, tym łatwiej o sytuację, w której coś się sypie, a mimo to nikt nie jest winny. To...","categories": ["Zarządzanie produktem","Kultura organizacyjna"],
+        "excerpt":"Wyobraź sobie zespół złożony z samych świetnych specjalistów. Wyobraź sobie zespół złożony z samych świetnych specjalistów. Każdy jest najlepszy w swojej wąskiej działce. Brzmi jak marzenie — a jednak im lepiej dobrana specjalizacja, tym łatwiej o sytuację, w której coś się sypie, a mimo to nikt nie jest winny. To...","categories": ["Organizacja i systemy","Kultura organizacyjna"],
         "tags": ["odpowiedzialność","specjalizacja","ryzyko","zarządzanie","systemy"],
         "url": "/blog/2026-08-13-specjalizacja-odpowiedzialnosc/",
         "teaser": null
       },{
         "title": "Ten o różnicy między grupą a zespołem",
-        "excerpt":"Grupa dzieli zadania. Zespół dzieli cel. Można postawić dziesięć osób przy jednej tablicy i wciąż nie mieć zespołu. Wystarczy, że każda z nich pracuje w imię czegoś innego. Jedna chce zamknąć swój ticket. Druga pilnuje, żeby jej moduł był najczystszy w repozytorium. Trzecia dba o to, żeby jej dział wyrobił...","categories": ["Zarządzanie produktem","Kultura organizacyjna"],
+        "excerpt":"Grupa dzieli zadania. Zespół dzieli cel. Można postawić dziesięć osób przy jednej tablicy i wciąż nie mieć zespołu. Wystarczy, że każda z nich pracuje w imię czegoś innego. Jedna chce zamknąć swój ticket. Druga pilnuje, żeby jej moduł był najczystszy w repozytorium. Trzecia dba o to, żeby jej dział wyrobił...","categories": ["Organizacja i systemy","Kultura organizacyjna"],
         "tags": ["cel","zespół","wspólny cel","optymalizacja","system"],
         "url": "/blog/2026-08-18-grupa-vs-zespol-wspolny-cel/",
         "teaser": null
       },{
         "title": "Ten o tym ile może kosztować brak jednego zdania",
-        "excerpt":"Uwaga: Artykuł odnosi się do Scrum Guide 2017 (19 stron). W wersji 2020 Sprint Goal wzmocniono, czyniąc go osobnym komponentem Sprint Backlogu i trzecim tematem Sprint Planning, obok “Co” i “Jak” pojawiło się “Dlaczego”. Mały eksperyment na start. Otwórz Scrum Guide, te dziewiętnaście stron, i policz, ile razy pada w...","categories": ["Zarządzanie produktem","Scrum"],
+        "excerpt":"Uwaga: Artykuł odnosi się do Scrum Guide 2017 (19 stron). W wersji 2020 Sprint Goal wzmocniono, czyniąc go osobnym komponentem Sprint Backlogu i trzecim tematem Sprint Planning, obok “Co” i “Jak” pojawiło się “Dlaczego”. Mały eksperyment na start. Otwórz Scrum Guide, te dziewiętnaście stron, i policz, ile razy pada w...","categories": ["Scrum i Agile","Scrum"],
         "tags": ["Sprint Goal","cel sprintu","scrum","zarządzanie produktem","zespół"],
         "url": "/blog/2026-08-19-cel-sprintu/",
         "teaser": null
@@ -702,55 +702,55 @@ var store = [{
         "teaser": null
       },{
         "title": "Ten o przewidywalności, która buduje zaufanie",
-        "excerpt":"Szybkość robi wrażenie. Przewidywalność buduje zaufanie. Weźmy zespół, któremu w ciągu dwóch lat mediana cycle time spadła z 21 do 14 dni. Wygląda to na sukces i dobrze jest nim się cieszyć. W tym samym czasie 85. percentyl urósł z 61 do 83 dni. Połowa elementów kończy się w dwa...","categories": ["Zarządzanie produktem"],
+        "excerpt":"Szybkość robi wrażenie. Przewidywalność buduje zaufanie. Weźmy zespół, któremu w ciągu dwóch lat mediana cycle time spadła z 21 do 14 dni. Wygląda to na sukces i dobrze jest nim się cieszyć. W tym samym czasie 85. percentyl urósł z 61 do 83 dni. Połowa elementów kończy się w dwa...","categories": ["Zarządzanie projektami"],
         "tags": ["przewidywalność","cycle time","percentyle","prognozowanie"],
         "url": "/blog/2026-09-25-szybkosc-robi-wrazenie-przewidywalnosc-buduje/",
         "teaser": null
       },{
         "title": "Ten o tym czy kolumna Blocked rozwiązuje problem",
-        "excerpt":"Zespół wprowadził tam kolumnę Blocked, bo zadania za długo wisiały w realizacji. Część pracy wykonana, budżet poszedł, a potem pojawiło się czekanie. Jeśli coś czekało na zewnętrzną firmę albo na inny zespół, trafiało na bok, żeby nie zawyżało pracy w toku i nie straszyło wiekiem na tablicy. Sprawdziłem w historii...","categories": ["Zarządzanie produktem"],
+        "excerpt":"Zespół wprowadził tam kolumnę Blocked, bo zadania za długo wisiały w realizacji. Część pracy wykonana, budżet poszedł, a potem pojawiło się czekanie. Jeśli coś czekało na zewnętrzną firmę albo na inny zespół, trafiało na bok, żeby nie zawyżało pracy w toku i nie straszyło wiekiem na tablicy. Sprawdziłem w historii...","categories": ["Zarządzanie projektami"],
         "tags": ["blocked","przepływ pracy","cycle time","tablica"],
         "url": "/blog/2026-09-30-ten-o-tym-czy-kolumna/",
         "teaser": null
       },{
         "title": "Ten o trzech pytaniach w jednym",
-        "excerpt":"„Jak to jest duże?” „No, tak z 2 dni.” Tydzień później ktoś pyta, czemu jeszcze nie ma. I obie strony mają trochę racji. Odpowiedź w dniach sprawiła, że pytający usłyszał „Kiedy to dostanę?”. A możliwe, że chciał wiedzieć jeszcze coś innego: „Ile to będzie kosztować?”. Tyle że „2 dni” nie...","categories": ["Zarządzanie produktem"],
+        "excerpt":"„Jak to jest duże?” „No, tak z 2 dni.” Tydzień później ktoś pyta, czemu jeszcze nie ma. I obie strony mają trochę racji. Odpowiedź w dniach sprawiła, że pytający usłyszał „Kiedy to dostanę?”. A możliwe, że chciał wiedzieć jeszcze coś innego: „Ile to będzie kosztować?”. Tyle że „2 dni” nie...","categories": ["Zarządzanie projektami"],
         "tags": ["estymacje","effort","termin","koszty"],
         "url": "/blog/2026-10-05-ten-o-trzech-pytaniach/",
         "teaser": null
       },{
         "title": "Ten o ludziach, którzy po cichu łamią proces",
-        "excerpt":"Twój proces działa dzięki ludziom, którzy go po cichu łamią. Widać to po każdej nowej osobie w zespole. Dostaje dokumentację, dostęp do Jiry i robi wszystko zgodnie z opisem. Przez pierwsze tygodnie co chwilę utyka. Zgłoszenie od jednego klienta trzeba najpierw doprecyzować telefonicznie, jeden krok z instrukcji wszyscy pomijają, a...","categories": ["Zarządzanie produktem"],
+        "excerpt":"Twój proces działa dzięki ludziom, którzy go po cichu łamią. Widać to po każdej nowej osobie w zespole. Dostaje dokumentację, dostęp do Jiry i robi wszystko zgodnie z opisem. Przez pierwsze tygodnie co chwilę utyka. Zgłoszenie od jednego klienta trzeba najpierw doprecyzować telefonicznie, jeden krok z instrukcji wszyscy pomijają, a...","categories": ["Organizacja i systemy"],
         "tags": ["proces","mêtis","techne","zespół"],
         "url": "/blog/2026-10-07-ten-o-ludziach-ktorzy-po/",
         "teaser": null
       },{
         "title": "Ten o zapomnianej pracy",
-        "excerpt":"Zrobiłem coś, czego pewnie nikt nie użyje. Plugin do Azure DevOpsa pokazujący zapomnianą pracę. Wiek otwartych work itemów i to, jak długo wiszą w obecnym stanie. Na przestrzeni lat pomysł wracał, jednak próg wejścia był zbyt duży. Teraz ja prowadziłem, Claude robił. Pierwsza wersja zajęła mniej czasu niż oglądanie tutoriala,...","categories": ["Zarządzanie produktem"],
+        "excerpt":"Zrobiłem coś, czego pewnie nikt nie użyje. Plugin do Azure DevOpsa pokazujący zapomnianą pracę. Wiek otwartych work itemów i to, jak długo wiszą w obecnym stanie. Na przestrzeni lat pomysł wracał, jednak próg wejścia był zbyt duży. Teraz ja prowadziłem, Claude robił. Pierwsza wersja zajęła mniej czasu niż oglądanie tutoriala,...","categories": ["Zarządzanie projektami","Marka osobista"],
         "tags": ["aging WIP","Azure DevOps","cycle time","work item"],
         "url": "/blog/2026-10-07-ten-o-zapomnianej-pracy/",
         "teaser": null
       },{
         "title": "Ten o iteracji starszej niż jej nazwa",
-        "excerpt":"Planujemy przyrosty, mamy działający produkt. Zwinnością już jednak tego nie nazywamy. Można to czytać jako zmęczenie tematem. Ja widzę w tym powrót iteracji do miejsca, w którym stała przez większość historii inżynierii: do rzeczy oczywistej, która nie potrzebuje etykiety. Zespół piszący oprogramowanie dla programu Mercury pracował w półdniowych iteracjach na...","categories": ["Zarządzanie produktem"],
+        "excerpt":"Planujemy przyrosty, mamy działający produkt. Zwinnością już jednak tego nie nazywamy. Można to czytać jako zmęczenie tematem. Ja widzę w tym powrót iteracji do miejsca, w którym stała przez większość historii inżynierii: do rzeczy oczywistej, która nie potrzebuje etykiety. Zespół piszący oprogramowanie dla programu Mercury pracował w półdniowych iteracjach na...","categories": ["Scrum i Agile"],
         "tags": ["iteracja","Agile","wodospad","historia"],
         "url": "/blog/2026-10-09-ten-o-iteracji-starszej-niz/",
         "teaser": null
       },{
         "title": "Ten o szarej strefie",
-        "excerpt":"Shadow IT zwykle zaczyna się od kogoś, kto chce zrobić swoją robotę szybciej, niż pozwalają mu firmowe narzędzia. Tak powstaje szara strefa: arkusz na prywatnym dysku, notatki w aplikacji, której nikt nie zatwierdził, automatyzacja podpięta pod osobiste konto. Każda z tych rzeczy z osobna wygląda niewinnie. Razem tworzą obszar, o...","categories": ["Zarządzanie produktem"],
+        "excerpt":"Shadow IT zwykle zaczyna się od kogoś, kto chce zrobić swoją robotę szybciej, niż pozwalają mu firmowe narzędzia. Tak powstaje szara strefa: arkusz na prywatnym dysku, notatki w aplikacji, której nikt nie zatwierdził, automatyzacja podpięta pod osobiste konto. Każda z tych rzeczy z osobna wygląda niewinnie. Razem tworzą obszar, o...","categories": ["Organizacja i systemy"],
         "tags": ["Shadow IT","bezpieczeństwo","efektywność"],
         "url": "/blog/2026-10-12-ten-o-szarej-strefie/",
         "teaser": null
       },{
         "title": "Ten o kalendarzu jednej osoby",
-        "excerpt":"Kto u Was decyduje, kiedy Ciebie nie ma? Najwolniejszy proces w firmie to często kalendarz jednej osoby. Każdy z nas chciałby, żeby zespół po prostu ogarniał sprawy sam i nie musiał co chwilę pytać. Tymczasem wszystko leci w górę „na wszelki wypadek”, bo nikt do końca nie wie, czy może...","categories": ["Zarządzanie produktem"],
+        "excerpt":"Kto u Was decyduje, kiedy Ciebie nie ma? Najwolniejszy proces w firmie to często kalendarz jednej osoby. Każdy z nas chciałby, żeby zespół po prostu ogarniał sprawy sam i nie musiał co chwilę pytać. Tymczasem wszystko leci w górę „na wszelki wypadek”, bo nikt do końca nie wie, czy może...","categories": ["Zarządzanie projektami"],
         "tags": ["decyzje","przepływ pracy","przywództwo"],
         "url": "/blog/2026-10-14-ten-o-kalendarzu-jednej-osoby/",
         "teaser": null
       },{
         "title": "Ten o miesiącu opóźnienia",
-        "excerpt":"Dlaczego tak mało osób wie, ile kosztuje miesiąc opóźnienia? Don Reinertsen pisze o koszcie opóźnienia od 1983 roku. W swojej książce zauważa, że kiedy pyta osoby rozwijające produkty, o ile spadnie zysk z produktu przez tydzień opóźnienia, zwykle nie znają odpowiedzi. Według jego obserwacji zna ją tylko 15% z nich....","categories": ["Zarządzanie produktem"],
+        "excerpt":"Dlaczego tak mało osób wie, ile kosztuje miesiąc opóźnienia? Don Reinertsen pisze o koszcie opóźnienia od 1983 roku. W swojej książce zauważa, że kiedy pyta osoby rozwijające produkty, o ile spadnie zysk z produktu przez tydzień opóźnienia, zwykle nie znają odpowiedzi. Według jego obserwacji zna ją tylko 15% z nich....","categories": ["Zarządzanie projektami"],
         "tags": ["koszt opóźnienia","przepływ pracy","priorytety"],
         "url": "/blog/2026-10-20-ten-o-miesiacu-opoznienia/",
         "teaser": null
@@ -774,7 +774,7 @@ var store = [{
         "teaser": null
       },{
         "title": "Ten o tym, co czeka",
-        "excerpt":"Jest jedno pytanie, od którego warto zacząć każdą rozmowę o terminach: co w tej chwili czeka w Twoim zespole i na co? Praca, która stoi, wydłuża każdą prognozę. W raportach prawie jej nie widać, bo raporty liczą to, co skończone. Dlaczego czekającej pracy nie widać? Bo mierzymy ludzi. Obłożenie, velocity...","categories": ["Zarządzanie produktem"],
+        "excerpt":"Jest jedno pytanie, od którego warto zacząć każdą rozmowę o terminach: co w tej chwili czeka w Twoim zespole i na co? Praca, która stoi, wydłuża każdą prognozę. W raportach prawie jej nie widać, bo raporty liczą to, co skończone. Dlaczego czekającej pracy nie widać? Bo mierzymy ludzi. Obłożenie, velocity...","categories": ["Zarządzanie projektami"],
         "tags": ["przepływ pracy","czekanie","aging WIP","koszt opóźnienia"],
         "url": "/blog/2026-10-29-ten-o-tym-co-czeka/",
         "teaser": null
@@ -792,7 +792,7 @@ var store = [{
         "teaser": null
       },{
         "title": "Ten o tablicy tablic",
-        "excerpt":"Kto pisał w C++, zna tablicę tablic, czyli std::vector&lt;std::vector&lt;T&gt;&gt;. Zewnętrzna tablica nie trzyma danych, tylko kolejne tablice, a każda z nich może mieć inną długość. (Zwykła tablica dwuwymiarowa, int t[3][4], ma wszystkie wiersze równe, więc tu chodzi o tę pierwszą.) Na pierwszy rzut oka to zwykła lista z kilkoma pozycjami....","categories": ["Zarządzanie produktem"],
+        "excerpt":"Kto pisał w C++, zna tablicę tablic, czyli std::vector&lt;std::vector&lt;T&gt;&gt;. Zewnętrzna tablica nie trzyma danych, tylko kolejne tablice, a każda z nich może mieć inną długość. (Zwykła tablica dwuwymiarowa, int t[3][4], ma wszystkie wiersze równe, więc tu chodzi o tę pierwszą.) Na pierwszy rzut oka to zwykła lista z kilkoma pozycjami....","categories": ["Zarządzanie projektami"],
         "tags": ["kolejki","przepływ pracy","zależności między zespołami","flow efficiency","C++","C"],
         "url": "/blog/2026-11-04-ten-o-tablicy-tablic/",
         "teaser": null
@@ -975,5 +975,17 @@ var store = [{
         "excerpt":"W poprzednim wpisie serii zostawiłem pytanie: co da więcej korzyści, użyć AI do pogłębienia swojej specjalizacji czy do poszerzenia umiejętności o sąsiednie dziedziny? Na slajdzie „Co mamy dziś?” wymieniam trzy zmiany: szybki i szeroki dostęp do informacji, tworzenie rozwiązań cyfrowych, które przestaje być domeną wyłącznie specjalistów, i łatwe uzupełnianie własnych...","categories": ["Zarządzanie produktem"],
         "tags": ["inżynier produktu","developer","AI","specjalizacja","produktywność"],
         "url": "/blog/2026-12-11-ten-o-tym-co-zmienilo-ai/",
+        "teaser": null
+      },{
+        "title": "Ten o publikacji o szóstej rano",
+        "excerpt":"Wpisy na tym blogu piszę z wyprzedzeniem. Każdy dostaje datę, w której ma się pokazać czytelnikom. Przez prawie dwa miesiące walczyłem o to, żeby pojawiał się w swoim dniu o szóstej rano. Skończyłem dopiero wtedy, gdy zapytałem, po co mi ta szósta. Co zauważyłem? Gotowy wpis z dzisiejszą datą nie...","categories": ["Pisanie"],
+        "tags": ["blog","automatyzacja","GitHub","AI"],
+        "url": "/blog/2026-12-14-ten-o-publikacji-o-szostej-rano/",
+        "teaser": null
+      },{
+        "title": "Ten o pułapce zdolności",
+        "excerpt":"Nikt nie dostaje nagrody za naprawienie problemu, który się nie wydarzył. Tak brzmi tytuł artykułu Nelsona Repenninga i Johna Stermana z 2001 roku. W jednym zdaniu mówi, dlaczego usprawnienia procesów w firmach tak często upadają. Jakie są drogi do lepszego wyniku? Są dwie: pracować ciężej albo pracować mądrzej. Ciężej znaczy...","categories": ["Zarządzanie"],
+        "tags": ["myślenie systemowe","usprawnianie procesów","presja","przepływ pracy"],
+        "url": "/blog/2026-12-14-ten-o-pulapce-zdolnosci/",
         "teaser": null
       }]

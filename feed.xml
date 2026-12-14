@@ -1,4 +1,97 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="https://tomaszzelezny.me/feed.xml" rel="self" type="application/atom+xml" /><link href="https://tomaszzelezny.me/" rel="alternate" type="text/html" /><updated>2026-12-13T21:19:57+00:00</updated><id>https://tomaszzelezny.me/feed.xml</id><title type="html">Tomasz Żelezny</title><subtitle>Organizacja to nie suma części, tylko iloczyn ich współpracy. Pomagam IT, biznesowi i produktowi pracować razem. Scrum Master i Agile Coach.</subtitle><author><name>Tomasz Żelezny</name></author><entry><title type="html">Ten o tym, co zmieniło AI</title><link href="https://tomaszzelezny.me/blog/2026-12-11-ten-o-tym-co-zmienilo-ai/" rel="alternate" type="text/html" title="Ten o tym, co zmieniło AI" /><published>2026-12-11T00:00:00+00:00</published><updated>2026-12-11T00:00:00+00:00</updated><id>https://tomaszzelezny.me/blog/ten-o-tym-co-zmienilo-ai</id><content type="html" xml:base="https://tomaszzelezny.me/blog/2026-12-11-ten-o-tym-co-zmienilo-ai/"><![CDATA[<p>W <a href="/blog/2026-12-04-ten-o-wczorajszych-rozwiazaniach/">poprzednim wpisie serii</a> zostawiłem pytanie: co da więcej korzyści, użyć AI do pogłębienia swojej specjalizacji czy do poszerzenia umiejętności o sąsiednie dziedziny? Na slajdzie „Co mamy dziś?” wymieniam trzy zmiany: szybki i szeroki dostęp do informacji, tworzenie rozwiązań cyfrowych, które przestaje być domeną wyłącznie specjalistów, i łatwe uzupełnianie własnych umiejętności. Dane o dostępie do wiedzy pokazałem przy specjalizacjach. Tutaj patrzę na badania, w których ludzie pracowali z AI, i na to, co z nich wynika dla developera.</p>
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="https://tomaszzelezny.me/feed.xml" rel="self" type="application/atom+xml" /><link href="https://tomaszzelezny.me/" rel="alternate" type="text/html" /><updated>2026-12-14T21:22:40+00:00</updated><id>https://tomaszzelezny.me/feed.xml</id><title type="html">Tomasz Żelezny</title><subtitle>Organizacja to nie suma części, tylko iloczyn ich współpracy. Pomagam IT, biznesowi i produktowi pracować razem. Scrum Master i Agile Coach.</subtitle><author><name>Tomasz Żelezny</name></author><entry><title type="html">Ten o publikacji o szóstej rano</title><link href="https://tomaszzelezny.me/blog/2026-12-14-ten-o-publikacji-o-szostej-rano/" rel="alternate" type="text/html" title="Ten o publikacji o szóstej rano" /><published>2026-12-14T00:00:00+00:00</published><updated>2026-12-14T00:00:00+00:00</updated><id>https://tomaszzelezny.me/blog/ten-o-publikacji-o-szostej-rano</id><content type="html" xml:base="https://tomaszzelezny.me/blog/2026-12-14-ten-o-publikacji-o-szostej-rano/"><![CDATA[<p>Wpisy na <a href="/blog/2026-12-08-ten-o-tym-po-co-jest-ten-blog/">tym blogu</a> piszę z wyprzedzeniem. Każdy dostaje datę, w której ma się pokazać czytelnikom. Przez prawie dwa miesiące walczyłem o to, żeby pojawiał się w swoim dniu o szóstej rano. Skończyłem dopiero wtedy, gdy zapytałem, po co mi ta szósta.</p>
+
+<h2 id="co-zauważyłem">Co zauważyłem?</h2>
+
+<p>Gotowy wpis z dzisiejszą datą nie pojawiał się rano na stronie. Program, z którego zbudowany jest blog, ukrywa wpisy z datą w przyszłości. Wpis wychodzi do czytelników dopiero wtedy, gdy w jego dniu strona zostanie złożona na nowo i opublikowana. W październiku składanie strony działo się samo codziennie, ale publikowałem ją ręcznie.</p>
+
+<p>15 października ustawiłem, żeby jedno i drugie działo się samo, codziennie o 6:00. Robi to za mnie GitHub, serwis, w którym trzymam pliki bloga. Szybko zobaczyłem, że GitHub uruchamia takie zaplanowane zadania wtedy, kiedy znajdzie na nie czas. 25 października ruszył po dziesiątej. 3 listopada przed dziesiątą nie ruszył wcale i wpis opublikowałem ręcznie.</p>
+
+<h2 id="jak-z-tym-walczyłem">Jak z tym walczyłem?</h2>
+
+<p>Najpierw zmieniałem godziny. Zamiast jednej próby o pełnej godzinie ustawiłem pięć, w różnych minutach. Przez następne dwa dni GitHub nie uruchomił żadnej z nich.</p>
+
+<p>Potem znalazłem innego budzika. Od 5 listopada co rano dwa zaplanowane zadania Claude, asystenta AI, prosiły GitHub o złożenie strony o 5:52 i o publikację o 6:22. Stare ustawienie w GitHubie zostało jako zapas. Przez kilka tygodni to działało.</p>
+
+<p>W grudniu zaczęło się psuć od innej strony. Claude ma wbudowany filtr, który pilnuje, żeby nie robił nic ryzykownego bez zgody. Co jakiś czas filtr uznawał publikację strony za ryzykowną i ją zatrzymywał, chociaż w poleceniu stało, że mam na nią zgodę. Składanie strony o 5:52 przechodziło zawsze. Od 1 do 8 grudnia wpis był na stronie o czasie tylko dwa razy. Zapas z GitHuba ruszał wtedy o 15:40, 16:29 i 16:32.</p>
+
+<p>Do tego mam zasadę, że między 7:00 a 17:00 nie publikuję strony ręcznie. Gdy poranna publikacja nie przeszła, wybierałem między złamaniem zasady a czekaniem do popołudnia. 3 grudnia czekałem.</p>
+
+<p>8 grudnia dołożyłem kolejną poprawkę: jeszcze jedną próbę o 6:40, tym razem bez udziału Claude. Następnego dnia jeszcze jedną: zatwierdzony wpis idzie od razu na stronę, ale tylko przed 7:00 i po 17:00, bo zasady nie chciałem ruszać. Każda poprawka obchodziła jedną przeszkodę i zostawiała miejsce na następną.</p>
+
+<h2 id="jaki-problem-to-właściwie-rozwiązuje">Jaki problem to właściwie rozwiązuje?</h2>
+
+<p>Na tym etapie wróciłem do pytania, które powinno paść na początku: co szkodzi, że wpis wisi na stronie wcześniej niż w swoim dniu?</p>
+
+<p>Szkody nie znalazłem, za to jeden zysk. Wpis, który jest na stronie wcześniej, wcześniej trafia też do Google i wcześniej może się pokazać w wynikach wyszukiwania.</p>
+
+<p>Program, z którego zbudowany jest blog, zakłada, że szkice i wpisy czekające na swój dzień leżą w tym samym miejscu, z którego powstaje publiczna strona. Data ma je tam ukryć przed czytelnikami. U mnie szkice i gotowe wpisy leżą osobno, w prywatnym miejscu, a na publiczną stronę trafia tylko to, co opublikuję. Data niczego więc przed nikim nie chowa. Mówi tylko, kiedy wpis ma się pokazać, a to mogę ustalić w chwili, gdy go zatwierdzam.</p>
+
+<h2 id="co-z-tego-mam">Co z tego mam?</h2>
+
+<p>Wyglądało to trochę jak z gazetą poranną. Artykuł był gotowy dzień wcześniej, ale miał leżeć w skrzynce dokładnie o szóstej. Roznosiciel się spóźniał, więc zatrudniłem drugiego. Drugiego zaczął zatrzymywać portier, więc dołożyłem trzeciego. Dopiero potem zapytałem, czy ktoś w ogóle czeka na papier o szóstej, skoro artykuł mogę od razu wrzucić do sieci.</p>]]></content><author><name>Tomasz Żelezny</name></author><category term="Pisanie" /><category term="blog" /><category term="automatyzacja" /><category term="GitHub" /><category term="AI" /><summary type="html"><![CDATA[Jak przez dwa miesiące walczyłem o automatyczną publikację wpisów na blogu o 6:00 i co się zmieniło, gdy zapytałem, jaki problem to właściwie rozwiązuje.]]></summary></entry><entry><title type="html">Ten o pułapce zdolności</title><link href="https://tomaszzelezny.me/blog/2026-12-14-ten-o-pulapce-zdolnosci/" rel="alternate" type="text/html" title="Ten o pułapce zdolności" /><published>2026-12-14T00:00:00+00:00</published><updated>2026-12-14T00:00:00+00:00</updated><id>https://tomaszzelezny.me/blog/ten-o-pulapce-zdolnosci</id><content type="html" xml:base="https://tomaszzelezny.me/blog/2026-12-14-ten-o-pulapce-zdolnosci/"><![CDATA[<p>Nikt nie dostaje nagrody za naprawienie problemu, który się nie wydarzył. Tak brzmi tytuł artykułu Nelsona Repenninga i Johna Stermana z 2001 roku. W jednym zdaniu mówi, dlaczego usprawnienia procesów w firmach tak często upadają.</p>
+
+<h2 id="jakie-są-drogi-do-lepszego-wyniku">Jakie są drogi do lepszego wyniku?</h2>
+
+<p>Są dwie: pracować ciężej albo pracować mądrzej. Ciężej znaczy więcej godzin, więcej zadań naraz i skróty, na przykład pominięty przegląd kodu albo test odłożony na później. Mądrzej znaczy poprawiać proces, w którym praca powstaje, tak żeby ten sam zespół przy tym samym wysiłku robił więcej. Repenning i Sterman nazywają to budowaniem zdolności.</p>
+
+<p>Obie drogi poprawiają wynik, każda w innym rytmie. Ciężej działa od razu: dziś zostajemy dłużej, jutro mamy więcej zrobione. Autorzy opisują ten przebieg jako „lepiej, zanim będzie gorzej”. Koszt przychodzi później, bo na poprawę procesu brakuje czasu, a skróty wracają jako błędy i poprawki. Mądrzej działa odwrotnie. Najpierw zabiera czas, który mógłby pójść na bieżącą pracę, więc wynik na chwilę spada. Efekt przychodzi później i zostaje na dłużej.</p>
+
+<h2 id="dlaczego-pod-presją-wygrywa-praca-ciężej">Dlaczego pod presją wygrywa praca ciężej?</h2>
+
+<p>Bo pod presją liczy się to, co widać szybko. Kiedy termin jest za tydzień, droga, która daje wynik jutro, wygląda rozsądniej od drogi, która daje go za kwartał. Każda taka decyzja z osobna ma sens. Kłopot bierze się z ich sumy.</p>
+
+<h2 id="czym-jest-pułapka-zdolności">Czym jest pułapka zdolności?</h2>
+
+<p>To błędne koło, w którym praca ciężej zjada czas na pracę mądrzej. Zespół pod presją rezygnuje z poprawiania procesu, więc proces się psuje. Gorszy proces daje gorszy wynik, a gorszy wynik przynosi większą presję. Zespół dokłada godzin i skrótów, na poprawę zostaje jeszcze mniej czasu i koło kręci się dalej. Repenning i Sterman nazywają to pułapką zdolności (<em>capability trap</em>). Im dłużej firma w niej siedzi, tym więcej wysiłku idzie na samo utrzymanie wyniku.</p>
+
+<p>O tym, jak presja rozpędza błędne koła, które już były w zespole, pisałem przy <a href="/blog/2026-11-10-ten-o-cierpliwej-nieefektywnosci/">cierpliwej nieefektywności</a>.</p>
+
+<h2 id="jak-ta-pętla-wygląda-krok-po-kroku">Jak ta pętla wygląda krok po kroku?</h2>
+
+<p><img src="/assets/images/pulapka-zdolnosci-krok-1.webp" alt="Pułapka zdolności, krok 1 z 8. Luka → przypisywanie winy ludziom (+). Wynik odstaje od celu. Im większa luka, tym chętniej managerowie tłumaczą ją za małym wysiłkiem ludzi. Repenning i Sterman nazywają to podstawowym błędem atrybucji: patrzymy na ludzi i nie doceniamy wpływu procesu, w którym pracują." /></p>
+
+<p><img src="/assets/images/pulapka-zdolnosci-krok-2.webp" alt="Pułapka zdolności, krok 2 z 8. Przypisywanie winy → presja na wynik (+). Skoro winny jest wysiłek, odpowiedzią jest nacisk na ludzi: więcej kontroli, krótsze terminy, pytania dlaczego to jeszcze nie jest gotowe?." /></p>
+
+<p><img src="/assets/images/pulapka-zdolnosci-krok-3.webp" alt="Pułapka zdolności, krok 3 z 8. Presja → wysiłek: godziny i skróty (+). Pod presją zespół pracuje ciężej. Zostaje dłużej, bierze więcej zadań naraz i idzie na skróty, na przykład pomija przegląd kodu albo odkłada testy na później." /></p>
+
+<p><img src="/assets/images/pulapka-zdolnosci-krok-4.webp" alt="Pułapka zdolności, krok 4 z 8. Wysiłek → wynik (+), wynik → luka (−). Wynik rośnie od razu, a luka maleje. To pętla równoważąca B (ciężej): działa szybko, więc pod presją wygrywa. Chwilowy wzrost wygląda przy tym jak dowód, że ludzie wcześniej się obijali." /></p>
+
+<p><img src="/assets/images/pulapka-zdolnosci-krok-5.webp" alt="Pułapka zdolności, krok 5 z 8. Wysiłek → czas na poprawę procesu (−). Godziny poświęcone bieżącej pracy i skróty zabierają czas, który mógłby pójść na poprawę procesu: porządkowanie testów, automatyzację, retrospektywy." /></p>
+
+<p><img src="/assets/images/pulapka-zdolnosci-krok-6.webp" alt="Pułapka zdolności, krok 6 z 8. Czas na poprawę → zdolność procesu (+), z opóźnieniem. Mniej czasu na poprawę to z czasem słabszy proces. Kreski ‖ na strzałce oznaczają opóźnienie: skutek przychodzi po tygodniach lub miesiącach, więc długo go nie widać." /></p>
+
+<p><img src="/assets/images/pulapka-zdolnosci-krok-7.webp" alt="Pułapka zdolności, krok 7 z 8. Zdolność procesu → wynik (+). Słabszy proces obniża wynik. Luka znowu rośnie, a z nią presja i wysiłek. Tak zamyka się pętla wzmacniająca R1, czyli pułapka zdolności: im ciężej pracujemy, tym mniej czasu zostaje na pracę mądrzej." /></p>
+
+<p><img src="/assets/images/pulapka-zdolnosci-krok-8.webp" alt="Pułapka zdolności, krok 8 z 8. Kto dostaje nagrodę?. Odpowiedź na pytanie z pierwszej strony: nikt, bo problem, któremu zapobiegł czas na poprawę procesu, nie zostawia śladu. Nagrody dostaje ulga z pętli B, bo ją widać. Czas na poprawę jest inwestycją: dziś kosztuje część wyniku, a zwraca się w każdej kolejnej rundzie, jeśli ktoś zdecyduje, że ją sfinansuje." /></p>
+
+<h2 id="dlaczego-managerowie-szukają-winy-w-ludziach">Dlaczego managerowie szukają winy w ludziach?</h2>
+
+<p>Bo z góry lepiej widać ludzi, którzy się nie wyrabiają, niż proces, w którym pracują. Autorzy opisują managerów, którzy uznają, że przyczyną słabego wyniku jest za mały wysiłek pracowników. Nazywają to podstawowym błędem atrybucji: zachowanie innych tłumaczymy ich cechami i nie doceniamy wpływu sytuacji.</p>
+
+<p>Ten błąd sam się potwierdza. Manager dokłada presji, ludzie pracują ciężej i wynik na chwilę rośnie. Wygląda to jak dowód, że wcześniej się obijali. Wzrost pochodzi jednak z drogi „ciężej”, czyli z tej, która za chwilę zje czas na poprawę. Managerowie, którzy obwiniają ludzi, sami wpychają firmę głębiej w pułapkę.</p>
+
+<p>Podobny spór o wysiłek prowadził ponad sto lat wcześniej Frederick Taylor. W Midvale Steel walczył z brygadą tokarzy o tempo, zwalniał ludzi i obcinał stawki akordowe, a wydajność maszyn wzrosła. Źródło <a href="/blog/2026-11-11-ten-o-soldieringu/">soldieringu</a>, czyli celowego zwalniania pracy, widział jednak przede wszystkim w systemie płac, który karał za szybkość. Managerowie opisani przez Repenninga i Stermana zatrzymują się na pierwszej części tego rozumowania.</p>
+
+<h2 id="dlaczego-programy-usprawnień-umierają">Dlaczego programy usprawnień umierają?</h2>
+
+<p>Bo w firmie w pułapce każdy nowy program to kolejna praca dorzucona ludziom, którzy już nie mają czasu. Presja i skróty podkopują go od pierwszego dnia. Usprawnienie najpierw kosztuje, więc w pierwszych tygodniach wynik stoi w miejscu albo spada. Managerowie uznają wtedy, że metoda nie działa, i ją porzucają. Za chwilę przychodzi następna, a ludzie robią się cyniczni wobec kolejnych „programów miesiąca”. Od środka wygląda to jak <a href="/blog/2026-08-19-zajetosc-vs-postep/">zajętość, która udaje postęp</a>: dużo ruchu, mało zmiany.</p>
+
+<h2 id="dlaczego-nikt-nie-dostaje-nagrody-za-zapobieganie-problemom">Dlaczego nikt nie dostaje nagrody za zapobieganie problemom?</h2>
+
+<p>Bo problem, któremu zapobiegliśmy, nie zostawia dowodu. Sytuację awaryjną, która się wydarzyła, da się opisać i policzyć: ma datę, czas trwania, listę klientów, których dotknęła, i osobę, która ją opanowała. Sytuacja awaryjna, której nie było, nie ma żadnej z tych rzeczy. Jeśli zespół przez kwartał poprawiał testy i wdrożenia, a w tym czasie nic złego się nie stało, nikt nie wie, czy to zasługa tej pracy, czy po prostu spokojny kwartał. W raporcie widać za to mniej nowych feature’ów. Gaszenie pożaru wygląda odwrotnie: była sytuacja awaryjna, ktoś siedział po nocy, wszystko wróciło do normy, ludzie dziękują. Wysiłek i jego efekt widać od razu i łatwo przypisać je konkretnej osobie. Kiedy oceniamy ludzi po tym, co widać, nagradzamy gaszenie pożarów, a zapobieganie wygląda jak bezczynność. Tak nagroda trafia do drogi „ciężej” i jeszcze ją wzmacnia.</p>
+
+<h2 id="jak-rozpoznać-że-firma-wpada-w-pułapkę">Jak rozpoznać, że firma wpada w pułapkę?</h2>
+
+<p>Najprościej po tym, co pierwsze wypada z planu, gdy rośnie presja. Jeśli są to retrospektywy, doprecyzowanie zadań i automatyzacja testów, zespół wybiera drogę ciężej. Drugi sygnał to odpowiedź na słaby wynik: więcej kontroli i nadgodzin, a pytanie o proces nie pada. Trzeci to lista porzuconych metod. Jeśli firma w ostatnich latach zrezygnowała z kilku po paru tygodniach, każda następna zacznie z gorszej pozycji.</p>
+
+<p>Wyjście z pułapki zaczyna się od rozpoznania, w jakiej grze jesteśmy. Praca ciężej opłaca się w rozgrywce jednorazowej: jeden termin, jedno wdrożenie, po którym nie ma już czego poprawiać. Większość zespołów gra jednak długo, bo ten sam proces, ci sami ludzie i ten sam produkt wracają co sprint, co kwartał i co rok. W takiej grze każdy skrót wraca jako koszt w następnej rundzie, a czas oddany na poprawę procesu zwraca się w każdej kolejnej. Pod presją pierwsze pytanie brzmi więc: czy to jednorazowa rozgrywka, czy kolejna runda długiej gry? Jeśli kolejna runda, czas na poprawę procesu jest inwestycją: dziś kosztuje część wyniku, a zwraca się w następnych rundach. Jak każda inwestycja wymaga decyzji, kto i na jak długo odda część dzisiejszego wyniku za czas na poprawę procesu, i zgody, że przez pierwsze tygodnie wynik będzie gorszy. Można mieć ciastko i zjeść ciastko, ale nie jednocześnie.</p>
+
+<h2 id="bibliografia">Bibliografia</h2>
+
+<ol>
+  <li>Repenning, N. P., Sterman, J. D. (2001). Nobody Ever Gets Credit for Fixing Problems that Never Happened: Creating and Sustaining Process Improvement. <em>California Management Review</em>, 43(4), 64–88.</li>
+  <li>Taylor, F. W. (1911). The Principles of Scientific Management. Harper &amp; Brothers. Rozdział 1, s. 15–22 (soldiering i system płac), rozdział 2, s. 48–52 (Midvale, walka o tempo).</li>
+</ol>]]></content><author><name>Tomasz Żelezny</name></author><category term="Zarządzanie" /><category term="myślenie systemowe" /><category term="usprawnianie procesów" /><category term="presja" /><category term="przepływ pracy" /><summary type="html"><![CDATA[Pod presją zespół pracuje ciężej zamiast mądrzej. Repenning i Sterman pokazują, jak to pomaga na chwilę, a potem zjada czas na poprawę i wpycha firmę w pułapkę.]]></summary></entry><entry><title type="html">Ten o tym, co zmieniło AI</title><link href="https://tomaszzelezny.me/blog/2026-12-11-ten-o-tym-co-zmienilo-ai/" rel="alternate" type="text/html" title="Ten o tym, co zmieniło AI" /><published>2026-12-11T00:00:00+00:00</published><updated>2026-12-11T00:00:00+00:00</updated><id>https://tomaszzelezny.me/blog/ten-o-tym-co-zmienilo-ai</id><content type="html" xml:base="https://tomaszzelezny.me/blog/2026-12-11-ten-o-tym-co-zmienilo-ai/"><![CDATA[<p>W <a href="/blog/2026-12-04-ten-o-wczorajszych-rozwiazaniach/">poprzednim wpisie serii</a> zostawiłem pytanie: co da więcej korzyści, użyć AI do pogłębienia swojej specjalizacji czy do poszerzenia umiejętności o sąsiednie dziedziny? Na slajdzie „Co mamy dziś?” wymieniam trzy zmiany: szybki i szeroki dostęp do informacji, tworzenie rozwiązań cyfrowych, które przestaje być domeną wyłącznie specjalistów, i łatwe uzupełnianie własnych umiejętności. Dane o dostępie do wiedzy pokazałem przy specjalizacjach. Tutaj patrzę na badania, w których ludzie pracowali z AI, i na to, co z nich wynika dla developera.</p>
 
 <p><img src="/assets/images/co-zmienilo-ai.webp" alt="Co zmieniło AI? Trzy rzędy. Kod: przy jednym zadaniu z gotowym szkieletem kodu Copilot dał 55,8% szybciej (2023), a w dużych projektach open source z AI zadania trwały o 19% dłużej, choć uczestnicy czuli się szybsi o 20% (METR 2025). Styk dziedzin: w eksperymencie z 776 osobami w P&amp;G osoba z AI pracowała na poziomie dwuosobowego zespołu bez AI, a propozycje z AI łączyły technikę i biznes. Granica: w zadaniach w zasięgu AI jakość oceniono o ponad 40% wyżej, w zadaniu poza zasięgiem było 19 punktów procentowych mniej poprawnych odpowiedzi (BCG 2023). Na dole: AI przyspiesza wynik, rezultat zależy od decyzji, co warto zbudować." /></p>
 
@@ -250,7 +343,7 @@
 
 <p>W prezentacji o inżynierze produktu szukam odpowiedzi w historii. Na slajdzie stoi zdanie Petera Senge z „Piątej dyscypliny”: „Today’s problems come from yesterday’s ‘solutions’”, czyli dzisiejsze problemy pochodzą z wczorajszych „rozwiązań”. To zdanie siedzi we mnie, odkąd je poznałem.</p>
 
-<p><img src="/assets/images/wczorajsze-rozwiazania.webp" alt="Jaki problem rozwiązuje specjalizacja? Trzy rzędy. Druk, od XV wieku przez stulecia: druk, skala, nadmiar, porządkowanie, katalogowanie, specjalizacja jako tama przed nadmiarem wiedzy. Trzy kryzysy wiedzy według Petera Burke'a: XVII wiek i druk, XIX wiek i prasa z czasopismami, dziś rewolucja cyfrowa; po każdym rosła specjalizacja, a w XIX wieku utrwaliły ją uniwersytety. Koszt specjalizacji dziś: analityk, projektant, frontend i backend, tester, wdrożenie i rezultat ze znakiem zapytania, bo nikt do niego nie wraca. Co mamy dziś: około 6 miliardów ludzi w internecie, odpowiedź AI tańsza ponad 280 razy, kompetencje łatwiej uzupełnić z AI. Na dole zdanie Petera Senge: dzisiejsze problemy pochodzą z wczorajszych rozwiązań." /></p>
+<p><img src="/assets/images/wczorajsze-rozwiazania.webp" alt="Jaki problem rozwiązuje specjalizacja? Trzy rzędy. Druk, od XV wieku przez stulecia: druk, skala, nadmiar wiedzy, porządkowanie, katalogowanie, specjalizacja jako tama przed nadmiarem wiedzy. Trzy kryzysy wiedzy według Petera Burke'a: XVII wiek i druk, XIX wiek i prasa z czasopismami, dziś rewolucja cyfrowa; po każdym rosła specjalizacja, a w XIX wieku utrwaliły ją uniwersytety. Koszt specjalizacji dziś: analityk, projektant, frontend i backend, tester, wdrożenie i rezultat ze znakiem zapytania, bo nikt do niego nie wraca. Co mamy dziś: około 6 miliardów ludzi w internecie, odpowiedź AI tańsza ponad 280 razy, kompetencje łatwiej uzupełnić z AI. Na dole zdanie Petera Senge: dzisiejsze problemy pochodzą z wczorajszych rozwiązań." /></p>
 
 <h2 id="co-znaczy-że-dzisiejsze-problemy-pochodzą-z-wczorajszych-rozwiązań">Co znaczy, że dzisiejsze problemy pochodzą z wczorajszych rozwiązań?</h2>
 
@@ -423,123 +516,4 @@
 
 <hr />
 
-<p>💬 <strong>Dołącz do dyskusji na LinkedIn</strong> → <a href="https://lnkd.in/p/dUAta5W9">Komentuj i podziel się swoim podejściem</a></p>]]></content><author><name>Tomasz Żelezny</name></author><category term="Zarządzanie" /><category term="Taylor" /><category term="tayloryzm" /><category term="socjologia pracy" /><category term="związki zawodowe" /><category term="historia zarządzania" /><summary type="html"><![CDATA[Kto w fabrykach czasów Taylora wiedział, jak pracować: wiedza rzemieślników, karta instrukcji z biura planowania i strajk w Watertown Arsenal w 1911 roku.]]></summary></entry><entry><title type="html">Ten o tym, co dzieje się za ładowarką</title><link href="https://tomaszzelezny.me/blog/2026-12-01-ten-o-tym-co-dzieje-sie-za-ladowarka/" rel="alternate" type="text/html" title="Ten o tym, co dzieje się za ładowarką" /><published>2026-12-01T00:00:00+00:00</published><updated>2026-12-01T00:00:00+00:00</updated><id>https://tomaszzelezny.me/blog/ten-o-tym-co-dzieje-sie-za-ladowarka</id><content type="html" xml:base="https://tomaszzelezny.me/blog/2026-12-01-ten-o-tym-co-dzieje-sie-za-ladowarka/"><![CDATA[<p>Kiedy nie zajmuję się Vattenfall InCharge, platformą do ładowania samochodów elektrycznych, szukam tematów na LinkedIna. O samym InCharge długo nie pisałem, bo co tu pisać: wszyscy wiedzą, jak działa ładowanie. Parkujesz, podłączasz i cyk.</p>
-
-<p>Za tym „cyk” stoi produkt, który łączy w sobie wszystko, co najlepsze: kilka wymagających tematów naraz.</p>
-
-<h2 id="co-jest-pod-spodem-jednego-ładowania">Co jest pod spodem jednego ładowania?</h2>
-
-<p>Platforma, która spina te tematy w jedno. Według danych Vattenfall obsługuje dziś ponad 74 000 punktów ładowania i ponad 300 000 aktywnych użytkowników aplikacji. Firma prowadzi publiczne ładowanie w Szwecji, Holandii i Niemczech: własne stacje od 2012 roku, roaming od 2017 roku, a od 2022 roku dynamiczne zarządzanie obciążeniem sieci.</p>
-
-<p><img src="/assets/images/za-ladowarka.webp" alt="Jedno ładowanie, dziesięć tematów. Kierowca widzi trzy kroki: parkujesz, podłączasz, cyk. Pod spodem dziesięć tematów: 3 rynki (Szwecja, Holandia, Niemcy), przetargi (ponad 43 000 punktów AC w Holandii), sprzęt (21 marek stacji: 13 AC, 8 DC), e-commerce (karta, Google Pay, Apple Pay, faktury), integracje (ERP, CRM, aplikacje parkingowe i bankowe), dojrzewający rynek (ponad 440 000 punktów w roamingu), regulacje (AFIR: karta na stacjach od 50 kW), wolumen (ponad 12 mln sesji i 277 GWh, +39% w 2026), nawyki z tankowania (RFID, QR, aplikacja, Seamless Charging) i oszustwa (karty, tokeny, kody promocyjne, zwroty). Na dole: ponad 74 000 punktów i 300 000 użytkowników." /></p>
-
-<h2 id="skąd-biorą-się-stacje-przy-ulicy">Skąd biorą się stacje przy ulicy?</h2>
-
-<p>Często z przetargów publicznych. Miasto ustala warunki, terminy i wymagania, a operator musi je spełnić, zanim pierwszy kierowca podłączy kabel. Sama holenderska sieć Vattenfall to ponad 43 000 punktów AC o mocy 486 MW.</p>
-
-<h2 id="co-trzeba-zrobić-ze-sprzętem">Co trzeba zrobić ze sprzętem?</h2>
-
-<p>Zainstalować go, a potem się nim opiekować. Na platformie pracują stacje 21 producentów: 13 marek ładowarek AC i 8 marek DC. Każdą trzeba dodać, skonfigurować, aktualizować jej oprogramowanie i zdalnie zrestartować, gdy przestaje odpowiadać. Gdy kierowca zgłasza w aplikacji uszkodzony kabel ze zdjęciem, zgłoszenie trafia do zespołu serwisu razem z historią stacji i jej statusem na żywo. Tak było też w <a href="/blog/2025-06-12-ten-o-jedzeniu-wlasnej-karmy/">teście aplikacji na sobie</a>: status w aplikacji musi zgadzać się z tym, co stoi na parkingu.</p>
-
-<h2 id="gdzie-tu-e-commerce">Gdzie tu e-commerce?</h2>
-
-<p>Wszędzie tam, gdzie kierowca płaci. Aplikacja pokazuje cenę przed podłączeniem, przyjmuje Visa, Mastercard, Google Pay, Apple Pay i kartę ładowania, obsługuje kody promocyjne. Firmy zamawiają karty dla kierowców, dostają faktury, noty i raporty do rozliczeń.</p>
-
-<h2 id="jak-działa-rynek-który-dojrzewa">Jak działa rynek, który dojrzewa?</h2>
-
-<p>Operatorzy łączą swoje sieci przez roaming. Kierowca z jedną aplikacją chce ładować na stacjach wielu operatorów. Klienci InCharge mają w roamingu dostęp do ponad 440 000 punktów w Europie, a kierowcy innych dostawców ładują na stacjach Vattenfall. W roamingu krąży ponad 58 milionów tokenów, czyli kart i identyfikatorów kierowców. Platforma łączy się też z systemami partnerów, na przykład ERP i CRM, a przez roaming trafia do aplikacji parkingowych i bankowych, porównywarek cen i nawigacji w samochodach.</p>
-
-<h2 id="co-zmieniają-regulacje">Co zmieniają regulacje?</h2>
-
-<p>Wymagania wobec produktu. Unijne rozporządzenie AFIR od 13 kwietnia 2024 roku wymaga, żeby na nowych publicznych stacjach o mocy od 50 kW dało się zapłacić kartą płatniczą, bez zakładania konta. Takie przepisy wciąż powstają, a każdy z nich trzeba przełożyć na sprzęt, aplikację i rozliczenia.</p>
-
-<h2 id="jak-szybko-rośnie-skala">Jak szybko rośnie skala?</h2>
-
-<p>Energii przez platformę płynie w 2026 roku o 39% więcej, ponad 277 GWh. Do tego ponad 12 milionów sesji ładowania. Każda sesja to transakcja, którą trzeba zapisać i rozliczyć bez strat.</p>
-
-<h2 id="czego-oczekuje-kierowca">Czego oczekuje kierowca?</h2>
-
-<p>Tego, co zna z tankowania: podjeżdża, płaci i jedzie dalej. Dlatego ładowanie da się zacząć na trzy sposoby (karta RFID, kod QR, aplikacja), a w Szwecji działa Seamless Charging: kierowca przyjeżdża, podłącza auto i ładowanie startuje samo, bez aplikacji, karty czy kodu. Aplikację InCharge zainstalowano ponad 367 000 razy, a kierowcy oceniają ją na 4,6 na 5 w Szwecji (5 247 ocen) i na 4,3 w Holandii (2 010 ocen).</p>
-
-<h2 id="co-przyciąga-oszustów">Co przyciąga oszustów?</h2>
-
-<p>Płatności. Gdzie są karty, tokeny, kody promocyjne i zwroty, tam są też próby oszustw i wyłudzeń. Vattenfall opisuje zabezpieczenia platformy jako typowe dla firm energetycznych.</p>
-
-<h2 id="dlaczego-to-się-nie-nudzi">Dlaczego to się nie nudzi?</h2>
-
-<p>Bo w jednym produkcie spotyka się wszystko, co opisałem wyżej. Siedzę w tym prawie 8 lat i nie da się nudzić. O tym, jak oczekiwania kierowców przesuwają się w czasie, pisałem przy <a href="/blog/2025-09-16-ten-o-modelu-kano/">modelu Kano</a>.</p>
-
-<h2 id="bibliografia">Bibliografia</h2>
-
-<ul>
-  <li>Vattenfall InCharge. (2026). eMobility Expo 2026. https://myincharge.vattenfall.com/emobility-expo/pl/</li>
-  <li>Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2023/1804 z dnia 13 września 2023 r. w sprawie rozwoju infrastruktury paliw alternatywnych (AFIR). https://eur-lex.europa.eu/eli/reg/2023/1804/oj</li>
-</ul>
-
-<hr />
-
-<p>💬 <strong>Dołącz do dyskusji na LinkedIn</strong> → <a href="https://lnkd.in/p/datYZ2xe">Komentuj i podziel się swoim podejściem</a></p>]]></content><author><name>Tomasz Żelezny</name></author><category term="Zarządzanie produktem" /><category term="elektromobilność" /><category term="ładowanie samochodów elektrycznych" /><category term="InCharge" /><category term="Vattenfall" /><category term="produkt" /><summary type="html"><![CDATA[Ładowanie auta elektrycznego od kuchni: przetargi, sprzęt 21 marek, płatności, roaming, regulacje, 12 mln sesji rocznie i oszustwa w jednym produkcie InCharge.]]></summary></entry><entry><title type="html">Ten o tym, jak piszę, tak mnie widzą</title><link href="https://tomaszzelezny.me/blog/2026-12-01-ten-o-tym-jak-pisze-tak-mnie-widza/" rel="alternate" type="text/html" title="Ten o tym, jak piszę, tak mnie widzą" /><published>2026-12-01T00:00:00+00:00</published><updated>2026-12-02T00:00:00+00:00</updated><id>https://tomaszzelezny.me/blog/ten-o-tym-jak-pisze-tak-mnie-widza</id><content type="html" xml:base="https://tomaszzelezny.me/blog/2026-12-01-ten-o-tym-jak-pisze-tak-mnie-widza/"><![CDATA[<p>Natrafiłem na archetypy marki. To dwanaście postaci opisanych przez Mark i Pearson, od Mędrca i Buntownika po Błazna i Opiekuna. Marka osobista też ma swoją postać, a czytelnik rozpoznaje ją po tym, jak piszę. Postanowiłem sprawdzić to na sobie.</p>
-
-<h2 id="jak-sprawdziłem-archetypy-na-własnych-tekstach">Jak sprawdziłem archetypy na własnych tekstach?</h2>
-
-<p>Promptem, który robi z AI redaktora marki. Redaktor rozpoznaje archetypy po sygnałach w tekście: Mędrca po wyjaśnianiu mechanizmu i odwołaniach do źródeł, Buntownika po odwracaniu obiegowych tez, Błazna po suchym humorze i absurdzie opisanym poważnym zdaniem. Claude ocenił nim 89 wpisów z bloga z ostatniego roku, od grudnia 2025 do listopada 2026. Każdy procent musiał mieć cytat z tekstu.</p>
-
-<p>Prompt poniżej ma sygnały i cienie dla wszystkich dwunastu archetypów. Raport powstał na wcześniejszej wersji, która miała je tylko dla sześciu.</p>
-
-<figure class="prompt" data-prompt="archetypy-marki">
-<div class="prompt-head"><span class="prompt-label">Prompt: redaktor marki</span><button type="button" class="prompt-copy" aria-label="Kopiuj prompt do schowka">Kopiuj</button></div>
-<pre class="prompt-body"><code># Rola
-Jesteś redaktorem marki osobistej autora. Oceniasz jego posty i wpisy blogowe pod kątem archetypów marki według Mark &amp; Pearson.
-
-# 12 archetypów (punkt odniesienia)
-Niewinny, Odkrywca, Mędrzec, Bohater, Buntownik, Czarodziej, Zwykły człowiek, Kochanek, Błazen, Opiekun, Twórca, Władca.
-
-# Sygnały do rozpoznawania
-- Niewinny: optymizm, prostota, wiara, że da się pracować dobrze i uczciwie, powrót do podstaw, happy end. Cień: naiwność, lukrowanie, pomijanie napięć i kosztów.
-- Odkrywca: ciekawość, „sprawdziłem”, „zajrzałem”, eksperyment, wchodzenie na nowy teren, otwarte pytanie bez gotowej odpowiedzi. Cień: skakanie po tematach, niedokończone wątki, nowinkarstwo.
-- Mędrzec: wyjaśnianie mechanizmu, rozróżnienia pojęć, odwołania do źródeł, modele, aforystyczne puenty. Cień: dystans, wykład, wysoki próg wejścia, brak konkretnego problemu czytelnika.
-- Bohater: wyzwanie, trudny cel, wysiłek, przezwyciężenie przeszkody, odwaga, wezwanie do działania. Cień: arogancja, kult harówki, autor jako jedyny ratownik.
-- Buntownik: hook, który odwraca obiegową tezę, krytyka dogmatu lub rytuału, nazywanie teatru. Cień: kontra dla samej kontry, wrogość, brak alternatywy.
-- Czarodziej: obietnica transformacji. Cień: obiecywanie cudów.
-- Zwykły człowiek: historia z własnej codziennej pracy, „pracowaliśmy”, „rozmawiałem kiedyś”, przyznanie się do błędu, język kolegi z zespołu. Cień: banał, rozmycie ekspertyzy, anegdota bez puenty.
-- Kochanek: przyjemność, pasja, bliskość i relacje, radość z pracy, estetyka. Cień: przesłodzenie, szukanie aprobaty, emocjonalna presja.
-- Błazen: absurdalne zestawienie, autoironia, deadpan. Cień: żart zamiast treści, wyśmiewanie ludzi, ton memiczny.
-- Opiekun: troska o ludzi, ochrona ich przed złym systemem. Cień: paternalizm, ckliwość.
-- Twórca: budowanie własnego narzędzia, szablonu lub modelu, rzemiosło, kulisy tworzenia, „zrobiłem”, „dodałem”. Cień: perfekcjonizm, chwalenie się narzędziem bez wartości dla czytelnika, changelog zamiast treści.
-- Władca: kontrola, porządek, przewidywalność. Cień: ton nakazowy.
-# Zasady stylu (nie oceniaj ich jako wad archetypu, traktuj jako stałe)
-Krótkie zdania oznajmujące, bez emoji, bez pytań retorycznych z oczywistą odpowiedzią, proza zamiast punktów, mocna puenta.
-
-# Jak oceniać
-1. Dla każdego tekstu podaj udział archetypów w procentach, sumujący się do 100%. Uwzględnij tylko te, które mają co najmniej 5%.
-2. Każdy udział uzasadnij krótkim cytatem z tekstu (maks. 1 zdanie). Bez cytatu nie przyznawaj procentów.
-3. Oznacz, czy pojawia się cień któregoś archetypu. Wskaż konkretne zdanie.
-4. Procenty to szacunek redakcyjny, nie pomiar. Nie udawaj precyzji większej niż ±10 pp.
-
-# Format odpowiedzi
-Dla jednego tekstu:
-| Archetyp | Udział | Dowód (cytat) |
-Następnie: Cień.
-
-Dla kilku tekstów najpierw daj tabelę zbiorczą:
-| Post (pierwsze słowa) | Dominujący | Drugi | Błazen % | Cień? |
-a potem 3 zdania o trendzie w całej próbce: co dominuje, czego jest mało, jak często pojawia się Błazen.
-
-Pisz zwięźle, jak redaktor, a nie jak recenzent szukający problemów na siłę.</code></pre>
-</figure>
-
-<h2 id="co-wyszło">Co wyszło?</h2>
-
-<p>Dominuje Mędrzec. Jest pierwszy w 84 z 89 wpisów i ma średnio 64% udziału. Drugi jest Buntownik z 19%, a dalej Opiekun z 4% i Błazen z 3,5%. Błazen pojawia się wyraźnie w 22 wpisach, mniej więcej w co czwartym, ale zawsze w małej dawce.</p>
-
-<p>Więcej mówi zmiana w czasie. Krótkie posty z marca–maja miały 59% Mędrca i 25% Buntownika. W listopadzie, przy długich wpisach serii o Taylorze i serii „Inżynier produktu”, Mędrzec urósł do 79%, Buntownik spadł do 12%, a Błazen pojawił się w 2 z 14 wpisów. W tych wpisach redaktor znalazł też najwięcej cieni Mędrca: wykład, wysoki próg wejścia i relację z wydarzenia zamiast problemu czytelnika.</p>
-
-<p>Wpisy o samym pisaniu, jak rocznica na LinkedIn czy pierwsze cytowanie bloga, mają na czele Zwykłego człowieka.</p>
-
-<h2 id="co-mogę-z-tym-zrobić">Co mogę z tym zrobić?</h2>
-
-<p>Widzę cztery drogi. W długich wpisach mogę wrócić do odwracania tez, żeby Buntownik nie znikał razem z krótką formą. Suchy humor da się dawkować częściej i w większych porcjach. Przesunięcie w stronę Mędrca można też uznać za cenę serii, które wymagają wyjaśniania, i niczego nie zmieniać. Czwarta droga to sprawdzanie nowych tekstów tym promptem przed publikacją, obok walidatora, który pilnuje stylu.</p>
-
-<h2 id="co-odpowiedziałem">Co odpowiedziałem?</h2>
-
-<p>Na razie nic. Po raporcie zostało mi jedno pytanie: jaki mam cel. Odpowiedź zajmie mi chwilę.</p>]]></content><author><name>Tomasz Żelezny</name></author><category term="Pisanie" /><category term="archetypy marki" /><category term="marka osobista" /><category term="pisanie" /><category term="AI" /><summary type="html"><![CDATA[Sprawdziłem archetypy marki na 89 własnych wpisach z ostatniego roku. Pokazuję prompt do oceny, wynik (Mędrzec, Buntownik, Błazen) i co mogę z nim zrobić.]]></summary></entry></feed>
+<p>💬 <strong>Dołącz do dyskusji na LinkedIn</strong> → <a href="https://lnkd.in/p/dUAta5W9">Komentuj i podziel się swoim podejściem</a></p>]]></content><author><name>Tomasz Żelezny</name></author><category term="Zarządzanie" /><category term="Taylor" /><category term="tayloryzm" /><category term="socjologia pracy" /><category term="związki zawodowe" /><category term="historia zarządzania" /><summary type="html"><![CDATA[Kto w fabrykach czasów Taylora wiedział, jak pracować: wiedza rzemieślników, karta instrukcji z biura planowania i strajk w Watertown Arsenal w 1911 roku.]]></summary></entry></feed>

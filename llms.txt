@@ -13,6 +13,8 @@ Pracowałem z klientami z Norwegii, Wielkiej Brytanii, USA i Niemiec, z małymi 
 
 ## Wpisy
 
+- [Pułapka zdolności: ciężej zamiast mądrzej](https://tomaszzelezny.me/blog/2026-12-14-ten-o-pulapce-zdolnosci/): Pod presją zespół pracuje ciężej zamiast mądrzej. Repenning i Sterman pokazują, jak to pomaga na chwilę, a potem zjada czas na poprawę i wpycha firmę w pułapkę.
+- [Publikacja wpisów o 6:00: po co mi to?](https://tomaszzelezny.me/blog/2026-12-14-ten-o-publikacji-o-szostej-rano/): Jak przez dwa miesiące walczyłem o automatyczną publikację wpisów na blogu o 6:00 i co się zmieniło, gdy zapytałem, jaki problem to właściwie rozwiązuje.
 - [Co AI zmieniło w pracy developera?](https://tomaszzelezny.me/blog/2026-12-11-ten-o-tym-co-zmienilo-ai/): Co AI zmieniło w pracy developera? Badania: kod powstaje szybciej tylko w części zadań, a granice między specjalizacjami się zacierają. Liczy się, co budować.
 - [Feature czy bezpieczeństwo? Memo Gatesa](https://tomaszzelezny.me/blog/2026-12-10-ten-o-bezpieczenstwie-przed-featurem/): Feature czy poprawka bezpieczeństwa? Memo Billa Gatesa z 2002 roku, podatności znajdowane przez AI i jak porównać opóźniony feature z kosztem incydentu.
 - [Taylor i jeden najlepszy sposób pracy](https://tomaszzelezny.me/blog/2026-12-09-ten-o-calosci-jako-sumie-czesci/): Jak Taylor szukał jednego najlepszego sposobu pracy: rozkład zadania na ruchy, 26 lat badań skrawania metali i spojrzenie na zmienność Shewharta z 1924 roku.
