@@ -135,7 +135,7 @@
   "publisher": { "@id": "https://tomaszzelezny.me/#osoba" },
   "articleSection": "Zarządzanie",
   "keywords": "myślenie systemowe, usprawnianie procesów, presja, przepływ pracy",
-  "wordCount": 961
+  "wordCount": 1264
 }
 </script>
 
@@ -157,6 +157,9 @@
 
 <!-- Pasek „Podaj dalej” na górze wpisu (_includes/share.html) + zdarzenia w GoatCounter -->
 <script src="/assets/js/share.js" defer></script>
+
+<!-- Galeria do przerzucania grafik (_includes/galeria.html) + zdarzenie w GoatCounter -->
+<script src="/assets/js/galeria.js" defer></script>
 
   </head>
 
@@ -270,7 +273,7 @@
   <article class="post-page h-entry">
     <header class="post-head">
       <p class="post-kicker">
-        <span><time class="dt-published" datetime="2026-12-14T00:00:00+00:00">14.12.2026</time> · 8 min czytania</span></p>
+        <span><time class="dt-published" datetime="2026-12-14T00:00:00+00:00">14.12.2026</time> · 10 min czytania</span></p>
       <h1 class="p-name">Ten o pułapce <em>zdolności</em></h1><p class="lead p-summary">Pod presją zespół pracuje ciężej zamiast mądrzej. Repenning i Sterman pokazują, jak to pomaga na chwilę, a potem zjada czas na poprawę i wpycha firmę w pułapkę.</p>
       <div class="share" data-share="ten-o-pulapce-zdolnosci" data-url="https://tomaszzelezny.me/blog/2026-12-14-ten-o-pulapce-zdolnosci/" data-title="Ten o pułapce zdolności">
   <span class="share-label">Podaj dalej</span>
@@ -291,7 +294,7 @@
 
 <h2 id="jakie-są-drogi-do-lepszego-wyniku">Jakie są drogi do lepszego wyniku?</h2>
 
-<p>Są dwie: pracować ciężej albo pracować mądrzej. Ciężej znaczy więcej godzin, więcej zadań naraz i skróty, na przykład pominięty przegląd kodu albo test odłożony na później. Mądrzej znaczy poprawiać proces, w którym praca powstaje, tak żeby ten sam zespół przy tym samym wysiłku robił więcej. Repenning i Sterman nazywają to budowaniem zdolności.</p>
+<p>Są dwie: pracować ciężej albo pracować mądrzej. Ciężej znaczy więcej godzin, więcej zadań naraz i skróty, na przykład pominięty przegląd kodu albo test odłożony na później. Mądrzej znaczy poprawiać proces, w którym praca powstaje, tak żeby ten sam zespół przy tym samym wysiłku robił więcej. Repenning i Sterman nazywają to budowaniem zdolności, czyli możliwości zespołu.</p>
 
 <p>Obie drogi poprawiają wynik, każda w innym rytmie. Ciężej działa od razu: dziś zostajemy dłużej, jutro mamy więcej zrobione. Autorzy opisują ten przebieg jako „lepiej, zanim będzie gorzej”. Koszt przychodzi później, bo na poprawę procesu brakuje czasu, a skróty wracają jako błędy i poprawki. Mądrzej działa odwrotnie. Najpierw zabiera czas, który mógłby pójść na bieżącą pracę, więc wynik na chwilę spada. Efekt przychodzi później i zostaje na dłużej.</p>
 
@@ -307,21 +310,19 @@
 
 <h2 id="jak-ta-pętla-wygląda-krok-po-kroku">Jak ta pętla wygląda krok po kroku?</h2>
 
-<p><img src="/assets/images/pulapka-zdolnosci-krok-1.webp" alt="Pułapka zdolności, krok 1 z 8. Luka → przypisywanie winy ludziom (+). Wynik odstaje od celu. Im większa luka, tym chętniej managerowie tłumaczą ją za małym wysiłkiem ludzi. Repenning i Sterman nazywają to podstawowym błędem atrybucji: patrzymy na ludzi i nie doceniamy wpływu procesu, w którym pracują." /></p>
-
-<p><img src="/assets/images/pulapka-zdolnosci-krok-2.webp" alt="Pułapka zdolności, krok 2 z 8. Przypisywanie winy → presja na wynik (+). Skoro winny jest wysiłek, odpowiedzią jest nacisk na ludzi: więcej kontroli, krótsze terminy, pytania dlaczego to jeszcze nie jest gotowe?." /></p>
-
-<p><img src="/assets/images/pulapka-zdolnosci-krok-3.webp" alt="Pułapka zdolności, krok 3 z 8. Presja → wysiłek: godziny i skróty (+). Pod presją zespół pracuje ciężej. Zostaje dłużej, bierze więcej zadań naraz i idzie na skróty, na przykład pomija przegląd kodu albo odkłada testy na później." /></p>
-
-<p><img src="/assets/images/pulapka-zdolnosci-krok-4.webp" alt="Pułapka zdolności, krok 4 z 8. Wysiłek → wynik (+), wynik → luka (−). Wynik rośnie od razu, a luka maleje. To pętla równoważąca B (ciężej): działa szybko, więc pod presją wygrywa. Chwilowy wzrost wygląda przy tym jak dowód, że ludzie wcześniej się obijali." /></p>
-
-<p><img src="/assets/images/pulapka-zdolnosci-krok-5.webp" alt="Pułapka zdolności, krok 5 z 8. Wysiłek → czas na poprawę procesu (−). Godziny poświęcone bieżącej pracy i skróty zabierają czas, który mógłby pójść na poprawę procesu: porządkowanie testów, automatyzację, retrospektywy." /></p>
-
-<p><img src="/assets/images/pulapka-zdolnosci-krok-6.webp" alt="Pułapka zdolności, krok 6 z 8. Czas na poprawę → zdolność procesu (+), z opóźnieniem. Mniej czasu na poprawę to z czasem słabszy proces. Kreski ‖ na strzałce oznaczają opóźnienie: skutek przychodzi po tygodniach lub miesiącach, więc długo go nie widać." /></p>
-
-<p><img src="/assets/images/pulapka-zdolnosci-krok-7.webp" alt="Pułapka zdolności, krok 7 z 8. Zdolność procesu → wynik (+). Słabszy proces obniża wynik. Luka znowu rośnie, a z nią presja i wysiłek. Tak zamyka się pętla wzmacniająca R1, czyli pułapka zdolności: im ciężej pracujemy, tym mniej czasu zostaje na pracę mądrzej." /></p>
-
-<p><img src="/assets/images/pulapka-zdolnosci-krok-8.webp" alt="Pułapka zdolności, krok 8 z 8. Kto dostaje nagrodę?. Odpowiedź na pytanie z pierwszej strony: nikt, bo problem, któremu zapobiegł czas na poprawę procesu, nie zostawia śladu. Nagrody dostaje ulga z pętli B, bo ją widać. Czas na poprawę jest inwestycją: dziś kosztuje część wyniku, a zwraca się w każdej kolejnej rundzie, jeśli ktoś zdecyduje, że ją sfinansuje." /></p>
+<figure class="galeria" data-galeria="pulapka-zdolnosci">
+<div class="galeria-tor" tabindex="0" role="region" aria-roledescription="karuzela" aria-label="Pułapka zdolności krok po kroku">
+<div class="galeria-slajd" role="group" aria-roledescription="slajd" aria-label="1 z 8"><img src="/assets/images/pulapka-zdolnosci-krok-1.webp" alt="Pułapka zdolności, krok 1 z 8. Luka → przypisywanie winy ludziom (+). Wynik odstaje od celu. Im większa luka, tym chętniej managerowie tłumaczą ją za małym wysiłkiem ludzi. Repenning i Sterman nazywają to podstawowym błędem atrybucji: patrzymy na ludzi i nie doceniamy wpływu procesu, w którym pracują." width="1920" height="1080" decoding="async" /><p class="galeria-opis">01. Luka → przypisywanie winy ludziom (+). Wynik odstaje od celu. Im większa luka, tym chętniej managerowie tłumaczą ją za małym wysiłkiem ludzi. Repenning i Sterman nazywają to podstawowym błędem atrybucji: patrzymy na ludzi i nie doceniamy wpływu procesu, w którym pracują.</p></div>
+<div class="galeria-slajd" role="group" aria-roledescription="slajd" aria-label="2 z 8"><img src="/assets/images/pulapka-zdolnosci-krok-2.webp" alt="Pułapka zdolności, krok 2 z 8. Przypisywanie winy → presja na wynik (+). Skoro winny jest wysiłek, odpowiedzią jest nacisk na ludzi: więcej kontroli, krótsze terminy, pytania dlaczego to jeszcze nie jest gotowe?." width="1920" height="1080" loading="lazy" decoding="async" /><p class="galeria-opis">02. Przypisywanie winy → presja na wynik (+). Skoro winny jest wysiłek, odpowiedzią jest nacisk na ludzi: więcej kontroli, krótsze terminy, pytania „dlaczego to jeszcze nie jest gotowe?”.</p></div>
+<div class="galeria-slajd" role="group" aria-roledescription="slajd" aria-label="3 z 8"><img src="/assets/images/pulapka-zdolnosci-krok-3.webp" alt="Pułapka zdolności, krok 3 z 8. Presja → wysiłek: godziny i skróty (+). Pod presją zespół pracuje ciężej. Zostaje dłużej, bierze więcej zadań naraz i idzie na skróty, na przykład pomija przegląd kodu albo odkłada testy na później." width="1920" height="1080" loading="lazy" decoding="async" /><p class="galeria-opis">03. Presja → wysiłek: godziny i skróty (+). Pod presją zespół pracuje ciężej. Zostaje dłużej, bierze więcej zadań naraz i idzie na skróty, na przykład pomija przegląd kodu albo odkłada testy na później.</p></div>
+<div class="galeria-slajd" role="group" aria-roledescription="slajd" aria-label="4 z 8"><img src="/assets/images/pulapka-zdolnosci-krok-4.webp" alt="Pułapka zdolności, krok 4 z 8. Wysiłek → wynik (+), wynik → luka (−). Wynik rośnie od razu, a luka maleje. To pętla równoważąca B (ciężej): działa szybko, więc pod presją wygrywa. Chwilowy wzrost wygląda przy tym jak dowód, że ludzie wcześniej się obijali." width="1920" height="1080" loading="lazy" decoding="async" /><p class="galeria-opis">04. Wysiłek → wynik (+), wynik → luka (−). Wynik rośnie od razu, a luka maleje. To pętla równoważąca B („ciężej”): działa szybko, więc pod presją wygrywa. Chwilowy wzrost wygląda przy tym jak dowód, że ludzie wcześniej się obijali.</p></div>
+<div class="galeria-slajd" role="group" aria-roledescription="slajd" aria-label="5 z 8"><img src="/assets/images/pulapka-zdolnosci-krok-5.webp" alt="Pułapka zdolności, krok 5 z 8. Wysiłek → czas na poprawę procesu (−). Godziny poświęcone bieżącej pracy i skróty zabierają czas, który mógłby pójść na poprawę procesu: porządkowanie testów, automatyzację, retrospektywy." width="1920" height="1080" loading="lazy" decoding="async" /><p class="galeria-opis">05. Wysiłek → czas na poprawę procesu (−). Godziny poświęcone bieżącej pracy i skróty zabierają czas, który mógłby pójść na poprawę procesu: porządkowanie testów, automatyzację, retrospektywy.</p></div>
+<div class="galeria-slajd" role="group" aria-roledescription="slajd" aria-label="6 z 8"><img src="/assets/images/pulapka-zdolnosci-krok-6.webp" alt="Pułapka zdolności, krok 6 z 8. Czas na poprawę → możliwości zespołu (+), z opóźnieniem. Mniej czasu na poprawę to z czasem mniejsze możliwości zespołu. Kreski ‖ na strzałce oznaczają opóźnienie: skutek przychodzi po tygodniach lub miesiącach, więc długo go nie widać." width="1920" height="1080" loading="lazy" decoding="async" /><p class="galeria-opis">06. Czas na poprawę → możliwości zespołu (+), z opóźnieniem. Mniej czasu na poprawę to z czasem mniejsze możliwości zespołu. Kreski ‖ na strzałce oznaczają opóźnienie: skutek przychodzi po tygodniach lub miesiącach, więc długo go nie widać.</p></div>
+<div class="galeria-slajd" role="group" aria-roledescription="slajd" aria-label="7 z 8"><img src="/assets/images/pulapka-zdolnosci-krok-7.webp" alt="Pułapka zdolności, krok 7 z 8. Możliwości zespołu → wynik (+). Mniejsze możliwości zespołu obniżają wynik. Luka znowu rośnie, a z nią presja i wysiłek. Tak zamyka się pętla wzmacniająca R1, czyli pułapka zdolności: im ciężej pracujemy, tym mniej czasu zostaje na pracę mądrzej." width="1920" height="1080" loading="lazy" decoding="async" /><p class="galeria-opis">07. Możliwości zespołu → wynik (+). Mniejsze możliwości zespołu obniżają wynik. Luka znowu rośnie, a z nią presja i wysiłek. Tak zamyka się pętla wzmacniająca R1, czyli pułapka zdolności: im ciężej pracujemy, tym mniej czasu zostaje na pracę mądrzej.</p></div>
+<div class="galeria-slajd" role="group" aria-roledescription="slajd" aria-label="8 z 8"><img src="/assets/images/pulapka-zdolnosci-krok-8.webp" alt="Pułapka zdolności, krok 8 z 8. Kto dostaje nagrodę?. Odpowiedź na pytanie z pierwszej strony: nikt, bo problem, któremu zapobiegł czas na poprawę procesu, nie zostawia śladu. Nagrody dostaje ulga z pętli B, bo ją widać. Czas na poprawę jest inwestycją: dziś kosztuje część wyniku, a zwraca się w każdej kolejnej rundzie, jeśli ktoś zdecyduje, że ją sfinansuje." width="1920" height="1080" loading="lazy" decoding="async" /><p class="galeria-opis">08. Kto dostaje nagrodę?. Odpowiedź na pytanie z pierwszej strony: nikt, bo problem, któremu zapobiegł czas na poprawę procesu, nie zostawia śladu. Nagrody dostaje ulga z pętli B, bo ją widać. Czas na poprawę jest inwestycją: dziś kosztuje część wyniku, a zwraca się w każdej kolejnej rundzie, jeśli ktoś zdecyduje, że ją sfinansuje.</p></div>
+</div>
+<div class="galeria-nav"><button type="button" class="galeria-prev" aria-label="Poprzednia grafika">←</button><span class="galeria-licznik" aria-live="polite">1 / 8</span><button type="button" class="galeria-next" aria-label="Następna grafika">→</button></div>
+</figure>
 
 <h2 id="dlaczego-managerowie-szukają-winy-w-ludziach">Dlaczego managerowie szukają winy w ludziach?</h2>
 
