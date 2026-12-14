@@ -44,66 +44,29 @@
     }, { passive: true });
     window.addEventListener('resize', odswiez);
 
-    // Powiększenie na cały ekran (<dialog> leży w górnej warstwie, więc transformy animacji mu nie szkodzą)
+    // Pełny ekran: <dialog> leży w górnej warstwie, więc transformy animacji mu nie szkodzą; klik zamyka
     var dlg = g.querySelector('.galeria-zoom');
     var zbtn = g.querySelector('.galeria-zoom-btn');
     if (dlg && dlg.showModal && zbtn) {
-      var pole = dlg.querySelector('.galeria-zoom-pole');
-      var zimg = pole.querySelector('img');
-      var zlicz = dlg.querySelector('.galeria-zoom-licznik');
-      var zi = 0, zliczone = false;
-      function pokaz(i) {
-        zi = Math.min(Math.max(i, 0), n - 1);
-        var src = slajdy[zi].querySelector('img');
+      var zimg = dlg.querySelector('img');
+      var zliczone = false;
+      function otworz(i) {
+        var src = slajdy[i].querySelector('img');
         zimg.src = src.currentSrc || src.src;
         zimg.alt = src.alt;
-        zlicz.textContent = (zi + 1) + ' / ' + n;
-        dlg.querySelector('.galeria-zoom-prev').disabled = zi === 0;
-        dlg.querySelector('.galeria-zoom-next').disabled = zi === n - 1;
-        przybliz(false);
-      }
-      function przybliz(on, x, y) {
-        pole.classList.toggle('is-blisko', on);
-        if (on) {
-          var w = pole.scrollWidth, h = pole.scrollHeight;
-          pole.scrollLeft = (x || 0.5) * w - pole.clientWidth / 2;
-          pole.scrollTop = (y || 0.5) * h - pole.clientHeight / 2;
-        }
-      }
-      function otworz(i) {
-        pokaz(i);
         dlg.showModal();
         if (!zliczone) {
           zliczone = true;
           var gc = window.goatcounter, id = g.getAttribute('data-galeria') || 'galeria';
-          if (gc && gc.count) gc.count({ path: 'galeria-zoom/' + id, title: 'Galeria powiększenie: ' + id, event: true });
+          if (gc && gc.count) gc.count({ path: 'galeria-zoom/' + id, title: 'Galeria pełny ekran: ' + id, event: true });
         }
       }
-      function zamknij() {
-        dlg.close();
-        tor.scrollTo({ left: zi * tor.clientWidth, behavior: 'instant' });
-        zbtn.focus();
-      }
-      zbtn.addEventListener('click', function () { otworz(biezacy()); });
+      zbtn.addEventListener('click', function () { otworz(Math.min(Math.max(biezacy(), 0), n - 1)); });
       Array.prototype.forEach.call(slajdy, function (sl, i) {
-        var im = sl.querySelector('img');
-        im.style.cursor = 'zoom-in';
-        im.addEventListener('click', function () { otworz(i); });
+        sl.querySelector('img').addEventListener('click', function () { otworz(i); });
       });
-      zimg.addEventListener('click', function (e) {
-        var r = zimg.getBoundingClientRect();
-        przybliz(!pole.classList.contains('is-blisko'), (e.clientX - r.left) / r.width, (e.clientY - r.top) / r.height);
-      });
-      dlg.querySelector('.galeria-zoom-plus').addEventListener('click', function () { przybliz(!pole.classList.contains('is-blisko')); });
-      dlg.querySelector('.galeria-zoom-prev').addEventListener('click', function () { pokaz(zi - 1); });
-      dlg.querySelector('.galeria-zoom-next').addEventListener('click', function () { pokaz(zi + 1); });
-      dlg.querySelector('.galeria-zoom-zamknij').addEventListener('click', zamknij);
-      dlg.addEventListener('cancel', function (e) { e.preventDefault(); zamknij(); });
-      dlg.addEventListener('keydown', function (e) {
-        if (e.key === 'ArrowRight') { e.preventDefault(); pokaz(zi + 1); }
-        if (e.key === 'ArrowLeft') { e.preventDefault(); pokaz(zi - 1); }
-      });
-      pole.addEventListener('click', function (e) { if (e.target === pole) zamknij(); });
+      dlg.addEventListener('click', function () { dlg.close(); });
+      dlg.addEventListener('close', function () { zbtn.focus(); });
     } else if (zbtn) {
       zbtn.hidden = true;
     }
