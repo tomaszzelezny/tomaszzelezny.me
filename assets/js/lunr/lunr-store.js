@@ -988,4 +988,10 @@ var store = [{
         "tags": ["myślenie systemowe","usprawnianie procesów","presja","przepływ pracy"],
         "url": "/blog/2026-12-14-ten-o-pulapce-zdolnosci/",
         "teaser": null
+      },{
+        "title": "Ten o biurze, które widziało każde zlecenie",
+        "excerpt":"Frederick Taylor chciał, żeby warsztatem kierował dział planowania. W „Shop Management” z 1903 roku opisał biuro, które znało trasę każdej części i wiedziało, ile dni pracy czeka przed każdą grupą maszyn. Normy, pomiar i płaca dotyczyły w nim jednak pojedynczej operacji. To siódma z ośmiu części serii, która zaczęła się...","categories": ["Zarządzanie"],
+        "tags": ["Taylor","tayloryzm","dział planowania","teoria organizacji","historia zarządzania"],
+        "url": "/blog/2026-12-15-ten-o-biurze-ktore-widzialo-kazde-zlecenie/",
+        "teaser": null
       }]
