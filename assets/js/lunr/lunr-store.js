@@ -994,4 +994,10 @@ var store = [{
         "tags": ["Taylor","tayloryzm","dział planowania","teoria organizacji","historia zarządzania"],
         "url": "/blog/2026-12-15-ten-o-biurze-ktore-widzialo-kazde-zlecenie/",
         "teaser": null
+      },{
+        "title": "Ten o tworzeniu potrzeb",
+        "excerpt":"Kiedyś usłyszałem, że jak ma się jedną rzecz, to potrzebna jest do niej inna. Ten mechanizm opisano ponad 250 lat temu, a od 1988 roku ma swoją nazwę. Około 1769 roku Denis Diderot opisał, co się stało, gdy dostał nowy, szkarłatny szlafrok. Przy nim reszta gabinetu zaczęła wyglądać nędznie. Słomiane...","categories": ["Zarządzanie produktem"],
+        "tags": ["Jobs to Be Done","potrzeby klienta","efekt Diderota","minimalizm","teoria ograniczeń"],
+        "url": "/blog/2026-12-16-ten-o-tworzeniu-potrzeb/",
+        "teaser": null
       }]

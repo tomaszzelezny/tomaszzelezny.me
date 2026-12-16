@@ -1,4 +1,77 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="https://tomaszzelezny.me/feed.xml" rel="self" type="application/atom+xml" /><link href="https://tomaszzelezny.me/" rel="alternate" type="text/html" /><updated>2026-12-16T21:47:22+00:00</updated><id>https://tomaszzelezny.me/feed.xml</id><title type="html">Tomasz Żelezny</title><subtitle>Organizacja to nie suma części, tylko iloczyn ich współpracy. Pomagam IT, biznesowi i produktowi pracować razem. Scrum Master i Agile Coach.</subtitle><author><name>Tomasz Żelezny</name></author><entry><title type="html">Ten o biurze, które widziało każde zlecenie</title><link href="https://tomaszzelezny.me/blog/2026-12-15-ten-o-biurze-ktore-widzialo-kazde-zlecenie/" rel="alternate" type="text/html" title="Ten o biurze, które widziało każde zlecenie" /><published>2026-12-15T00:00:00+00:00</published><updated>2026-12-15T00:00:00+00:00</updated><id>https://tomaszzelezny.me/blog/ten-o-biurze-ktore-widzialo-kazde-zlecenie</id><content type="html" xml:base="https://tomaszzelezny.me/blog/2026-12-15-ten-o-biurze-ktore-widzialo-kazde-zlecenie/"><![CDATA[<p>Frederick Taylor chciał, żeby warsztatem kierował dział planowania. W „Shop Management” z 1903 roku opisał biuro, które znało trasę każdej części i wiedziało, ile dni pracy czeka przed każdą grupą maszyn. Normy, pomiar i płaca dotyczyły w nim jednak pojedynczej operacji.</p>
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="https://tomaszzelezny.me/feed.xml" rel="self" type="application/atom+xml" /><link href="https://tomaszzelezny.me/" rel="alternate" type="text/html" /><updated>2026-12-16T22:19:49+00:00</updated><id>https://tomaszzelezny.me/feed.xml</id><title type="html">Tomasz Żelezny</title><subtitle>Organizacja to nie suma części, tylko iloczyn ich współpracy. Pomagam IT, biznesowi i produktowi pracować razem. Scrum Master i Agile Coach.</subtitle><author><name>Tomasz Żelezny</name></author><entry><title type="html">Ten o tworzeniu potrzeb</title><link href="https://tomaszzelezny.me/blog/2026-12-16-ten-o-tworzeniu-potrzeb/" rel="alternate" type="text/html" title="Ten o tworzeniu potrzeb" /><published>2026-12-16T00:00:00+00:00</published><updated>2026-12-16T00:00:00+00:00</updated><id>https://tomaszzelezny.me/blog/ten-o-tworzeniu-potrzeb</id><content type="html" xml:base="https://tomaszzelezny.me/blog/2026-12-16-ten-o-tworzeniu-potrzeb/"><![CDATA[<p>Kiedyś usłyszałem, że jak ma się jedną rzecz, to potrzebna jest do niej inna. Ten mechanizm opisano ponad 250 lat temu, a od 1988 roku ma swoją nazwę. Około 1769 roku Denis Diderot opisał, co się stało, gdy dostał nowy, szkarłatny szlafrok. Przy nim reszta gabinetu zaczęła wyglądać nędznie. Słomiane krzesło ustąpiło fotelowi obitemu safianem, drewniany stół drogiemu biurku, a ryciny na ścianach obrazom. Narobił przy tym długów i został z gorzką uwagą, że starym szlafrokiem rządził on, a nowy rządzi nim. Antropolog Grant McCracken nazwał to w 1988 roku efektem Diderota: nowa rzecz, która nie pasuje do reszty, wymusza kolejne zakupy, żeby wszystko znów do siebie pasowało.</p>
+
+<p>Oprogramowanie w dużej mierze żyje z tego mechanizmu. W rozmowach o produktach wraca przy tym hasło, że dobry produkt tworzy potrzeby, o których klienci jeszcze nie wiedzą. Przy bliższym spojrzeniu software robi to rzadko.</p>
+
+<h2 id="czy-oprogramowanie-tworzy-nowe-potrzeby">Czy oprogramowanie tworzy nowe potrzeby?</h2>
+
+<p>Rzadko, jeśli patrzymy na potrzeby podstawowe. Clayton Christensen i współautorzy opisują to w ujęciu Jobs to Be Done: ludzie „zatrudniają” produkt, żeby wykonał dla nich pracę (job), a te prace są stabilne w czasie. Zmieniają się rozwiązania, które do nich zatrudniamy. Od zawsze chcemy utrzymywać relacje, liczyć pieniądze, pamiętać ważne chwile i wiedzieć, co się dzieje. Oprogramowanie zmienia koszt i sposób wykonania tej pracy. Czasem zmienia go tak mocno, że wygląda to jak nowa potrzeba. Prace podstawowe są stabilne. Nowe bywają potrzeby pochodne: pojawiają się dopiero wtedy, gdy mamy poprzednie rozwiązanie.</p>
+
+<p>Są cztery mechanizmy, w których software wytwarza coś, czego wcześniej nie było. Często działają razem, jak przy zdjęciach, gdzie tańsze zdjęcie rodzi potrzebę przechowywania:</p>
+
+<ol>
+  <li>ujawnia potrzebę ukrytą,</li>
+  <li>obniża koszt, więc zużycie rośnie (jak w paradoksie Jevonsa),</li>
+  <li>wytwarza nawyk, który działa jak potrzeba,</li>
+  <li>rodzi potrzeby pochodne, bliskie efektowi Diderota.</li>
+</ol>
+
+<p><img src="/assets/images/tworzenie-potrzeb-cztery-drogi.webp" alt="Cztery drogi do nowej potrzeby: 1. software ujawnia potrzebę ukrytą (VisiCalc, 1979: ręczne przeliczanie, przeliczenie samo, analizy „co jeśli” na co dzień), 2. taniej, więc więcej, jak w paradoksie Jevonsa (zdjęcie za darmo, tysiące zdjęć, potrzeba przechowywania), 3. nawyk jak potrzeba (Eyal, „Hooked”: wyzwalacz, działanie, zmienna nagroda, inwestycja), 4. potrzeby pochodne, krewny efektu Diderota (Creeper 1971, Reaper 1972, mikroserwisy i observability). Zanim coś dodasz: jaką pracę to wykona? Co będzie potrzebne następne?" /></p>
+
+<h2 id="jak-software-ujawnia-potrzebę-ukrytą">Jak software ujawnia potrzebę ukrytą?</h2>
+
+<p>Obniża koszt czegoś, czego nikt nie zamawiał, bo było za drogie. VisiCalc, arkusz kalkulacyjny z 1979 roku, był „killer app” dla Apple II: wielu klientów kupowało komputer tylko po to, żeby go uruchomić. Planowanie finansowe istniało wcześniej. Gdy jednak w modelu na papierze zmieniała się jedna liczba, wszystkie liczby od niej zależne trzeba było przeliczyć ręcznie, a jeden błąd psuł wszystkie kolejne. Sprawdzanie kilku scenariuszy „co jeśli” było więc drogie i robiło się je rzadko. Gdy przeliczenie zaczęło dziać się samo, takie analizy stały się codziennością. W zespole to pytanie brzmi: którą pracę nasi użytkownicy robią dziś ręcznie i z trudem albo wcale?</p>
+
+<p>Steve Jobs mówił w 1998 roku, że trudno projektować produkty na podstawie grup fokusowych, bo ludzie często nie wiedzą, czego chcą, dopóki im tego nie pokażesz. W przypadku VisiCalca praca była znana od dawna. Nowa była cena jej wykonania.</p>
+
+<h2 id="dlaczego-tańsze-rozwiązanie-zwiększa-zużycie">Dlaczego tańsze rozwiązanie zwiększa zużycie?</h2>
+
+<p>Bo spadek kosztu otwiera zastosowania, które wcześniej się nie opłacały. William Stanley Jevons opisał to w 1865 roku dla węgla: oszczędniejsze maszyny parowe zwiększyły zużycie węgla w Wielkiej Brytanii, bo tańsza praca maszyn opłacała się w kolejnych zastosowaniach. Stąd nazwa paradoks Jevonsa: oszczędność miała zmniejszyć zużycie, a je zwiększyła. Różnica wobec VisiCalca jest taka, że tamtą pracę prawie nikt wcześniej nie wykonywał. Tu ludzie robili ją od dawna, a po spadku kosztu robią jej dużo więcej.</p>
+
+<p>Podobny mechanizm widać przy zdjęciach. Kiedy smartfon sprawił, że kolejne zdjęcie nic nie kosztuje, zaczęliśmy robić ich tysiące. Chcemy zapamiętać chwilę tak samo jak kiedyś, ale tysiące zdjęć trzeba gdzieś trzymać, porządkować i przeszukiwać. Z tej potrzeby wyrosły usługi takie jak Google Photos i Zdjęcia iCloud. Dla zespołu to pytanie o skalę: co stanie się z kosztem serwerów i supportu, jeśli feature będzie działał dwa razy szybciej, a ludzie zaczną go używać trzy razy częściej?</p>
+
+<h2 id="kiedy-nawyk-udaje-potrzebę">Kiedy nawyk udaje potrzebę?</h2>
+
+<p>Wtedy, gdy produkt jest zaprojektowany tak, żebyśmy do niego wracali bez powodu. Nir Eyal w „Hooked” opisuje model w czterech krokach: wyzwalacz, działanie, zmienna nagroda i inwestycja użytkownika. Lajki, powiadomienia i nieskończony feed są jego wcieleniem. Potrzeba uznania społecznego jest stara, ale odruch sprawdzania telefonu co kilka minut wytworzył produkt. Eyal nazywa to nawykiem, ale sam przyznaje, że produkty potrafią wytworzyć kompulsję. To najbliżej „stworzenia potrzeby”, choć lepiej pasuje tu słowo „przymus”. Przy własnym produkcie warto sprawdzić, czy użytkownicy wracają, bo wykonuje dla nich pracę, czy dlatego, że przypomina o sobie powiadomieniem.</p>
+
+<h2 id="skąd-się-biorą-potrzeby-pochodne">Skąd się biorą potrzeby pochodne?</h2>
+
+<p>Z problemów poprzedniego rozwiązania. To krewny efektu Diderota. U Diderota nowa rzecz podnosi poprzeczkę reszcie, a tutaj rozwiązuje jeden problem i tworzy następny. Historyk techniki Edward Tenner nazwał takie skutki efektami rewanżu (revenge effects).</p>
+
+<p>Gdy komputery połączono w sieć, w 1971 roku pojawił się Creeper, program, który sam kopiował się z maszyny na maszynę. Rok później powstał Reaper, który go wyszukiwał i usuwał: pierwszy antywirus. Mikroserwisy rozproszyły system na dziesiątki usług i sprawiły, że observability stało się koniecznością, żeby w ogóle zobaczyć, co się dzieje. Excel dał każdemu własny arkusz, a razem z nim problem „który plik jest aktualny: raport_v3_final czy raport_v3_final2”. Komunikator w firmie przyspieszył rozmowy i przyniósł oczekiwanie szybkiej odpowiedzi, a za nim potrzebę narzędzi, które chronią czas na skupienie.</p>
+
+<p>W teorii ograniczeń Eliyahu Goldratta wygląda to tak: kiedy usuniesz jedno ograniczenie, wąskie gardło przesuwa się w nowe miejsce. Pisałem o tym w <a href="/blog/2026-07-16-ten-o-jednym-waskim-gardle/">tekście o jednym wąskim gardle</a>. W miejscu, do którego przesunęło się ograniczenie, często rodzi się kolejny rynek, a w firmie kolejny projekt.</p>
+
+<h2 id="co-z-tego-wynika-dla-produktu-i-zespołu">Co z tego wynika dla produktu i zespołu?</h2>
+
+<p>W zespole działa to tak samo. Prawie każde nowe narzędzie i prawie każdy nowy feature przychodzi z listą rzeczy, które trzeba będzie do niego dokupić, zbudować albo utrzymać. Integracje, uprawnienia, monitoring, szkolenia, migracje danych. To szlafrok Diderota: sam w sobie jest dobry, ale podnosi poprzeczkę wszystkiemu, co stoi obok.</p>
+
+<p>Minimalizm w produkcie zaczyna się od dwóch pytań zadanych, zanim coś dodamy:</p>
+
+<ul>
+  <li>Jaką pracę (job) ma to wykonać i kto dziś ponosi koszt jej braku, choćby w czasie, w ręcznej pracy albo w analizach, których nikt nie robi, bo są zbyt żmudne?</li>
+  <li>Co będzie potrzebne następne, kiedy to już będzie?</li>
+</ul>
+
+<p>Pierwsze pytanie chroni przed budowaniem rozwiązania bez problemu, o czym jest też <a href="/blog/2025-11-20-ten-o-pytaniu-po-co/">tekst o pytaniu „po co”</a>. Drugie pokazuje cenę, której nie widać na fakturze. Diderot policzył ją dopiero wtedy, gdy miał nowe krzesło, nowe biurko i długi.</p>
+
+<h2 id="bibliografia">Bibliografia</h2>
+
+<ul>
+  <li>Bricklin, D. (2012). „A vision of the computing future”. <em>Harvard Gazette</em>. <a href="https://news.harvard.edu/gazette/story/2012/03/a-vision-of-the-computing-future/">news.harvard.edu</a></li>
+  <li>Christensen, C. M., Hall, T., Dillon, K., Duncan, D. S. (2016). <em>Competing Against Luck: The Story of Innovation and Customer Choice</em>. HarperBusiness.</li>
+  <li>Computer History Museum. <em>Software: Putting PCs to Work</em>. <a href="https://www.computerhistory.org/revolution/personal-computers/17/305">computerhistory.org</a></li>
+  <li>Creeper and Reaper. <em>Wikipedia</em>. <a href="https://en.wikipedia.org/wiki/Creeper_and_Reaper">en.wikipedia.org</a></li>
+  <li>Diderot, D. (1772; napisany ok. 1768–1769). <em>Regrets sur ma vieille robe de chambre, ou Avis à ceux qui ont plus de goût que de fortune</em>. <a href="https://www.gutenberg.org/ebooks/13863">gutenberg.org</a></li>
+  <li>Eyal, N. (2014). <em>Hooked: How to Build Habit-Forming Products</em>. Portfolio.</li>
+  <li>Goldratt, E. M., Cox, J. (1984). <em>The Goal: A Process of Ongoing Improvement</em>. North River Press.</li>
+  <li>Jevons, W. S. (1865). <em>The Coal Question</em>. Macmillan.</li>
+  <li>Lyford-Tilly, D. (2023). „What’s in a name”. ICAEW Excel Community. <a href="https://www.icaew.com/technical/technology/excel-community/excel-community-articles/2023/design-and-format-tips-collection/whats-in-a-name">icaew.com</a></li>
+  <li>Majors, C. (2017, 22 listopada). Wywiad o observability. <em>InfoQ</em>. <a href="https://www.infoq.com/articles/charity-majors-observability-failure">infoq.com</a></li>
+  <li>McCracken, G. (1988). <em>Culture and Consumption: New Approaches to the Symbolic Character of Consumer Goods and Activities</em>. Indiana University Press.</li>
+  <li>Sridharan, C. (2018). <em>Distributed Systems Observability</em>. O’Reilly Media. <a href="https://www.oreilly.com/library/view/distributed-systems-observability/9781492033431/ch01.html">oreilly.com</a></li>
+  <li>Steve Jobs: „There’s Sanity Returning” (1998, 25 maja). <em>BusinessWeek</em>. <a href="https://www.bloomberg.com/news/articles/1998-05-25/steve-jobs-theres-sanity-returning">bloomberg.com</a></li>
+  <li>Tenner, E. (1996). <em>Why Things Bite Back: Technology and the Revenge of Unintended Consequences</em>. Knopf.</li>
+</ul>]]></content><author><name>Tomasz Żelezny</name></author><category term="Zarządzanie produktem" /><category term="Jobs to Be Done" /><category term="potrzeby klienta" /><category term="efekt Diderota" /><category term="minimalizm" /><category term="teoria ograniczeń" /><summary type="html"><![CDATA[Czy oprogramowanie tworzy nowe potrzeby? Podstawowe rzadko. Częściej ujawnia ukryte, rodzi nawyk i potrzeby pochodne, bliskie efektowi Diderota.]]></summary></entry><entry><title type="html">Ten o biurze, które widziało każde zlecenie</title><link href="https://tomaszzelezny.me/blog/2026-12-15-ten-o-biurze-ktore-widzialo-kazde-zlecenie/" rel="alternate" type="text/html" title="Ten o biurze, które widziało każde zlecenie" /><published>2026-12-15T00:00:00+00:00</published><updated>2026-12-15T00:00:00+00:00</updated><id>https://tomaszzelezny.me/blog/ten-o-biurze-ktore-widzialo-kazde-zlecenie</id><content type="html" xml:base="https://tomaszzelezny.me/blog/2026-12-15-ten-o-biurze-ktore-widzialo-kazde-zlecenie/"><![CDATA[<p>Frederick Taylor chciał, żeby warsztatem kierował dział planowania. W „Shop Management” z 1903 roku opisał biuro, które znało trasę każdej części i wiedziało, ile dni pracy czeka przed każdą grupą maszyn. Normy, pomiar i płaca dotyczyły w nim jednak pojedynczej operacji.</p>
 
 <p>To siódma z ośmiu części serii, która zaczęła się od pytania, <a href="/blog/2026-11-05-ten-o-tym-dlaczego-taylor-mierzyl-operacje/">dlaczego Taylor mierzył operacje</a>. Poprzednia opisywała <a href="/blog/2026-12-09-ten-o-calosci-jako-sumie-czesci/">całość jako sumę części</a>. Ta dotyczy teorii organizacji.</p>
 
@@ -467,61 +540,4 @@
 
 <hr />
 
-<p>💬 <strong>Dołącz do dyskusji na LinkedIn</strong> → <a href="https://lnkd.in/p/dwx3V_G3">Komentuj i podziel się swoim podejściem</a></p>]]></content><author><name>Tomasz Żelezny</name></author><category term="Zarządzanie produktem" /><category term="inżynier produktu" /><category term="developer" /><category term="specjalizacja" /><category term="myślenie systemowe" /><category term="AI" /><summary type="html"><![CDATA[Jaki problem rozwiązują specjalizacje? Powstały jako odpowiedź na nadmiar wiedzy po wynalezieniu druku. Czy w czasach AI ten problem dalej istnieje?]]></summary></entry><entry><title type="html">Ten o mierzeniu przewidywalności</title><link href="https://tomaszzelezny.me/blog/2026-12-03-ten-o-mierzeniu-przewidywalnosci/" rel="alternate" type="text/html" title="Ten o mierzeniu przewidywalności" /><published>2026-12-03T00:00:00+00:00</published><updated>2026-12-03T00:00:00+00:00</updated><id>https://tomaszzelezny.me/blog/ten-o-mierzeniu-przewidywalnosci</id><content type="html" xml:base="https://tomaszzelezny.me/blog/2026-12-03-ten-o-mierzeniu-przewidywalnosci/"><![CDATA[<p>Mediana cycle time spadła, wykres na przegląd kwartalny wygląda dobrze, a klient czeka dłużej niż rok temu. Mediana nie widzi ogona rozkładu, a to w nim leży przewidywalność.</p>
-
-<p><img src="/assets/images/mierzenie-przewidywalnosci.webp" alt="Przewidywalność mierzysz ogonem. Dwa zespoły z tą samą medianą cycle time 12 dni i tą samą obietnicą 85% w 40 dni. Zespół A: 95. percentyl 55 dni, 98. percentyl 65, stosunek 98. percentyla do mediany 5,4, cienki ogon. Zespół B: 95. percentyl 150 dni, 98. percentyl 200, stosunek 16,7, gruby ogon. Granica 5,6 według Kanban Maturity Model. Co zaleca literatura: ogranicz WIP, odblokowuj zablokowaną pracę, pilnuj wieku pracy wobec obietnicy, najpierw przytnij ogon, potem prognozuj." /></p>
-
-<p>Dwa zespoły mają tę samą medianę cycle time: 12 dni. Mają też ten sam 85. percentyl, 40 dni, więc mogą złożyć tę samą obietnicę: „w 85% przypadków skończymy w 40 dni”. Różnią się tym, co dzieje się dalej. W pierwszym zespole 95. percentyl wynosi 55 dni, a 98. percentyl 65. W drugim 95. percentyl to 150 dni, a 98. aż 200.</p>
-
-<h2 id="jak-literatura-mierzy-przewidywalność">Jak literatura mierzy przewidywalność?</h2>
-
-<p>Odstępem między percentylami cycle time. Daniel Vacanti rysuje na wykresie punktowym cycle time trzy linie: 50., 85. i 95. percentyl. Nave opisuje ten wykres wprost: im szerszy odstęp między liniami percentyli, tym mniej przewidywalny system. Duża różnica między 50. a 95. percentylem oznacza, że część pracy przechodzi szybko, a część trwa dużo dłużej.</p>
-
-<p>Kanban Maturity Model, rozwijany przez Kanban University, ujmuje to jedną liczbą. Dzieli 98. percentyl przez medianę i stawia granicę przy 5,6. Rozkład o niższym stosunku ma cienki ogon: dobrą przewidywalność i krótkie opóźnienia. Rozkład o wyższym ma gruby ogon: słabą przewidywalność i duże skutki długich opóźnień. W przykładzie pierwszy zespół ma 65 do 12, czyli około 5,4. Drugi ma 200 do 12, czyli prawie 17.</p>
-
-<h2 id="po-co-mierzyć-ogon-skoro-obietnica-stoi-na-85-percentylu">Po co mierzyć ogon, skoro obietnica stoi na 85. percentylu?</h2>
-
-<p>Bo ogon decyduje o tym, ile kosztuje obietnica, która nie wyszła. Kanban Guide nazywa obietnicę zespołu Service Level Expectation i podaje przykład „85% w ciągu 8 dni”. Wylicza się ją z historii cycle time. Przy 85% mniej więcej co siódmy element skończy się później, a długość ogona mówi, o ile później. W pierwszym zespole spóźniona praca kończy się zwykle w ciągu kolejnych dwóch tygodni. W drugim może czekać jeszcze kilka miesięcy.</p>
-
-<p>Sam trafiłem w taki ogon, kiedy <a href="/blog/2026-06-18-ten-o-paczce-w-ogonie-rozkladu/">moja paczka</a>, wysłana z 98-procentową szansą na doręczenie następnego dnia, utknęła w paczkomacie, w którym ją nadałem. Procent dostaw na czas mówił o zbiorowości, a o moim kłopocie zdecydowała długość ogona. Anna Radzikowska ujmuje to krótko na blogu szkoły Davida J. Andersona: ryzyko jest zawsze w ogonie.</p>
-
-<p>Gruby ogon psuje też same prognozy. Według Radzikowskiej przy cienkim ogonie wystarcza do 100 pomiarów, a przy grubym średnia zaczyna coś znaczyć dopiero przy 2–10 tysiącach. Zespół, który zamyka 40 elementów na kwartał, zbierze 2000 pomiarów w dwanaście i pół roku. Średnia z jego danych zacznie więc coś znaczyć mniej więcej wtedy, gdy nikt nie będzie pamiętał, czego dotyczyła.</p>
-
-<h2 id="co-literatura-zaleca-gdy-ogon-jest-długi">Co literatura zaleca, gdy ogon jest długi?</h2>
-
-<p>Najpierw przyciąć ogon, a dopiero potem prognozować. Tak brzmi główna rada Radzikowskiej. Kanban Guide opisuje, jak to robić na co dzień, w praktyce aktywnego zarządzania pracą w toku: ograniczać WIP, unikać kolejek, pilnować wieku elementów względem Service Level Expectation i odblokowywać zablokowaną pracę.</p>
-
-<p>Za elementem w ogonie często stoi ktoś, kto czeka na decyzję, na inny zespół albo na środowisko testowe, a na przeglądzie tłumaczy się z opóźnienia, na które nie miał wpływu. Pilnowanie wieku pracy chroni też jego.</p>
-
-<p>Najwięcej daje wiek pracy w toku, bo ogon powstaje z elementów, które jeszcze się nie skończyły. Kanban Guide definiuje Work Item Age jako czas od rozpoczęcia niedokończonego elementu. Element, który zbliża się do granicy obietnicy, jest sygnałem do działania. Vacanti proponuje wtedy pracę w parze albo całym zespołem nad jednym elementem i dzielenie pracy na mniejsze kawałki. Nave radzi to samo od strony wykresu: gdy linie percentyli idą w górę, przejrzeć pracę w toku i wprowadzić limity WIP, a elementy, które przekroczyły ustalony percentyl, ustawić z góry jako pierwsze do wspólnej pracy.</p>
-
-<p>Część ogona zostanie, bo niektóre opóźnienia są poza wpływem zespołu. Na taką sytuację Radzikowska radzi plany awaryjne i mechanizmy „stop-loss”, ustalone, zanim opóźnienie się wydarzy.</p>
-
-<h2 id="co-ma-do-tego-ai-i-raport-dora">Co ma do tego AI i raport DORA?</h2>
-
-<p>DORA widzi w swoich danych, że wraz z wykorzystaniem AI spada stabilność dostarczania. W raporcie z 2024 roku wzrost wykorzystania AI o 25% szedł w parze z szacowanym spadkiem stabilności dostarczania o 7,2% i przepustowości o 1,5%. W raporcie z 2025 roku, opartym na odpowiedziach prawie 5000 osób, związek AI z przepustowością jest już dodatni, a z niestabilnością dalej niekorzystny. Autorzy piszą, że AI wzmacnia to, co już jest w zespole, zarówno mocne strony, jak i problemy. Już w 2024 roku przypominali o podstawach: małych porcjach pracy i solidnym testowaniu.</p>
-
-<p>DORA mierzy stabilność wdrożeń, czyli awarie po zmianach i pracę naprawczą, więc jej liczb nie da się wprost przełożyć na cycle time. Pokazuje jednak wzór, który widać też w percentylach: tempo może rosnąć razem z rozrzutem. We wpisie o <a href="/blog/2026-09-25-szybkosc-robi-wrazenie-przewidywalnosc-buduje/">przewidywalności, która buduje zaufanie</a>, mediana spadała, a 85. percentyl rósł. Jeśli zespół z AI przyspiesza, mediana to pokaże. Stosunek 98. percentyla do mediany pokaże, czy przy okazji nie urósł ogon.</p>
-
-<h2 id="jak-zacząć-we-własnym-zespole">Jak zacząć we własnym zespole?</h2>
-
-<p>Od danych, które są już w narzędziu do zadań. Weź zamknięte elementy jednego typu, na przykład User Story, i podziel je na okresy według daty zamknięcia. Dla każdego okresu policz medianę oraz 85., 95. i 98. percentyl, a potem stosunek 98. percentyla do mediany. Wynik powyżej 5,6 oznacza według Kanban Maturity Model gruby ogon. Wtedy wróć do rady Radzikowskiej: zajmij się najpierw ogonem.</p>
-
-<p>Z 85. percentyla zrób obietnicę i pokaż ją na tablicy. Codziennie sprawdzaj wiek pracy w toku względem tej obietnicy. Element, który do niej dochodzi, dostaje pomoc całego zespołu, zanim <a href="/blog/2026-03-24-na-kiedy-to-bedzie/">dołączy do ogona</a> i wydłuży kolejną prognozę. Na start wystarczy jeden ruch: weźcie najstarszy element z tablicy i doprowadźcie go do końca, zanim ktokolwiek weźmie nowy.</p>
-
-<h2 id="bibliografia">Bibliografia</h2>
-
-<ol>
-  <li>Vacanti, D. S. (2015). <em>Actionable Agile Metrics for Predictability: An Introduction</em>. ActionableAgile Press.</li>
-  <li>Coleman, J., Vacanti, D. i in. (2020). <em>The Kanban Guide</em>, wersja 2020.7. <a href="https://kanbanguides.org/the-kanban-guide/2020.7">kanbanguides.org</a></li>
-  <li>Vacanti, D. (2024). <em>The Kanban Pocket Guide: Chapter 3, Actively Managing Items in a Workflow</em>. <a href="https://prokanban.org/blog/the-kanban-pocket-guide-chapter-3-actively-managing-items-in-a-workflow">prokanban.org</a></li>
-  <li>Kanban University. <em>Understanding Lead Time</em>. Kanban Maturity Model. <a href="https://djaa.com/wp-content/uploads/2021/01/Understanding-Lead-Time.pdf">djaa.com</a></li>
-  <li>Radzikowska, A. (2022). <em>Trim the Tail! Understanding Lead Time Distribution with Kanban</em>. <a href="https://djaa.com/trim-the-tail/">djaa.com</a></li>
-  <li>Nave. <em>Cycle Time Scatterplot</em>. <a href="https://getnave.com/cycle-time-scatterplot">getnave.com</a></li>
-  <li>DORA (2024). <em>Accelerate State of DevOps Report 2024</em>. Google Cloud. <a href="https://cloud.google.com/blog/products/devops-sre/announcing-the-2024-dora-report">Podsumowanie</a></li>
-  <li>DORA (2025). <em>State of AI-assisted Software Development</em>. Google Cloud. <a href="https://cloud.google.com/blog/products/ai-machine-learning/announcing-the-2025-dora-report">Podsumowanie</a></li>
-</ol>
-
-<hr />
-
-<p>💬 <strong>Dołącz do dyskusji na LinkedIn</strong> → <a href="https://lnkd.in/p/dbZJDPEt">Komentuj i podziel się swoim podejściem</a></p>]]></content><author><name>Tomasz Żelezny</name></author><category term="Zarządzanie produktem" /><category term="przewidywalność" /><category term="cycle time" /><category term="percentyle" /><category term="Kanban" /><category term="AI" /><summary type="html"><![CDATA[Jak mierzyć przewidywalność dostarczania: odstęp między percentylami cycle time, stosunek 98. percentyla do mediany i co Kanban zaleca, gdy ogon jest długi.]]></summary></entry></feed>
+<p>💬 <strong>Dołącz do dyskusji na LinkedIn</strong> → <a href="https://lnkd.in/p/dwx3V_G3">Komentuj i podziel się swoim podejściem</a></p>]]></content><author><name>Tomasz Żelezny</name></author><category term="Zarządzanie produktem" /><category term="inżynier produktu" /><category term="developer" /><category term="specjalizacja" /><category term="myślenie systemowe" /><category term="AI" /><summary type="html"><![CDATA[Jaki problem rozwiązują specjalizacje? Powstały jako odpowiedź na nadmiar wiedzy po wynalezieniu druku. Czy w czasach AI ten problem dalej istnieje?]]></summary></entry></feed>
