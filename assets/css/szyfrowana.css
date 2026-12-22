@@ -1,0 +1,29 @@
+/* Strony tylko dla osób z kodem (_layouts/szyfrowana.html), np. /tools/jasna/strefa-dla-sasiadow/.
+   Celowo neutralny wygląd, niezależny od stylu bloga. */
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: #f6f7f9; color: #1f2933; font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+[hidden] { display: none !important; }
+.sz { max-width: 860px; margin: 0 auto; padding: 32px 20px 64px; }
+.sz-head h1 { margin: 0 0 8px; font-size: 28px; line-height: 1.2; }
+.sz-head p { margin: 0 0 24px; color: #52606d; }
+.sz-form { background: #fff; border: 1px solid #d9dee4; border-radius: 10px; padding: 20px; max-width: 480px; }
+.sz-form label[for] { display: block; font-weight: 600; margin-bottom: 8px; }
+.sz-row { display: flex; gap: 10px; flex-wrap: wrap; }
+.sz-row input { flex: 1 1 200px; min-width: 0; font: 600 18px ui-monospace, Menlo, Consolas, monospace; letter-spacing: .06em; text-transform: uppercase; padding: 10px 12px; border: 1px solid #9aa5b1; border-radius: 8px; }
+.sz-row input:focus-visible { outline: 3px solid #2f6fde; outline-offset: 1px; }
+.sz-row button { font: 600 16px system-ui, sans-serif; padding: 10px 20px; border: 0; border-radius: 8px; background: #2f6fde; color: #fff; cursor: pointer; }
+.sz-row button:disabled { opacity: .6; cursor: wait; }
+.sz-pamietaj { display: flex; align-items: center; gap: 8px; margin-top: 12px; font-size: 15px; color: #52606d; }
+.sz-msg { color: #52606d; }
+.sz-tresc h2 { font-size: 22px; margin: 8px 0 12px; }
+.sz-tresc h3 { font-size: 18px; margin: 32px 0 8px; }
+.sz-tresc a { color: #2f6fde; }
+.sz-tresc a.plik-laduje { opacity: .6; cursor: progress; }
+.sz-tresc a.plik-blad { text-decoration: line-through; }
+/* Tabela przewija się w poziomie sama, strona nie */
+.sz-tresc table { width: 100%; border-collapse: collapse; margin: 0 0 24px; background: #fff; font-size: 15px; }
+.sz-tresc th, .sz-tresc td { border: 1px solid #d9dee4; padding: 8px 10px; text-align: left; vertical-align: top; }
+.sz-tresc th { background: #eef1f5; }
+@media (max-width: 700px) { .sz-tresc table { display: block; overflow-x: auto; } .sz-tresc td { min-width: 120px; } }
+.sz-tresc section, .sz-tresc .oferta { background: #fff; border: 1px solid #d9dee4; border-radius: 10px; padding: 4px 20px 16px; }
