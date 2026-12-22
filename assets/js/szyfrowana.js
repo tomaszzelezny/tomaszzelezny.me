@@ -16,11 +16,13 @@
   if (!form || !out) return;
   var subtle = window.crypto && window.crypto.subtle;
   var sciezka = location.pathname.replace(/^\/|\/$/g, '');
-  var schowek = 'szyfrowana:' + sciezka;
 
   function pokaz(t) { if (msg) { msg.textContent = t; msg.hidden = !t; } }
   if (!dane) { form.hidden = true; pokaz('Ta sekcja jest jeszcze w przygotowaniu.'); return; }
   if (!subtle) { form.hidden = true; pokaz('Ta przeglądarka nie obsługuje odszyfrowania. Otwórz stronę w aktualnej przeglądarce.'); return; }
+
+  // Strony z tego samego folderu (grupy) mają te same kody: zapamiętany kod działa na każdej
+  var schowek = 'szyfrowana:' + (dane.grupa || sciezka);
 
   function b64(s) { var b = atob(s), u = new Uint8Array(b.length); for (var i = 0; i < b.length; i++) u[i] = b.charCodeAt(i); return u; }
   function norm(k) { return (k || '').toUpperCase().replace(/[^0-9A-Z]/g, ''); }
@@ -85,6 +87,34 @@
     });
   }
 
+  // Przycisk data-drukuj-otwarte w treści: PDF (druk) tylko ze sprawami bez statusu „Zamknięte”
+  // (wiersze tabeli i ich historie pod nagłówkami, do których linkuje tabela)
+  function drukOtwartych() {
+    var ukryte = [];
+    Array.prototype.forEach.call(out.querySelectorAll('tbody tr'), function (tr) {
+      var td = tr.querySelectorAll('td');
+      if (td.length < 2 || td[1].textContent.trim() !== 'Zamknięte') return;
+      ukryte.push(tr);
+      var a = td[0].querySelector('a[href^="#"]');
+      var h = a && document.getElementById(a.getAttribute('href').slice(1));
+      if (!h) return;
+      ukryte.push(h);
+      for (var n = h.nextElementSibling; n && !/^H[1-3]$/.test(n.tagName); n = n.nextElementSibling) ukryte.push(n);
+    });
+    ukryte.forEach(function (x) { x.classList.add('sz-bez-druku'); });
+    var tytul = document.title;
+    var d = new Date();
+    document.title = 'Sprawy otwarte ' + d.getFullYear() + '-' + ('0' + (d.getMonth() + 1)).slice(-2) + '-' + ('0' + d.getDate()).slice(-2);
+    function sprzataj() {
+      ukryte.forEach(function (x) { x.classList.remove('sz-bez-druku'); });
+      document.title = tytul;
+      window.removeEventListener('afterprint', sprzataj);
+    }
+    window.addEventListener('afterprint', sprzataj);
+    gc(sciezka + '/pdf-otwarte');
+    window.print();
+  }
+
   function wejdz(kod, zapamietaj, auto) {
     var btn = form.querySelector('button');
     if (btn) btn.disabled = true;
@@ -102,6 +132,7 @@
       out.innerHTML = w.html;
       out.hidden = false;
       pliki(w.klucz);
+      Array.prototype.forEach.call(out.querySelectorAll('[data-drukuj-otwarte]'), function (b) { b.addEventListener('click', drukOtwartych); });
       form.hidden = true;
       Array.prototype.forEach.call(document.querySelectorAll('[data-szyfrowana-przed]'), function (x) { x.hidden = true; });
       pokaz('');
