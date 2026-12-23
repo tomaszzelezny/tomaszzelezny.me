@@ -27,7 +27,7 @@ body { margin: 0; background: #f6f7f9; color: #1f2933; font: 16px/1.6 system-ui,
 .sz-tresc th { background: #eef1f5; }
 @media (max-width: 700px) { .sz-tresc table { display: block; overflow-x: auto; } .sz-tresc td { min-width: 120px; } }
 .sz-tresc section, .sz-tresc .oferta { background: #fff; border: 1px solid #d9dee4; border-radius: 10px; padding: 4px 20px 16px; }
-.sz-tresc .sz-druk { font: 600 15px system-ui, sans-serif; padding: 9px 16px; border: 1px solid #2f6fde; border-radius: 8px; background: #fff; color: #2f6fde; cursor: pointer; margin: 0 0 16px; }
+.sz-tresc .sz-druk { font: 600 15px system-ui, sans-serif; padding: 9px 16px; border: 1px solid #2f6fde; border-radius: 8px; background: #fff; color: #2f6fde; cursor: pointer; margin: 0 8px 16px 0; }
 /* Druk / PDF: bez formularza i przycisków; zamknięte sprawy chowa szyfrowana.js (.sz-bez-druku) */
 /* Margines strony 0 ukrywa nagłówek i stopkę przeglądarki (adres, data, tytuł);
    margines wydruku daje padding w .sz. */

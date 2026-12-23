@@ -87,11 +87,13 @@
     });
   }
 
-  // Przycisk data-drukuj-otwarte w treści: PDF (druk) tylko ze sprawami bez statusu „Zamknięte”
-  // (wiersze tabeli i ich historie pod nagłówkami, do których linkuje tabela)
-  function drukOtwartych() {
+  // Przyciski w treści: data-drukuj-otwarte daje PDF (druk) tylko ze sprawami bez statusu „Zamknięte”
+  // (wiersze tabeli i ich historie pod nagłówkami, do których linkuje tabela), data-drukuj-wszystko pełną listę
+  function drukOtwartych() { druk(true); }
+  function drukWszystkich() { druk(false); }
+  function druk(tylkoOtwarte) {
     var ukryte = [];
-    Array.prototype.forEach.call(out.querySelectorAll('tbody tr'), function (tr) {
+    if (tylkoOtwarte) Array.prototype.forEach.call(out.querySelectorAll('tbody tr'), function (tr) {
       var td = tr.querySelectorAll('td');
       if (td.length < 2 || td[1].textContent.trim() !== 'Zamknięte') return;
       ukryte.push(tr);
@@ -104,14 +106,14 @@
     ukryte.forEach(function (x) { x.classList.add('sz-bez-druku'); });
     var tytul = document.title;
     var d = new Date();
-    document.title = 'Sprawy otwarte ' + d.getFullYear() + '-' + ('0' + (d.getMonth() + 1)).slice(-2) + '-' + ('0' + d.getDate()).slice(-2);
+    document.title = (tylkoOtwarte ? 'Sprawy otwarte ' : 'Sprawy pełna lista ') + d.getFullYear() + '-' + ('0' + (d.getMonth() + 1)).slice(-2) + '-' + ('0' + d.getDate()).slice(-2);
     function sprzataj() {
       ukryte.forEach(function (x) { x.classList.remove('sz-bez-druku'); });
       document.title = tytul;
       window.removeEventListener('afterprint', sprzataj);
     }
     window.addEventListener('afterprint', sprzataj);
-    gc(sciezka + '/pdf-otwarte');
+    gc(sciezka + (tylkoOtwarte ? '/pdf-otwarte' : '/pdf-wszystkie'));
     window.print();
   }
 
@@ -133,6 +135,7 @@
       out.hidden = false;
       pliki(w.klucz);
       Array.prototype.forEach.call(out.querySelectorAll('[data-drukuj-otwarte]'), function (b) { b.addEventListener('click', drukOtwartych); });
+      Array.prototype.forEach.call(out.querySelectorAll('[data-drukuj-wszystko]'), function (b) { b.addEventListener('click', drukWszystkich); });
       form.hidden = true;
       Array.prototype.forEach.call(document.querySelectorAll('[data-szyfrowana-przed]'), function (x) { x.hidden = true; });
       pokaz('');
