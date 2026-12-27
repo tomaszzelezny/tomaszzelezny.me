@@ -1000,4 +1000,10 @@ var store = [{
         "tags": ["Jobs to Be Done","potrzeby klienta","efekt Diderota","minimalizm","teoria ograniczeń"],
         "url": "/blog/2026-12-16-ten-o-tworzeniu-potrzeb/",
         "teaser": null
+      },{
+        "title": "Ten o błędzie atrybucji",
+        "excerpt":"Ktoś oddaje zadanie po terminie, więc „jest niezorganizowany”. Ktoś milczy na spotkaniu, więc „nie ma zdania”. Szczegółów jeszcze nie znamy, a odpowiedź już mamy. Psychologia nazywa to podstawowym błędem atrybucji. To częsty błąd poznawczy, którego zwykle nie zauważamy, kiedy go popełniamy. Czym jest podstawowy błąd atrybucji? To skłonność do tłumaczenia...","categories": ["Myślenie i nauka"],
+        "tags": ["błędy poznawcze","błąd atrybucji","praca zespołowa"],
+        "url": "/blog/2026-12-27-ten-o-bledzie-atrybucji/",
+        "teaser": null
       }]

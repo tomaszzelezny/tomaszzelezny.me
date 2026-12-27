@@ -1,4 +1,59 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="https://tomaszzelezny.me/feed.xml" rel="self" type="application/atom+xml" /><link href="https://tomaszzelezny.me/" rel="alternate" type="text/html" /><updated>2026-12-27T13:00:29+00:00</updated><id>https://tomaszzelezny.me/feed.xml</id><title type="html">Tomasz Żelezny</title><subtitle>Organizacja to nie suma części, tylko iloczyn ich współpracy. Pomagam IT, biznesowi i produktowi pracować razem. Scrum Master i Agile Coach.</subtitle><author><name>Tomasz Żelezny</name></author><entry><title type="html">Ten o tworzeniu potrzeb</title><link href="https://tomaszzelezny.me/blog/2026-12-16-ten-o-tworzeniu-potrzeb/" rel="alternate" type="text/html" title="Ten o tworzeniu potrzeb" /><published>2026-12-16T00:00:00+00:00</published><updated>2026-12-16T00:00:00+00:00</updated><id>https://tomaszzelezny.me/blog/ten-o-tworzeniu-potrzeb</id><content type="html" xml:base="https://tomaszzelezny.me/blog/2026-12-16-ten-o-tworzeniu-potrzeb/"><![CDATA[<p>Kiedyś usłyszałem, że jak ma się jedną rzecz, to potrzebna jest do niej inna. Ten mechanizm opisano ponad 250 lat temu, a od 1988 roku ma swoją nazwę. Około 1769 roku Denis Diderot opisał, co się stało, gdy dostał nowy, szkarłatny szlafrok. Przy nim reszta gabinetu zaczęła wyglądać nędznie. Słomiane krzesło ustąpiło fotelowi obitemu safianem, drewniany stół drogiemu biurku, a ryciny na ścianach obrazom. Narobił przy tym długów i został z gorzką uwagą, że starym szlafrokiem rządził on, a nowy rządzi nim. Antropolog Grant McCracken nazwał to w 1988 roku efektem Diderota: nowa rzecz, która nie pasuje do reszty, wymusza kolejne zakupy, żeby wszystko znów do siebie pasowało.</p>
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="https://tomaszzelezny.me/feed.xml" rel="self" type="application/atom+xml" /><link href="https://tomaszzelezny.me/" rel="alternate" type="text/html" /><updated>2026-12-27T21:00:57+00:00</updated><id>https://tomaszzelezny.me/feed.xml</id><title type="html">Tomasz Żelezny</title><subtitle>Organizacja to nie suma części, tylko iloczyn ich współpracy. Pomagam IT, biznesowi i produktowi pracować razem. Scrum Master i Agile Coach.</subtitle><author><name>Tomasz Żelezny</name></author><entry><title type="html">Ten o błędzie atrybucji</title><link href="https://tomaszzelezny.me/blog/2026-12-27-ten-o-bledzie-atrybucji/" rel="alternate" type="text/html" title="Ten o błędzie atrybucji" /><published>2026-12-27T00:00:00+00:00</published><updated>2026-12-27T00:00:00+00:00</updated><id>https://tomaszzelezny.me/blog/ten-o-bledzie-atrybucji</id><content type="html" xml:base="https://tomaszzelezny.me/blog/2026-12-27-ten-o-bledzie-atrybucji/"><![CDATA[<p>Ktoś oddaje zadanie po terminie, więc „jest niezorganizowany”. Ktoś milczy na spotkaniu, więc „nie ma zdania”. Szczegółów jeszcze nie znamy, a odpowiedź już mamy. Psychologia nazywa to podstawowym błędem atrybucji. To częsty błąd poznawczy, którego zwykle nie zauważamy, kiedy go popełniamy.</p>
+
+<h2 id="czym-jest-podstawowy-błąd-atrybucji">Czym jest podstawowy błąd atrybucji?</h2>
+
+<p>To skłonność do tłumaczenia cudzego zachowania cechami człowieka przy niedocenianiu sytuacji, w której działa. Nazwę wprowadził Lee Ross w 1977 roku. Uznał, że ten sam błąd wyjaśnia wyniki wielu eksperymentów, które na pierwszy rzut oka nie miały ze sobą nic wspólnego.</p>
+
+<p>Klasyczny przykład pochodzi z badania Edwarda Jonesa i Victora Harrisa z 1967 roku. Uczestnicy czytali wypracowania za Fidelem Castro albo przeciw niemu. Części z nich powiedziano, że autor sam wybrał stanowisko, a części, że narzucono mu je z góry. Nawet ci, którzy wiedzieli o narzuconym stanowisku, przypisywali autorowi poglądy zgodne z tekstem. Robili to słabiej niż przy wolnym wyborze, ale różnica między tekstem za i przeciw wciąż wynosiła około połowy tej przy wolnym wyborze.</p>
+
+<h2 id="dlaczego-go-nie-zauważamy">Dlaczego go nie zauważamy?</h2>
+
+<p>Bo odpowiedź o człowieku przychodzi niemal automatycznie, zanim poznamy szczegóły, a poprawka na sytuację wymaga wysiłku. Daniel Gilbert, Brett Pelham i Douglas Krull pokazali to w 1988 roku. Uczestniczki oglądały bez dźwięku nagranie kobiety, która wyglądała na zdenerwowaną. Napisy podawały temat rozmowy. Jedna grupa widziała tematy krępujące, na przykład publiczne upokorzenie, druga zwyczajne, na przykład podróże.</p>
+
+<p><img src="/assets/images/blad-atrybucji-mechanizm.webp" alt="Etykieta przychodzi sama, poprawka wymaga uwagi. 01: widać, że ktoś oddał zadanie po terminie. 02: odpowiedź przychodzi niemal automatycznie, „jest niezorganizowany”. 03: poprawka na sytuację wymaga uwagi: czeka na decyzję? trzy projekty naraz? 04: pod obciążeniem poprawka znika. W badaniu Gilberta, Pelhama i Krulla z 1988 roku osoby, które tylko oceniały kobietę z nagrania, dały 7,79 przy tematach krępujących i 10,31 przy zwyczajnych, a osoby, które dodatkowo zapamiętywały tematy, 9,28 i 8,88. Na dole: zapytaj osobę, zmień pytanie, daj sobie czas." /></p>
+
+<p>Osoby, które tylko oceniały kobietę, wzięły temat pod uwagę. Przy krępujących tematach uznały, że z natury jest mniej lękliwa. Osoby, które dodatkowo musiały zapamiętać listę tematów, oceniły ją jako prawie tak samo lękliwą w obu grupach. Tematy pamiętały przy tym lepiej, więc informację o sytuacji miały. Zabrakło im uwagi, żeby z niej skorzystać.</p>
+
+<p>Według autorów wniosek o cechach człowieka nie wymaga dużego wysiłku ani świadomej uwagi, a poprawkę na sytuację łatwo zakłócić, kiedy głowa jest zajęta czymś innym. Gilbert i Malone dodają, że siły, które naciskają na człowieka, często trudno dostrzec: zachowanie widać, a sytuacji zwykle nie da się nawet wskazać palcem.</p>
+
+<h2 id="co-z-tego-wynika-dla-pracy-zespołu">Co z tego wynika dla pracy zespołu?</h2>
+
+<p>W codziennej pracy przyklejamy ludziom etykiety, zanim poznamy szczegóły, i potem już nie próbujemy zgłębić, co za nimi stoi. Poczułem to kiedyś na sobie. Na ćwiczeniach z zespołem dostałem na czoło karteczkę, która nadawała mi jakiś atrybut. Karteczka mówiła innym, kim jestem, zanim zdążyłem cokolwiek zrobić. W pracy robimy to samo, tylko takich karteczek nie widać nawet w lustrze. Przez lata wyćwiczyłem w sobie nawyk, żeby na widok takiej etykiety zatrzymać się i zapytać, co za nią stoi.</p>
+
+<p>Developer, który spóźnia się z zadaniem, może czekać na decyzję albo przełączać się między trzema projektami. Z boku widać tylko spóźnienie. Do tego praca zespołu rzadko przypomina warunki grupy, która mogła się skupić na samej ocenie. Spotkania, przełączanie między zadaniami i presja terminu dokładają obciążenie, przy którym w badaniu Gilberta uczestniczki przestawały brać sytuację pod uwagę.</p>
+
+<p>Ten sam mechanizm działa na poziomie całej firmy. Nelson Repenning i John Sterman opisują managerów, którzy słaby wynik tłumaczą za małym wysiłkiem albo brakiem dyscypliny ludzi i dokręcają presję, choć problem siedzi w procesie. Odwołują się przy tym do podstawowego błędu atrybucji i pokazują, że taka ocena sama się potwierdza: pod presją ludzie odkładają usprawnienia, proces słabnie, a firma wpada w <a href="/blog/2026-12-14-ten-o-pulapce-zdolnosci/">pułapkę zdolności</a>.</p>
+
+<h2 id="jak-nie-wpaść-w-tę-pułapkę">Jak nie wpaść w tę pułapkę?</h2>
+
+<p>Rozmowa o problemie w zespole łatwo skręca w pytanie, kto zawiódł. Proponuję odwrócić kolejność: zamiast skupiać się na osobie, najpierw zrozumieć kontekst, w którym działa. Pierwszy krok to złapać moment, w którym odpowiedź jest już gotowa, a szczegółów wciąż brakuje, i potraktować ją jak wersję roboczą. Badania podsuwają kilka sposobów, żeby na tej wersji nie poprzestać.</p>
+
+<h3 id="co-możesz-zrobić-sam">Co możesz zrobić sam?</h3>
+
+<p><strong>Zapytaj samą osobę.</strong> Zanim wyciągniesz wniosek, zapytaj, co się wydarzyło. To najkrótsza droga do informacji o sytuacji, której z boku nie widać.</p>
+
+<p><strong>Zmień pytanie.</strong> Przed oceną zapytaj siebie, co tą osobą kieruje i w jakiej sytuacji działa. Potem sprawdź, czy ktoś inny na jej miejscu zachowałby się inaczej. Jeśli odpowiedź brzmi „raczej nie”, <a href="/blog/2026-07-08-ten-o-bledzie-ktory-wraca/">przyczyny warto szukać w sytuacji</a>. Badanie Douglasa Krulla z 1993 roku pokazuje, że pytanie, od którego zaczynamy, ma znaczenie. Uczestnicy oglądali bez dźwięku podobne nagranie zdenerwowanej osoby. Część uczestników oceniała, na ile lękliwa jest ta osoba, a pozostali, na ile niepokój wywołują pytania, które jej zadano. Pod obciążeniem pierwsza grupa przypisywała jej więcej lęku z natury, a druga mniej. To, o co pytamy na początku, ustawia więc kierunek błędu.</p>
+
+<p><strong>Daj sobie czas.</strong> Zdanie o ludziach wyrabiaj sobie wtedy, kiedy masz na to czas i uwagę, na przykład na retrospektywie albo w rozmowie jeden na jeden. Ocena rzucona w biegu między spotkaniami najłatwiej zatrzymuje się na etykiecie. W badaniu Gilberta osoby, które musiały przy okazji zapamiętywać listę tematów, przestawały brać pod uwagę sytuację kobiety z nagrania. Głowa zajęta czymś innym zostaje przy pierwszej odpowiedzi, a w pracy takim drugim zadaniem są kolejne spotkania, powiadomienia i bliski termin.</p>
+
+<h3 id="co-może-zrobić-zespół">Co może zrobić zespół?</h3>
+
+<p><strong>Uzasadnij ocenę przed innymi.</strong> Kiedy ktoś w zespole mówi „on jest niezorganizowany”, zapytaj, na czym opiera tę ocenę. To samo pytanie zadaj sobie, zanim podzielisz się swoją. Philip Tetlock w 1985 roku powtórzył układ z wypracowaniami, którego użyli Jones i Harris. Uczestnicy, którzy jeszcze przed lekturą wiedzieli, że będą musieli uzasadnić swoją ocenę, słabiej przypisywali autorowi poglądy z narzuconego wypracowania. Gdy dowiadywali się o tym dopiero po lekturze, efekt znikał.</p>
+
+<p><strong>Wbuduj to w proces.</strong> Na retrospektywie albo po awarii najpierw opiszcie sytuację, a dopiero potem rozmawiajcie o ludziach. Na tym opiera się <a href="/blog/2026-07-02-ten-o-plocie-miedzy-dev-i-ops/">analiza bez szukania winnych</a> (blameless postmortem), którą zespoły SRE w Google piszą po poważniejszych awariach. Szuka przyczyn, które doprowadziły do awarii, bez obwiniania osoby albo zespołu, i zakłada, że wszyscy mieli dobre intencje i zrobili to, co należało, przy informacjach, które mieli.</p>
+
+<h2 id="bibliografia">Bibliografia</h2>
+
+<ol>
+  <li>Gilbert, D. T., Malone, P. S. (1995). The correspondence bias. <em>Psychological Bulletin</em>, 117(1), 21–38.</li>
+  <li>Gilbert, D. T., Pelham, B. W., Krull, D. S. (1988). On cognitive busyness: When person perceivers meet persons perceived. <em>Journal of Personality and Social Psychology</em>, 54(5), 733–740.</li>
+  <li>Jones, E. E., Harris, V. A. (1967). The attribution of attitudes. <em>Journal of Experimental Social Psychology</em>, 3(1), 1–24.</li>
+  <li>Krull, D. S. (1993). Does the grist change the mill? The effect of the perceiver’s inferential goal on the process of social inference. <em>Personality and Social Psychology Bulletin</em>, 19(3), 340–348.</li>
+  <li>Lunney, J., Lueder, S. (2016). Postmortem Culture: Learning from Failure. W: Beyer, B., Jones, C., Petoff, J., Murphy, N. R. (red.), <em>Site Reliability Engineering: How Google Runs Production Systems</em>, rozdział 15. O’Reilly Media. <a href="https://sre.google/sre-book/postmortem-culture/">sre.google</a></li>
+  <li>Repenning, N. P., Sterman, J. D. (2001). Nobody Ever Gets Credit for Fixing Problems that Never Happened: Creating and Sustaining Process Improvement. <em>California Management Review</em>, 43(4), 64–88.</li>
+  <li>Ross, L. (1977). The intuitive psychologist and his shortcomings: Distortions in the attribution process. <em>Advances in Experimental Social Psychology</em>, 10, 173–220.</li>
+  <li>Tetlock, P. E. (1985). Accountability: A social check on the fundamental attribution error. <em>Social Psychology Quarterly</em>, 48(3), 227–236.</li>
+</ol>]]></content><author><name>Tomasz Żelezny</name></author><category term="Myślenie i nauka" /><category term="błędy poznawcze" /><category term="błąd atrybucji" /><category term="praca zespołowa" /><summary type="html"><![CDATA[Podstawowy błąd atrybucji to częsty błąd poznawczy, którego zwykle nie zauważamy: cudze zachowanie tłumaczymy cechami człowieka i pomijamy sytuację.]]></summary></entry><entry><title type="html">Ten o tworzeniu potrzeb</title><link href="https://tomaszzelezny.me/blog/2026-12-16-ten-o-tworzeniu-potrzeb/" rel="alternate" type="text/html" title="Ten o tworzeniu potrzeb" /><published>2026-12-16T00:00:00+00:00</published><updated>2026-12-16T00:00:00+00:00</updated><id>https://tomaszzelezny.me/blog/ten-o-tworzeniu-potrzeb</id><content type="html" xml:base="https://tomaszzelezny.me/blog/2026-12-16-ten-o-tworzeniu-potrzeb/"><![CDATA[<p>Kiedyś usłyszałem, że jak ma się jedną rzecz, to potrzebna jest do niej inna. Ten mechanizm opisano ponad 250 lat temu, a od 1988 roku ma swoją nazwę. Około 1769 roku Denis Diderot opisał, co się stało, gdy dostał nowy, szkarłatny szlafrok. Przy nim reszta gabinetu zaczęła wyglądać nędznie. Słomiane krzesło ustąpiło fotelowi obitemu safianem, drewniany stół drogiemu biurku, a ryciny na ścianach obrazom. Narobił przy tym długów i został z gorzką uwagą, że starym szlafrokiem rządził on, a nowy rządzi nim. Antropolog Grant McCracken nazwał to w 1988 roku efektem Diderota: nowa rzecz, która nie pasuje do reszty, wymusza kolejne zakupy, żeby wszystko znów do siebie pasowało.</p>
 
 <p>Oprogramowanie w dużej mierze żyje z tego mechanizmu. W rozmowach o produktach wraca przy tym hasło, że dobry produkt tworzy potrzeby, o których klienci jeszcze nie wiedzą. Przy bliższym spojrzeniu software robi to rzadko.</p>
 
@@ -154,7 +209,7 @@
 
 <h2 id="co-z-tego-mam">Co z tego mam?</h2>
 
-<p>Wyglądało to trochę jak z gazetą poranną. Artykuł był gotowy dzień wcześniej, ale miał leżeć w skrzynce dokładnie o szóstej. Roznosiciel się spóźniał, więc zatrudniłem drugiego. Drugiego zaczął zatrzymywać portier, więc dołożyłem trzeciego. Dopiero potem zapytałem, czy ktoś w ogóle czeka na papier o szóstej, skoro artykuł mogę od razu wrzucić do sieci.</p>]]></content><author><name>Tomasz Żelezny</name></author><category term="Pisanie" /><category term="blog" /><category term="automatyzacja" /><category term="GitHub" /><category term="AI" /><summary type="html"><![CDATA[Jak przez dwa miesiące walczyłem o automatyczną publikację wpisów na blogu o 6:00 i co się zmieniło, gdy zapytałem, jaki problem to właściwie rozwiązuje.]]></summary></entry><entry><title type="html">Ten o pułapce zdolności</title><link href="https://tomaszzelezny.me/blog/2026-12-14-ten-o-pulapce-zdolnosci/" rel="alternate" type="text/html" title="Ten o pułapce zdolności" /><published>2026-12-14T00:00:00+00:00</published><updated>2026-12-18T00:00:00+00:00</updated><id>https://tomaszzelezny.me/blog/ten-o-pulapce-zdolnosci</id><content type="html" xml:base="https://tomaszzelezny.me/blog/2026-12-14-ten-o-pulapce-zdolnosci/"><![CDATA[<p>Nikt nie dostaje nagrody za naprawienie problemu, który się nie wydarzył. Tak brzmi tytuł artykułu Nelsona Repenninga i Johna Stermana z 2001 roku. W jednym zdaniu mówi, dlaczego usprawnienia procesów w firmach tak często upadają.</p>
+<p>Wyglądało to trochę jak z gazetą poranną. Artykuł był gotowy dzień wcześniej, ale miał leżeć w skrzynce dokładnie o szóstej. Roznosiciel się spóźniał, więc zatrudniłem drugiego. Drugiego zaczął zatrzymywać portier, więc dołożyłem trzeciego. Dopiero potem zapytałem, czy ktoś w ogóle czeka na papier o szóstej, skoro artykuł mogę od razu wrzucić do sieci.</p>]]></content><author><name>Tomasz Żelezny</name></author><category term="Pisanie" /><category term="blog" /><category term="automatyzacja" /><category term="GitHub" /><category term="AI" /><summary type="html"><![CDATA[Jak przez dwa miesiące walczyłem o automatyczną publikację wpisów na blogu o 6:00 i co się zmieniło, gdy zapytałem, jaki problem to właściwie rozwiązuje.]]></summary></entry><entry><title type="html">Ten o pułapce zdolności</title><link href="https://tomaszzelezny.me/blog/2026-12-14-ten-o-pulapce-zdolnosci/" rel="alternate" type="text/html" title="Ten o pułapce zdolności" /><published>2026-12-14T00:00:00+00:00</published><updated>2026-12-27T00:00:00+00:00</updated><id>https://tomaszzelezny.me/blog/ten-o-pulapce-zdolnosci</id><content type="html" xml:base="https://tomaszzelezny.me/blog/2026-12-14-ten-o-pulapce-zdolnosci/"><![CDATA[<p>Nikt nie dostaje nagrody za naprawienie problemu, który się nie wydarzył. Tak brzmi tytuł artykułu Nelsona Repenninga i Johna Stermana z 2001 roku. W jednym zdaniu mówi, dlaczego usprawnienia procesów w firmach tak często upadają.</p>
 
 <h2 id="jakie-są-drogi-do-lepszego-wyniku">Jakie są drogi do lepszego wyniku?</h2>
 
@@ -192,7 +247,7 @@
 
 <h2 id="dlaczego-managerowie-szukają-winy-w-ludziach">Dlaczego managerowie szukają winy w ludziach?</h2>
 
-<p>Bo z góry lepiej widać ludzi, którzy się nie wyrabiają, niż proces, w którym pracują. Autorzy opisują managerów, którzy uznają, że przyczyną słabego wyniku jest za mały wysiłek pracowników. Nazywają to podstawowym błędem atrybucji: zachowanie innych tłumaczymy ich cechami i nie doceniamy wpływu sytuacji.</p>
+<p>Bo z góry lepiej widać ludzi, którzy się nie wyrabiają, niż proces, w którym pracują. Autorzy opisują managerów, którzy uznają, że przyczyną słabego wyniku jest za mały wysiłek pracowników. Nazywają to <a href="/blog/2026-12-27-ten-o-bledzie-atrybucji/">podstawowym błędem atrybucji</a>: zachowanie innych tłumaczymy ich cechami i nie doceniamy wpływu sytuacji.</p>
 
 <p>Ten błąd sam się potwierdza. Manager dokłada presji, ludzie pracują ciężej i wynik na chwilę rośnie. Wygląda to jak dowód, że wcześniej się obijali. Wzrost pochodzi jednak z drogi „ciężej”, czyli z tej, która za chwilę zje czas na poprawę. Managerowie, którzy obwiniają ludzi, sami wpychają firmę głębiej w pułapkę.</p>
 
@@ -481,72 +536,4 @@
 
 <hr />
 
-<p>💬 <strong>Dołącz do dyskusji na LinkedIn</strong> → <a href="https://lnkd.in/p/dU7uDFgj">Komentuj i podziel się swoim podejściem</a></p>]]></content><author><name>Tomasz Żelezny</name></author><category term="Kultura organizacyjna" /><category term="trójkąt dramatyczny" /><category term="Scrum Master" /><category term="konflikt" /><category term="wspólny cel" /><category term="manager" /><summary type="html"><![CDATA[Trójkąt dramatyczny Karpmana w Scrumie: jak Scrum Master wpada w rolę Wybawcy między managerem a zespołem i jak wyjść z niej przez wspólny cel.]]></summary></entry><entry><title type="html">Ten o wczorajszych rozwiązaniach</title><link href="https://tomaszzelezny.me/blog/2026-12-04-ten-o-wczorajszych-rozwiazaniach/" rel="alternate" type="text/html" title="Ten o wczorajszych rozwiązaniach" /><published>2026-12-04T00:00:00+00:00</published><updated>2026-12-11T00:00:00+00:00</updated><id>https://tomaszzelezny.me/blog/ten-o-wczorajszych-rozwiazaniach</id><content type="html" xml:base="https://tomaszzelezny.me/blog/2026-12-04-ten-o-wczorajszych-rozwiazaniach/"><![CDATA[<p>Zastanawialiście się kiedyś, jaki problem rozwiązują specjalizacje? W IT to analityk, projektant, frontend, backend i tester, a w innych działach księgowy, prawnik, handlowiec czy specjalista od zakupów. Każdy zna swoją dziedzinę lepiej niż reszta firmy. Przyzwyczailiśmy się do tego tak bardzo, że rzadko pytamy, skąd ten podział się wziął i czy dalej odpowiada na jakąś potrzebę.</p>
-
-<p>W prezentacji o inżynierze produktu szukam odpowiedzi w historii. Na slajdzie stoi zdanie Petera Senge z „Piątej dyscypliny”: „Today’s problems come from yesterday’s ‘solutions’”, czyli dzisiejsze problemy pochodzą z wczorajszych „rozwiązań”. To zdanie siedzi we mnie, odkąd je poznałem.</p>
-
-<p><img src="/assets/images/wczorajsze-rozwiazania.webp" alt="Jaki problem rozwiązuje specjalizacja? Trzy rzędy. Druk, od XV wieku przez stulecia: druk, skala, nadmiar wiedzy, porządkowanie, katalogowanie, specjalizacja jako tama przed nadmiarem wiedzy. Trzy kryzysy wiedzy według Petera Burke'a: XVII wiek i druk, XIX wiek i prasa z czasopismami, dziś rewolucja cyfrowa; po każdym rosła specjalizacja, a w XIX wieku utrwaliły ją uniwersytety. Koszt specjalizacji dziś: analityk, projektant, frontend i backend, tester, wdrożenie i rezultat ze znakiem zapytania, bo nikt do niego nie wraca. Co mamy dziś: około 6 miliardów ludzi w internecie, odpowiedź AI tańsza ponad 280 razy, kompetencje łatwiej uzupełnić z AI. Na dole zdanie Petera Senge: dzisiejsze problemy pochodzą z wczorajszych rozwiązań." /></p>
-
-<h2 id="co-znaczy-że-dzisiejsze-problemy-pochodzą-z-wczorajszych-rozwiązań">Co znaczy, że dzisiejsze problemy pochodzą z wczorajszych rozwiązań?</h2>
-
-<p>Rozwiązanie problemu w jednej części systemu przesuwa go do innej. To pierwsze z jedenastu praw, które Senge opisuje w czwartym rozdziale książki. Takie przesunięcia często zostają niezauważone, bo kto inny rozwiązał stary problem, a kto inny dostaje nowy. Cudzysłów przy słowie „rozwiązania” jest u Senge celowy: część z nich była rozwiązaniem tylko pozornie.</p>
-
-<p>Wczorajsze rozwiązanie nie musiało być złe. Często dobrze odpowiadało na problem swoich czasów. Kłopot zaczyna się, gdy świat się zmienia, a rozwiązanie zostaje.</p>
-
-<h2 id="jaki-problem-rozwiązały-specjalizacje">Jaki problem rozwiązały specjalizacje?</h2>
-
-<p>Nadmiar wiedzy, której jeden człowiek nie był w stanie ogarnąć. Historyk Peter Burke w książce o polimatach opisuje specjalizację jako mechanizm obronny, tamę przed zalewem informacji. Pisze też, że ilość dostępnej wiedzy rośnie nieprzerwanie od XV wieku.</p>
-
-<p>Od końca średniowiecza Burke wylicza trzy kryzysy wiedzy. Pierwszy, z XVII wieku, wiąże wprost z rewolucją Gutenberga. Po każdym kryzysie, jak pisze, ludzie narzekali, że wiedzy jest za dużo, a potem rosła specjalizacja.</p>
-
-<h2 id="jak-druk-doprowadził-do-specjalizacji">Jak druk doprowadził do specjalizacji?</h2>
-
-<p>Przez nadmiar tekstów, który trzeba było uporządkować. Druk obniżył koszt utrwalania i kopiowania tekstu, więc książek szybko przybywało. Szczyt pierwszego kryzysu wiedzy przypadł według Burke’a na lata 1650–1680, mniej więcej dwa stulecia po pierwszych drukach.</p>
-
-<p>Uczeni tamtych czasów narzekali na nadmiar książek. Ann Blair z Harvardu pokazuje, że problem był starszy niż druk, a druk go nasilił. Opisuje, jak sobie z nim radzili: robili notatki, wycinali fragmenty i wklejali je pod nagłówkami, sięgali po drukowane kompendia z indeksami alfabetycznymi. Burke w „A Social History of Knowledge” pokazuje, jak wiedzę klasyfikowano w programach nauczania, bibliotekach i encyklopediach oraz jak Kościół i państwo kontrolowały dostęp do niej.</p>
-
-<p>W prezentacji streszczam to jednym ciągiem: druk, skala, chaos, porządkowanie, katalogowanie, dostępy, specjalizacja. To skrót, a historycy opisują ten ciąg ostrożniej, jako następstwo rozłożone na stulecia. Specjalizacja utrwaliła się dopiero po drugim kryzysie, w XIX wieku. Burke wiąże go z prasą parową i tanimi czasopismami, a w drugiej połowie XIX wieku uniwersytety zinstytucjonalizowały specjalizację w osobnych kierunkach.</p>
-
-<h2 id="czy-problem-nadmiaru-wiedzy-dalej-istnieje">Czy problem nadmiaru wiedzy dalej istnieje?</h2>
-
-<p>Istnieje, ale zmienił się sposób, w jaki do wiedzy sięgamy. Burke pisze, że trzeci kryzys wiedzy trwa właśnie teraz, i wiąże go z rewolucją cyfrową. Wiedzy jest więcej niż kiedykolwiek, a jednocześnie koszt sięgnięcia po nią spadł jeszcze raz. Burke zauważa też, że polimaci, czyli ludzie wszechstronnie wykształceni, przetrwali wszystkie trzy kryzysy. Stali się nowym rodzajem specjalisty: generalistą, który łączy rozdrobnione dziedziny.</p>
-
-<p>Na slajdzie „Co mamy dziś?” wymieniam trzy rzeczy: szybki i szeroki dostęp do informacji, tworzenie rozwiązań cyfrowych, które przestaje być obszarem wyłącznie specjalistów, i możliwość uzupełniania własnych umiejętności z pomocą AI. Dane to potwierdzają, choć z zastrzeżeniami. Z internetu korzysta około 6 miliardów ludzi, a odpowiedź modelu językowego na poziomie GPT-3.5 potaniała w półtora roku ponad 280 razy. Gartner już w 2022 roku przewidywał, że do 2026 roku co najmniej 80% użytkowników narzędzi low-code będzie spoza działów IT.</p>
-
-<p>W całej tej historii chodzi o wiedzę i koszt zarządzania nią. Specjalizacja ten koszt obniżała, bo każdy musiał ogarnąć tylko swój kawałek. Dziś po wiedzę z sąsiedniej dziedziny można sięgnąć w kilka minut, więc powód, dla którego specjalizacja powstała, słabnie.</p>
-
-<h2 id="czy-specjalizacje-tworzą-dziś-więcej-problemów-niż-dają-korzyści">Czy specjalizacje tworzą dziś więcej problemów, niż dają korzyści?</h2>
-
-<p>Korzyści dalej są, ale mają swój koszt. Wiedza ekspercka jest potrzebna, co dobrze widać w eksperymencie z 758 konsultantami BCG. Osoby poniżej średniej poprawiły z AI wyniki o 43%, ale przy zadaniu poza zasięgiem modelu konsultanci z AI o 19 punktów procentowych rzadziej dochodzili do poprawnej odpowiedzi. Ktoś musi umieć rozpoznać, kiedy AI się myli.</p>
-
-<p>Koszt widać w każdym zespole, w którym zadanie przechodzi przez kolejne ręce. Analityk opisuje wymaganie, projektant rysuje ekran, developerzy frontendu i backendu piszą swoje części, tester sprawdza, ktoś inny wdraża. Każdy widzi głównie swój wycinek. Tak powstaje <a href="/blog/2026-11-26-ten-o-trybie-wykonawczym/">tryb wykonawczy</a>: praca kończy się w chwili przekazania, więc nikt nie wraca do rezultatu. Gdy każdy odpowiada za swój kawałek, <a href="/blog/2026-08-13-specjalizacja-odpowiedzialnosc/">odpowiedzialność za całość się rozmywa</a>. Tak działa prawo Sengego: problem nadmiaru wiedzy został rozwiązany, a w jego miejscu pojawił się problem całości, której nikt nie widzi.</p>
-
-<p>Stąd wniosek: specjalizacja to wczorajsze rozwiązanie. Odpowiadała na nadmiar wiedzy, który zaczął się od druku i wracał w kolejnych kryzysach. Dziś wiele brakujących kompetencji można tanio uzupełnić, a specjalizacja dalej trzyma developera przy wycinku i oddala go od rezultatu u klienta.</p>
-
-<h2 id="co-z-tym-zrobić">Co z tym zrobić?</h2>
-
-<p>Zacząć od pytania z prezentacji: czy nasz model pracy i sposób myślenia o tym, jak działamy, ma zastosowanie w nowych realiach. Ekspertów dalej potrzebujemy. Zmienia się to, czy specjalizacja zamyka człowieka w jego kawałku pracy.</p>
-
-<p>Pierwszy krok to <a href="/blog/2026-12-11-ten-o-tym-co-zmienilo-ai/">uzupełnić z pomocą AI</a> jeden obszar obok własnego, na przykład dane, testy albo rozmowy z klientem. Można też zacząć prościej: usiąść z zespołem i pomyśleć, jak razem tworzymy wartość dla użytkownika. Na slajdzie nazywam ten kierunek przejściem od wycinków, przez fragmenty, do rozumienia całości.</p>
-
-<h2 id="bibliografia">Bibliografia</h2>
-
-<ul>
-  <li>Senge, P. M. (1990). The Fifth Discipline: The Art and Practice of the Learning Organization. Currency Doubleday. Rozdział 4, „The Laws of the Fifth Discipline”.</li>
-  <li>Martin, J. R. Summary of Senge, P. M. (1990), The Fifth Discipline. Management And Accounting Web. https://maaw.info/ArticleSummaries/ArtSumSenge90.htm</li>
-  <li>Burke, P. (2000). A Social History of Knowledge: From Gutenberg to Diderot. Polity Press.</li>
-  <li>Burke, P. (2020, 22 czerwca). The polymath in the age of specialisation. Engelsberg Ideas. https://engelsbergideas.com/essays/the-polymath-in-the-age-of-specialisation/</li>
-  <li>Burke, P. (2020). The Polymath: A Cultural History from Leonardo da Vinci to Susan Sontag. Yale University Press.</li>
-  <li>Levitin, D. Masters of None [recenzja „The Polymath” Petera Burke’a]. Literary Review. https://literaryreview.co.uk/masters-of-none</li>
-  <li>Blair, A. (2010). Too Much to Know: Managing Scholarly Information before the Modern Age. Yale University Press.</li>
-  <li>Blair, A. (2003). Reading Strategies for Coping with Information Overload ca. 1550–1700. Journal of the History of Ideas, 64(1), 11–28.</li>
-  <li>Sweeney, S. (2010, 16 grudnia). Ye olde information overload. Harvard Gazette. https://news.harvard.edu/gazette/story/2010/12/ye-old-information-overload/</li>
-  <li>ITU (2025, 17 listopada). Facts and Figures 2025. International Telecommunication Union. https://www.itu.int/itu-d/reports/statistics/facts-figures-2025/</li>
-  <li>Stanford HAI (2025). Artificial Intelligence Index Report 2025. Stanford University. https://hai.stanford.edu/ai-index/2025-ai-index-report</li>
-  <li>Gartner (2022, 13 grudnia). Gartner Forecasts Worldwide Low-Code Development Technologies Market to Grow 20% in 2023 [komunikat prasowy]. https://gartner.com/en/newsroom/press-releases/2022-12-13-gartner-forecasts-worldwide-low-code-development-technologies-market-to-grow-20-percent-in-2023</li>
-  <li>Dell’Acqua, F. i in. (2023). Navigating the Jagged Technological Frontier: Field Experimental Evidence of the Effects of AI on Knowledge Worker Productivity and Quality. Harvard Business School Working Paper 24-013. https://papers.ssrn.com/abstract=4573321</li>
-</ul>
-
-<hr />
-
-<p>💬 <strong>Dołącz do dyskusji na LinkedIn</strong> → <a href="https://lnkd.in/p/dwx3V_G3">Komentuj i podziel się swoim podejściem</a></p>]]></content><author><name>Tomasz Żelezny</name></author><category term="Zarządzanie produktem" /><category term="inżynier produktu" /><category term="developer" /><category term="specjalizacja" /><category term="myślenie systemowe" /><category term="AI" /><summary type="html"><![CDATA[Jaki problem rozwiązują specjalizacje? Powstały jako odpowiedź na nadmiar wiedzy po wynalezieniu druku. Czy w czasach AI ten problem dalej istnieje?]]></summary></entry></feed>
+<p>💬 <strong>Dołącz do dyskusji na LinkedIn</strong> → <a href="https://lnkd.in/p/dU7uDFgj">Komentuj i podziel się swoim podejściem</a></p>]]></content><author><name>Tomasz Żelezny</name></author><category term="Kultura organizacyjna" /><category term="trójkąt dramatyczny" /><category term="Scrum Master" /><category term="konflikt" /><category term="wspólny cel" /><category term="manager" /><summary type="html"><![CDATA[Trójkąt dramatyczny Karpmana w Scrumie: jak Scrum Master wpada w rolę Wybawcy między managerem a zespołem i jak wyjść z niej przez wspólny cel.]]></summary></entry></feed>
