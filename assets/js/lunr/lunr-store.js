@@ -1007,6 +1007,12 @@ var store = [{
         "url": "/blog/2026-12-27-ten-o-bledzie-atrybucji/",
         "teaser": null
       },{
+        "title": "Ten o jednym człowieku naraz",
+        "excerpt":"Frederick Taylor miał w Bethlehem Steel sztywną zasadę: rozmawiać zawsze tylko z jednym człowiekiem naraz. Tak samo układał pracę. Każdy robotnik dostawał osobne zadanie, osobną płacę i osobną kartkę z wynikiem z poprzedniego dnia. To ósma, ostatnia z dziedzin w serii, która zaczęła się od pytania, dlaczego Taylor mierzył operacje....","categories": ["Zarządzanie"],
+        "tags": ["Taylor","tayloryzm","psychologia organizacji","motywacja","historia zarządzania"],
+        "url": "/blog/2026-12-29-ten-o-jednym-czlowieku-naraz/",
+        "teaser": null
+      },{
         "title": "Ten o jury mObywatel Challenge",
         "excerpt":"Zostałem zaproszony do jury mObywatel Challenge. Razem z innymi osobami ocenię część spośród ponad 200 zgłoszonych pomysłów i pomogę zawęzić tę listę przed kolejnymi etapami. Zaproszenie przyszło 12 grudnia 2026 roku od Janusza Cieszyńskiego. Dziękuję za przyjęcie mnie do tak zacnego grona. Czym jest mObywatel Challenge? To konkurs na projekt...","categories": ["Marka osobista"],
         "tags": ["mObywatel","jury","prototypowanie","LinkedIn"],
