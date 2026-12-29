@@ -1007,6 +1007,12 @@ var store = [{
         "url": "/blog/2026-12-27-ten-o-bledzie-atrybucji/",
         "teaser": null
       },{
+        "title": "Ten o jury mObywatel Challenge",
+        "excerpt":"Zostałem zaproszony do jury mObywatel Challenge. Razem z innymi osobami ocenię część spośród ponad 200 zgłoszonych pomysłów i pomogę zawęzić tę listę przed kolejnymi etapami. Zaproszenie przyszło 12 grudnia 2026 roku od Janusza Cieszyńskiego. Dziękuję za przyjęcie mnie do tak zacnego grona. Czym jest mObywatel Challenge? To konkurs na projekt...","categories": ["Marka osobista"],
+        "tags": ["mObywatel","jury","prototypowanie","LinkedIn"],
+        "url": "/blog/2026-12-29-ten-o-jury-mobywatel-challenge/",
+        "teaser": null
+      },{
         "title": "Ten o porównywaniu inicjatyw, których nie da się porównać",
         "excerpt":"Budżet jest jeden, a na stole leżą różne inicjatywy. Każda ma swojego sponsora i każda wygląda na ważną. Trzeba zdecydować, od czego zacząć, a tych rzeczy nie da się po prostu położyć obok siebie. Widzę, ile trudności to niesie. Jedna inicjatywa to dużo pracy i mało niewiadomych. Druga to niewielka...","categories": ["Zarządzanie"],
         "tags": ["portfel inicjatyw","priorytetyzacja","ryzyko","estymacja","decyzje"],

@@ -1,4 +1,27 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="https://tomaszzelezny.me/feed.xml" rel="self" type="application/atom+xml" /><link href="https://tomaszzelezny.me/" rel="alternate" type="text/html" /><updated>2026-12-29T21:20:11+00:00</updated><id>https://tomaszzelezny.me/feed.xml</id><title type="html">Tomasz Żelezny</title><subtitle>Organizacja to nie suma części, tylko iloczyn ich współpracy. Pomagam IT, biznesowi i produktowi pracować razem. Scrum Master i Agile Coach.</subtitle><author><name>Tomasz Żelezny</name></author><entry><title type="html">Ten o porównywaniu inicjatyw, których nie da się porównać</title><link href="https://tomaszzelezny.me/blog/2026-12-29-ten-o-porownywaniu-inicjatyw/" rel="alternate" type="text/html" title="Ten o porównywaniu inicjatyw, których nie da się porównać" /><published>2026-12-29T00:00:00+00:00</published><updated>2026-12-29T00:00:00+00:00</updated><id>https://tomaszzelezny.me/blog/ten-o-porownywaniu-inicjatyw</id><content type="html" xml:base="https://tomaszzelezny.me/blog/2026-12-29-ten-o-porownywaniu-inicjatyw/"><![CDATA[<p>Budżet jest jeden, a na stole leżą różne inicjatywy. Każda ma swojego sponsora i każda wygląda na ważną. Trzeba zdecydować, od czego zacząć, a tych rzeczy nie da się po prostu położyć obok siebie.</p>
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="https://tomaszzelezny.me/feed.xml" rel="self" type="application/atom+xml" /><link href="https://tomaszzelezny.me/" rel="alternate" type="text/html" /><updated>2026-12-29T21:30:20+00:00</updated><id>https://tomaszzelezny.me/feed.xml</id><title type="html">Tomasz Żelezny</title><subtitle>Organizacja to nie suma części, tylko iloczyn ich współpracy. Pomagam IT, biznesowi i produktowi pracować razem. Scrum Master i Agile Coach.</subtitle><author><name>Tomasz Żelezny</name></author><entry><title type="html">Ten o jury mObywatel Challenge</title><link href="https://tomaszzelezny.me/blog/2026-12-29-ten-o-jury-mobywatel-challenge/" rel="alternate" type="text/html" title="Ten o jury mObywatel Challenge" /><published>2026-12-29T00:00:00+00:00</published><updated>2026-12-29T00:00:00+00:00</updated><id>https://tomaszzelezny.me/blog/ten-o-jury-mobywatel-challenge</id><content type="html" xml:base="https://tomaszzelezny.me/blog/2026-12-29-ten-o-jury-mobywatel-challenge/"><![CDATA[<p>Zostałem zaproszony do jury mObywatel Challenge. Razem z innymi osobami ocenię część spośród ponad 200 zgłoszonych pomysłów i pomogę zawęzić tę listę przed kolejnymi etapami. Zaproszenie przyszło 12 grudnia 2026 roku od Janusza Cieszyńskiego. Dziękuję za przyjęcie mnie do tak zacnego grona.</p>
+
+<h2 id="czym-jest-mobywatel-challenge">Czym jest mObywatel Challenge?</h2>
+
+<p>To konkurs na projekt aplikacji mObywatel, który będzie lepszy od obecnej wersji. Prowadzi go Janusz Cieszyński, były minister cyfryzacji, a patronat honorowy objął wicemarszałek Sejmu Marcin Horała. Zgłoszeniem jest klikalny prototyp. Można go zrobić na przykład w Figmie albo Framerze, ważne, żeby działał bez logowania. Prototyp może pokazywać całą aplikację albo jedną usługę, krok po kroku. Same grafiki, szkice, opisy czy filmy nie wystarczą. Film można dołączyć jako dodatkowy link.</p>
+
+<p>Zgłosić się mógł każdy: projektanci, programiści, studenci, zwykli użytkownicy, firmy i organizacje, w pojedynkę albo w zespole. Umiejętność programowania nie była potrzebna. Organizatorzy zachęcali do użycia polskich modeli językowych, takich jak Bielik czy PLLuM, ale nie było to warunkiem. Zgłoszenia przyjmowano do 30 listopada 2026 roku i wpłynęło ich ponad 200.</p>
+
+<h2 id="co-robi-jury">Co robi jury?</h2>
+
+<p>Wybiera prace, które pójdą dalej. Jest nas 38 i dzielimy między siebie ponad 200 prototypów, więc nikt nie ocenia wszystkich. Na końcu autorzy 10 najlepszych koncepcji zaprezentują je w Sejmie. Osoby wybrane do prezentacji dostaną termin mailem.</p>
+
+<h2 id="skąd-się-wziąłem-w-jury">Skąd się wziąłem w jury?</h2>
+
+<p>Zgłosiłem się sam, a organizatorzy mnie przyjęli. Część osób pyta mnie, co mam z LinkedIna. To jest właśnie jedna z tych możliwości, które się tam pojawiają.</p>
+
+<p>Ten wpis trafia też do <a href="/warsztat/">Warsztatu</a>, gdzie zbieram rzeczy spoza zwykłych wpisów: to, co piszę, buduję, gdzie występuję i co oceniam.</p>
+
+<h2 id="bibliografia">Bibliografia</h2>
+
+<ol>
+  <li>mObywatel Challenge. Strona konkursu. <a href="https://mobywatel.ai">mobywatel.ai</a></li>
+  <li>Stwórz projekt rządowej aplikacji w ramach mObywatel Challenge. <em>Geekweek Interia</em>. <a href="https://geekweek.interia.pl/technologia/news-stworz-projekt-rzadowej-aplikacji-w-ramach-mobywatel-challen,nId,23573059">geekweek.interia.pl</a></li>
+</ol>]]></content><author><name>Tomasz Żelezny</name></author><category term="Marka osobista" /><category term="mObywatel" /><category term="jury" /><category term="prototypowanie" /><category term="LinkedIn" /><summary type="html"><![CDATA[Jestem w jury mObywatel Challenge, konkursu na klikalny prototyp aplikacji mObywatel. Ponad 200 prac, 38 osób w jury, 10 koncepcji trafi do Sejmu.]]></summary></entry><entry><title type="html">Ten o porównywaniu inicjatyw, których nie da się porównać</title><link href="https://tomaszzelezny.me/blog/2026-12-29-ten-o-porownywaniu-inicjatyw/" rel="alternate" type="text/html" title="Ten o porównywaniu inicjatyw, których nie da się porównać" /><published>2026-12-29T00:00:00+00:00</published><updated>2026-12-29T00:00:00+00:00</updated><id>https://tomaszzelezny.me/blog/ten-o-porownywaniu-inicjatyw</id><content type="html" xml:base="https://tomaszzelezny.me/blog/2026-12-29-ten-o-porownywaniu-inicjatyw/"><![CDATA[<p>Budżet jest jeden, a na stole leżą różne inicjatywy. Każda ma swojego sponsora i każda wygląda na ważną. Trzeba zdecydować, od czego zacząć, a tych rzeczy nie da się po prostu położyć obok siebie.</p>
 
 <p>Widzę, ile trudności to niesie. Jedna inicjatywa to dużo pracy i mało niewiadomych. Druga to niewielka zmiana, ale nikt jeszcze nie robił niczego podobnego. Trzecia zależy od dostawcy. Zmiennych jest tyle, że rozmowa łatwo zamienia się w spór, w którym wygrywa najgłośniejszy sponsor. Może da się prościej.</p>
 
@@ -516,30 +539,4 @@
 
 <hr />
 
-<p>💬 <strong>Dołącz do dyskusji na LinkedIn</strong> → <a href="https://lnkd.in/p/dRuFPumT">Komentuj i podziel się swoim podejściem</a></p>]]></content><author><name>Tomasz Żelezny</name></author><category term="Zarządzanie" /><category term="Taylor" /><category term="tayloryzm" /><category term="Shewhart" /><category term="zmienność" /><category term="historia zarządzania" /><summary type="html"><![CDATA[Jak Taylor szukał jednego najlepszego sposobu pracy: rozkład zadania na ruchy, 26 lat badań skrawania metali i spojrzenie na zmienność Shewharta z 1924 roku.]]></summary></entry><entry><title type="html">Ten o tym, po co jest ten blog</title><link href="https://tomaszzelezny.me/blog/2026-12-08-ten-o-tym-po-co-jest-ten-blog/" rel="alternate" type="text/html" title="Ten o tym, po co jest ten blog" /><published>2026-12-08T00:00:00+00:00</published><updated>2026-12-08T00:00:00+00:00</updated><id>https://tomaszzelezny.me/blog/ten-o-tym-po-co-jest-ten-blog</id><content type="html" xml:base="https://tomaszzelezny.me/blog/2026-12-08-ten-o-tym-po-co-jest-ten-blog/"><![CDATA[<p>Na tym blogu zebrałem to, co wcześniej wrzucałem na LinkedIn. Są tu rzeczy, którymi chciałem się podzielić, i ciekawostki, które chciałem zbadać i pogłębić. Większość zaczęła się jako post: ze 159 wpisów, które były tu przed tym, 149 kończy się linkiem do dyskusji na LinkedIn.</p>
-
-<p><img src="/assets/images/po-co-jest-ten-blog.webp" alt="Po co ten blog: powstał z ciekawości. Krok 1: jest blog, tomaszzelezny.me/blog. Krok 2: jaki problem rozwiązuje? Wyświetlenia moich postów na LinkedIn w dwóch tygodniach: 3778 z nowymi postami (30.09–13.10.2026) i tylko 133 bez nowych postów (2–15.09.2026). Krok 3: posty żyją krótko, blog zostaje." /></p>
-
-<h2 id="dlaczego-nie-zostawić-tych-tekstów-na-linkedin">Dlaczego nie zostawić tych tekstów na LinkedIn?</h2>
-
-<p>Bo post na LinkedIn żyje krótko. Widać to w moich statystykach. Od 2 do 15 września 2026 roku nie opublikowałem nic nowego i wszystkie moje posty razem miały w tym czasie 133 wyświetlenia. W dwóch tygodniach od 30 września do 13 października, kiedy znów publikowałem, było ich 3778. Bez nowych postów starsze prawie nikomu się nie wyświetlają.</p>
-
-<h2 id="do-czego-te-teksty-mogą-się-jeszcze-przydać">Do czego te teksty mogą się jeszcze przydać?</h2>
-
-<p>Do tego, żeby ktoś do nich wrócił. Wpis na blogu ma stały adres, więc można go wysłać w linku, znaleźć w Google albo się na niego powołać. W listopadzie 2026 roku pierwszy raz zrobił to ktoś inny: <a href="/blog/2026-11-20-ten-o-pierwszym-cytowaniu/">tygodnik iNEWS przywołał wpis o czterech postawach wobec planowania</a>, osiem dni po jego publikacji.</p>
-
-<h2 id="po-co-mi-blog">Po co mi blog?</h2>
-
-<p>Zbieram na nim wiedzę. Jeszcze nie wiem, co z niej okaże się ciekawe, a wrzucenie tekstu na bloga kosztuje mało. Wpis ma tu też więcej miejsca niż post: śródtytuły, bibliografię i linki do wpisów na ten sam temat. Tak było z pytaniem o Taylora: <a href="/blog/2026-10-30-ten-o-pytaniu-od-ktorego-zaczela-sie-seria/">na LinkedIn zadałem je w kilku zdaniach</a>, a na blogu wyrosła z niego seria pięciu wpisów, każdy z własnymi źródłami. Na razie działa na tym SEO: sam <a href="/blog/2026-08-18-grupa-vs-zespol-wspolny-cel/">wpis o różnicy między grupą a zespołem</a> pokazał się w Google 82 razy w trzy miesiące.</p>
-
-<h2 id="jak-znaleźć-tu-coś-starszego">Jak znaleźć tu coś starszego?</h2>
-
-<p>Przez graf i szukajkę na górze <a href="/blog/">listy wpisów</a>. Graf grupuje wpisy w tematy, takie jak przepływ pracy, prognozy czy organizacja. Szukajka znajduje wpis po słowie z tytułu, opisu albo tagów, także taki sprzed roku.</p>
-
-<p>Moje wpisy możecie wykorzystywać i podawać dalej. Wspomnijcie tylko, gdzie je znaleźliście.</p>
-
-<p>Format tytułów „Ten o …” też nie jest przypadkowy.</p>
-
-<hr />
-
-<p>💬 <strong>Dołącz do dyskusji na LinkedIn</strong> → <a href="https://lnkd.in/p/d-rm_Zh5">Komentuj i podziel się swoim podejściem</a></p>]]></content><author><name>Tomasz Żelezny</name></author><category term="Pisanie" /><category term="blog" /><category term="LinkedIn" /><category term="pisanie" /><summary type="html"><![CDATA[Po co przenoszę posty z LinkedIn na bloga: post żyje tam krótko, a wpis na blogu ma stały adres, źródła i linki, więc można do niego wrócić i go znaleźć.]]></summary></entry></feed>
+<p>💬 <strong>Dołącz do dyskusji na LinkedIn</strong> → <a href="https://lnkd.in/p/dRuFPumT">Komentuj i podziel się swoim podejściem</a></p>]]></content><author><name>Tomasz Żelezny</name></author><category term="Zarządzanie" /><category term="Taylor" /><category term="tayloryzm" /><category term="Shewhart" /><category term="zmienność" /><category term="historia zarządzania" /><summary type="html"><![CDATA[Jak Taylor szukał jednego najlepszego sposobu pracy: rozkład zadania na ruchy, 26 lat badań skrawania metali i spojrzenie na zmienność Shewharta z 1924 roku.]]></summary></entry></feed>
