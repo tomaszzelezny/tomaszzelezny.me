@@ -1,4 +1,82 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="https://tomaszzelezny.me/feed.xml" rel="self" type="application/atom+xml" /><link href="https://tomaszzelezny.me/" rel="alternate" type="text/html" /><updated>2026-12-29T14:12:33+00:00</updated><id>https://tomaszzelezny.me/feed.xml</id><title type="html">Tomasz Żelezny</title><subtitle>Organizacja to nie suma części, tylko iloczyn ich współpracy. Pomagam IT, biznesowi i produktowi pracować razem. Scrum Master i Agile Coach.</subtitle><author><name>Tomasz Żelezny</name></author><entry><title type="html">Ten o błędzie atrybucji</title><link href="https://tomaszzelezny.me/blog/2026-12-27-ten-o-bledzie-atrybucji/" rel="alternate" type="text/html" title="Ten o błędzie atrybucji" /><published>2026-12-27T00:00:00+00:00</published><updated>2026-12-27T00:00:00+00:00</updated><id>https://tomaszzelezny.me/blog/ten-o-bledzie-atrybucji</id><content type="html" xml:base="https://tomaszzelezny.me/blog/2026-12-27-ten-o-bledzie-atrybucji/"><![CDATA[<p>Ktoś oddaje zadanie po terminie, więc „jest niezorganizowany”. Ktoś milczy na spotkaniu, więc „nie ma zdania”. Szczegółów jeszcze nie znamy, a odpowiedź już mamy. Psychologia nazywa to podstawowym błędem atrybucji. To częsty błąd poznawczy, którego zwykle nie zauważamy, kiedy go popełniamy.</p>
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="https://tomaszzelezny.me/feed.xml" rel="self" type="application/atom+xml" /><link href="https://tomaszzelezny.me/" rel="alternate" type="text/html" /><updated>2026-12-29T20:41:32+00:00</updated><id>https://tomaszzelezny.me/feed.xml</id><title type="html">Tomasz Żelezny</title><subtitle>Organizacja to nie suma części, tylko iloczyn ich współpracy. Pomagam IT, biznesowi i produktowi pracować razem. Scrum Master i Agile Coach.</subtitle><author><name>Tomasz Żelezny</name></author><entry><title type="html">Ten o porównywaniu inicjatyw, których nie da się porównać</title><link href="https://tomaszzelezny.me/blog/2026-12-29-ten-o-porownywaniu-inicjatyw/" rel="alternate" type="text/html" title="Ten o porównywaniu inicjatyw, których nie da się porównać" /><published>2026-12-29T00:00:00+00:00</published><updated>2026-12-29T00:00:00+00:00</updated><id>https://tomaszzelezny.me/blog/ten-o-porownywaniu-inicjatyw</id><content type="html" xml:base="https://tomaszzelezny.me/blog/2026-12-29-ten-o-porownywaniu-inicjatyw/"><![CDATA[<p>Budżet jest jeden, a na stole leżą różne inicjatywy. Każda ma swojego sponsora i każda wygląda na ważną. Trzeba zdecydować, od czego zacząć, a tych rzeczy nie da się po prostu położyć obok siebie.</p>
+
+<p>Widzę, ile trudności to niesie. Jedna inicjatywa to dużo pracy i mało niewiadomych. Druga to niewielka zmiana, ale nikt jeszcze nie robił niczego podobnego. Trzecia zależy od dostawcy. Zmiennych jest tyle, że rozmowa łatwo zamienia się w spór, w którym wygrywa najgłośniejszy sponsor. Może da się prościej.</p>
+
+<p>Nie dam Ci gotowego wzoru, który pasuje do każdej firmy. Mogę dać sposób myślenia, który ułatwia rozmowę i decyzję. Pokazują go grafiki poniżej na przykładzie ośmiu inicjatyw. Inicjatywy i oceny są w nich zmyślone.</p>
+
+<figure class="galeria" data-galeria="porownywanie-inicjatyw">
+<div class="galeria-tor" tabindex="0" role="region" aria-roledescription="karuzela" aria-label="Jak porównać inicjatywy krok po kroku">
+<div class="galeria-slajd" role="group" aria-roledescription="slajd" aria-label="1 z 12"><img src="/assets/images/porownywanie-inicjatyw-krok-0.webp" alt="Różne inicjatywy. Opowieść o tym, jak porównać nieporównywalne." width="1920" height="1080" decoding="async" /><p class="galeria-opis">Różne inicjatywy. Jak porównać nieporównywalne.</p></div>
+<div class="galeria-slajd" role="group" aria-roledescription="slajd" aria-label="2 z 12"><img src="/assets/images/porownywanie-inicjatyw-krok-1.webp" alt="Akt I. Każda jest inna. Osiem przykładowych inicjatyw, od A do H, jako wykresy radarowe. Granatowa część to pięć ocen pracochłonności, rdzawa to cztery oceny ryzyka. Każda ma inną pracochłonność i każda zawiera też ryzyko." width="1920" height="1080" loading="lazy" decoding="async" /><p class="galeria-opis">01. Każda jest inna. Budżet jest jeden, a inicjatyw wiele. Przykład: na stole leży osiem inicjatyw.</p></div>
+<div class="galeria-slajd" role="group" aria-roledescription="slajd" aria-label="3 z 12"><img src="/assets/images/porownywanie-inicjatyw-krok-2.webp" alt="Akt II. Wszystkie słyszą te same pytania: ile w tobie pracy, ile ryzyka. Każdy profil zamienia się w punkt na mapie: średnia ocen pracochłonności na osi poziomej, średnia ocen ryzyka na pionowej. Po raz pierwszy wszystkie leżą na jednej mapie." width="1920" height="1080" loading="lazy" decoding="async" /><p class="galeria-opis">02. Wszystkie słyszą te same pytania: ile w tobie pracy, ile ryzyka. Każdy profil zamienia się w punkt. Po raz pierwszy leżą na jednej mapie.</p></div>
+<div class="galeria-slajd" role="group" aria-roledescription="slajd" aria-label="4 z 12"><img src="/assets/images/porownywanie-inicjatyw-krok-3.webp" alt="Akt III. Ile kosztuje ryzyko. Linie równego rozmiaru prowadzą inicjatywy na wspólną oś, obok lista od największej. Ostrożni mówią: ryzyko kosztuje dużo. Przy wysokim kursie ryzyka inicjatywa D wyprzedza A." width="1920" height="1080" loading="lazy" decoding="async" /><p class="galeria-opis">03. Ile kosztuje ryzyko? Linie prowadzą każdą inicjatywę na wspólną oś. Ostrożni mówią: ryzyko kosztuje dużo. Inicjatywa D wyprzedza A.</p></div>
+<div class="galeria-slajd" role="group" aria-roledescription="slajd" aria-label="5 z 12"><img src="/assets/images/porownywanie-inicjatyw-krok-4.webp" alt="Akt III. A gdyby ryzyko pominąć? Przy kursie zero linie stają pionowo i liczy się tylko pracochłonność. Inicjatywa D, która ma najwyższą ocenę ryzyka, spada za C i F, a B, która jest prawie samym ryzykiem, wygląda na najmniejszą ze wszystkich." width="1920" height="1080" loading="lazy" decoding="async" /><p class="galeria-opis">04. A gdyby ryzyko pominąć? D spada za C i F, a B wygląda na najmniejszą.</p></div>
+<div class="galeria-slajd" role="group" aria-roledescription="slajd" aria-label="6 z 12"><img src="/assets/images/porownywanie-inicjatyw-krok-5.webp" alt="Akt III. Ryzyka nie pomijamy: jeden kurs ryzyka dla wszystkich, 0,75. Kolejność od największej: G, A, D, C, F, B, H, E." width="1920" height="1080" loading="lazy" decoding="async" /><p class="galeria-opis">05. Ryzyka nie pomijamy. Jeden kurs ryzyka dla wszystkich.</p></div>
+<div class="galeria-slajd" role="group" aria-roledescription="slajd" aria-label="7 z 12"><img src="/assets/images/porownywanie-inicjatyw-krok-6.webp" alt="Akt III. Wszystkie inicjatywy stają w jednym szeregu na osi Rozmiar: pracochłonność i ryzyko razem, od mniejszego do większego." width="1920" height="1080" loading="lazy" decoding="async" /><p class="galeria-opis">06. I wszystkie stają w jednym szeregu.</p></div>
+<div class="galeria-slajd" role="group" aria-roledescription="slajd" aria-label="8 z 12"><img src="/assets/images/porownywanie-inicjatyw-krok-7.webp" alt="Akt IV. Najpierw skala: najmniejsza inicjatywa, E, staje na zerze, a największa, G, na końcu skali. Reszta rozkłada się między nimi." width="1920" height="1080" loading="lazy" decoding="async" /><p class="galeria-opis">07. Najpierw skala: najmniejsza to zero, największa to jej koniec.</p></div>
+<div class="galeria-slajd" role="group" aria-roledescription="slajd" aria-label="9 z 12"><img src="/assets/images/porownywanie-inicjatyw-krok-8.webp" alt="Akt IV. Gdzie kończy się mała? Cztery cięcia dzielą skalę na pięć części. Znów spór o drobiazgi." width="1920" height="1080" loading="lazy" decoding="async" /><p class="galeria-opis">08. Gdzie kończy się mała? Jedno cięcie dzieli zbyt grubo. Cztery cięcia? Znów spór o drobiazgi.</p></div>
+<div class="galeria-slajd" role="group" aria-roledescription="slajd" aria-label="10 z 12"><img src="/assets/images/porownywanie-inicjatyw-krok-9.webp" alt="Akt IV. Dwa cięcia, w sam raz. Trzy grupy: małe (E, H, B), średnie (F, C) i duże (D, A, G)." width="1920" height="1080" loading="lazy" decoding="async" /><p class="galeria-opis">09. Dwa cięcia. W sam raz. Małe, średnie i duże. Każda zna swoje miejsce.</p></div>
+<div class="galeria-slajd" role="group" aria-roledescription="slajd" aria-label="11 z 12"><img src="/assets/images/porownywanie-inicjatyw-krok-10.webp" alt="Akt V. Teraz można porównać. Profile wracają, już uporządkowane w trzech grupach. Grupa mówi, jak duża jest inicjatywa. Profil mówi, dlaczego: B jest mała, ale prawie cała z ryzyka, a A jest duża głównie przez pracochłonność." width="1920" height="1080" loading="lazy" decoding="async" /><p class="galeria-opis">10. Teraz można porównać. Grupa mówi, jak duża jest inicjatywa. Profil mówi, dlaczego.</p></div>
+<div class="galeria-slajd" role="group" aria-roledescription="slajd" aria-label="12 z 12"><img src="/assets/images/porownywanie-inicjatyw-krok-11.webp" alt="Koniec. Różne inicjatywy, jedna skala." width="1920" height="1080" loading="lazy" decoding="async" /><p class="galeria-opis">11. Różne inicjatywy, jedna skala.</p></div>
+</div>
+<div class="galeria-nav"><button type="button" class="galeria-prev" aria-label="Poprzednia grafika">←</button><span class="galeria-srodek"><span class="galeria-licznik" aria-live="polite">1 / 12</span><button type="button" class="galeria-zoom-btn" aria-label="Otwórz grafikę na pełnym ekranie">⤢ Pełny ekran</button></span><button type="button" class="galeria-next" aria-label="Następna grafika">→</button></div>
+<dialog class="galeria-zoom" aria-label="Grafika na pełnym ekranie"><img src="" alt="" /><button type="button" class="galeria-fs-prev" aria-label="Poprzednia grafika">←</button><button type="button" class="galeria-fs-next" aria-label="Następna grafika">→</button><span class="galeria-fs-licznik" aria-live="polite"></span><button type="button" class="galeria-fs-zamknij" aria-label="Zamknij pełny ekran">✕</button></dialog>
+</figure>
+
+<h2 id="jak-porównać-inicjatywy-które-są-zupełnie-różne">Jak porównać inicjatywy, które są zupełnie różne?</h2>
+
+<p>Trzeba zadać każdej te same pytania. W przykładzie jest ich dziewięć, każde w skali od 0 do 5. Pięć dotyczy pracochłonności: złożoność, zakres, dług techniczny, integracje i wymagania pozafunkcjonalne, takie jak wydajność czy bezpieczeństwo. Cztery dotyczą ryzyka: niepewność, luka w wiedzy, brak odniesienia (nikt u nas tego wcześniej nie robił) i zależności od innych. Pracochłonność oceniamy w tej samej skali, bez godzin, bo odpowiedź w godzinach od razu słychać jako „na kiedy to będzie?”.</p>
+
+<p>Odpowiedzi tworzą profil inicjatywy. Średnia z ocen pracochłonności i średnia z ocen ryzyka dają jeden punkt na mapie. Wszystkie tematy leżą wtedy na jednej kartce.</p>
+
+<p>Daniel Kahneman, Olivier Sibony i Cass Sunstein opisują w książce „Noise” podobny zabieg. Złożoną ocenę dzielą na kilka cząstkowych, każdą z nich robią osobno, a całościowy osąd odkładają na koniec. Jedno silne wrażenie nie przykrywa wtedy reszty.</p>
+
+<h2 id="czy-wliczać-ryzyko-do-kosztu">Czy wliczać ryzyko do kosztu?</h2>
+
+<p>Tak, tylko trzeba ustalić, po jakim kursie. To pierwsza z dwóch liczb, których nie da żaden wzór. Rozmiar inicjatywy to pracochłonność plus ryzyko pomnożone przez kurs. Kurs ryzyka działa jak kurs wymiany: mówi, ile punktów pracochłonności jest wart punkt ryzyka. W przykładzie wynosi 0,75.</p>
+
+<p>Ostrożni ustalą wyższy kurs i wtedy w przykładzie inicjatywa D wyprzedzi A. Odważni ustalą niższy i D spadnie niżej. Kolejność zależy od tej jednej liczby. Spór o wiele inicjatyw zamienia się w jedno pytanie: jak bardzo chcemy ryzykować? Odpowiada się na nie raz, dla wszystkich inicjatyw naraz.</p>
+
+<p>Mike Cohn opisuje story pointy podobnie: jedna liczba mieści w sobie ilość pracy, złożoność oraz ryzyko i niepewność. Tutaj ta mieszanka jest jawna i każdy widzi, ile w niej czego.</p>
+
+<p>Prosty wzór wystarczy częściej, niż się wydaje. Robyn Dawes pokazał w 1979 roku, że proste modele liniowe, nawet z wagami dobranymi zgrubnie albo równymi, przewidywały wyniki zwykle nie gorzej, a często lepiej niż całościowa ocena ekspertów.</p>
+
+<h2 id="co-się-stanie-gdy-pominiemy-ryzyko">Co się stanie, gdy pominiemy ryzyko?</h2>
+
+<p>Najbardziej niepewne inicjatywy zaczną wyglądać na małe. Pominięcie ryzyka też jest decyzją o kursie: to kurs zero. W przykładzie liczy się wtedy sama pracochłonność. Inicjatywa D, która ma najwyższą ocenę ryzyka, spada za C i F. Inicjatywa B, która jest prawie samym ryzykiem, wygląda na najmniejszą ze wszystkich.</p>
+
+<p>Na papierze to dwa tanie i szybkie tematy. Przy nich właśnie niewiadome mogą zamienić się w pracę, której nikt nie policzył, a koszt wyjdzie wyższy niż w planie. Dlatego ryzyko warto wycenić, nawet zgrubnie, zamiast udawać, że go nie ma.</p>
+
+<h2 id="gdzie-kończy-się-mała-inicjatywa">Gdzie kończy się mała inicjatywa?</h2>
+
+<p>Tam, gdzie postawicie cięcie. Najpierw jednak trzeba ustawić końce: najmniejsza inicjatywa staje na zerze, a największa na końcu skali. Dopiero potem tniemy. Druga liczba, którą ustalają ludzie, to liczba grup. Jedno cięcie dzieli zbyt grubo. Cztery cięcia wracają do sporu o drobiazgi. W przykładzie dwa cięcia dają trzy grupy: małe, średnie i duże.</p>
+
+<p>Liczba grup zależy od tego, jak drobnych różnic potrzebuje decyzja. Skala ocen od 0 do 5, kurs 0,75 i miejsca cięć są założeniami na start. Każda organizacja ustali je po swojemu i poprawi, gdy zobaczy pierwsze wyniki.</p>
+
+<h2 id="na-które-pytania-to-odpowiada">Na które pytania to odpowiada?</h2>
+
+<p>Wprost na pytanie „jak duża jest ta inicjatywa?”. Za pytaniem „jak to jest duże?” kryją się jednak <a href="/blog/2026-10-05-ten-o-trzech-pytaniach/">trzy pytania naraz</a>: o wielkość, koszt i termin. Rozmiar odpowiada na pierwsze i łączy się z dwoma pozostałymi.</p>
+
+<p>Z kosztem łączy się przez pracochłonność i wycenione ryzyko. Żeby policzyć koszt w złotówkach, trzeba jeszcze wiedzieć, kto i jak długo będzie nad tym siedział. Dopiero na tym kroku pojawiają się godziny. Rozmiar mówi, ile tej pracy będzie, razem z narzutem za niewiadome.</p>
+
+<p>Z terminem łączy się przez ryzyko. Niewiadome i zależności poszerzają rozrzut między wariantem optymistycznym a pesymistycznym, tak jak przy <a href="/blog/2026-06-09-ten-o-trzech-scenariuszach/">trzech scenariuszach w PERT</a>. Samą datę lepiej prognozować <a href="/blog/2026-03-24-na-kiedy-to-bedzie/">symulacją Monte Carlo</a>.</p>
+
+<p>Grupa mówi, jak duża jest inicjatywa, a profil mówi, dlaczego. Dwie średnie inicjatywy mogą być średnie z różnych powodów. Przy jednej rozmowa pójdzie w stronę kosztu, bo ma dużą pracochłonność. Przy drugiej w stronę niepewnego terminu, bo to dużo niewiadomych.</p>
+
+<p>Nie odpowiada na pytanie, czy warto. Na grafikach nie ma osi wartości. Mała inicjatywa może niczego nie zmienić, a duża może być najważniejszą rzeczą w roku. Rozmiar jest jedną stroną rachunku, a wartość trzeba położyć obok.</p>
+
+<h2 id="od-czego-zacząć-na-najbliższym-przeglądzie-portfela">Od czego zacząć na najbliższym przeglądzie portfela?</h2>
+
+<p>Od trzech inicjatyw, o które spór toczy się najdłużej. Zadaj każdej te same pytania o pracochłonność i ryzyko. Ustalcie razem jeden kurs ryzyka. Potem sprawdźcie, czy kolejność się zmienia, gdy kurs podniesiecie albo obniżycie. Jeśli się zmienia, wiadomo już, że spór dotyczy kursu ryzyka.</p>
+
+<h2 id="bibliografia">Bibliografia</h2>
+
+<ol>
+  <li>Kahneman, D., Sibony, O., Sunstein, C. R. (2021). <em>Noise: A Flaw in Human Judgment</em>. Little, Brown Spark.</li>
+  <li>Dawes, R. M. (1979). The robust beauty of improper linear models in decision making. <em>American Psychologist</em>, 34(7), 571–582.</li>
+  <li>Cohn, M. (2005). <em>Agile Estimating and Planning</em>. Prentice Hall.</li>
+  <li>Cohn, M. <em>What Are Story Points?</em> Mountain Goat Software, https://www.mountaingoatsoftware.com/blog/what-are-story-points</li>
+</ol>]]></content><author><name>Tomasz Żelezny</name></author><category term="Zarządzanie" /><category term="portfel inicjatyw" /><category term="priorytetyzacja" /><category term="ryzyko" /><category term="estymacja" /><category term="decyzje" /><summary type="html"><![CDATA[Jak porównać różne inicjatywy w portfelu: te same pytania o pracochłonność i ryzyko, jeden kurs ryzyka i trzy grupy rozmiaru. Sposób myślenia zamiast wzoru.]]></summary></entry><entry><title type="html">Ten o błędzie atrybucji</title><link href="https://tomaszzelezny.me/blog/2026-12-27-ten-o-bledzie-atrybucji/" rel="alternate" type="text/html" title="Ten o błędzie atrybucji" /><published>2026-12-27T00:00:00+00:00</published><updated>2026-12-27T00:00:00+00:00</updated><id>https://tomaszzelezny.me/blog/ten-o-bledzie-atrybucji</id><content type="html" xml:base="https://tomaszzelezny.me/blog/2026-12-27-ten-o-bledzie-atrybucji/"><![CDATA[<p>Ktoś oddaje zadanie po terminie, więc „jest niezorganizowany”. Ktoś milczy na spotkaniu, więc „nie ma zdania”. Szczegółów jeszcze nie znamy, a odpowiedź już mamy. Psychologia nazywa to podstawowym błędem atrybucji. To częsty błąd poznawczy, którego zwykle nie zauważamy, kiedy go popełniamy.</p>
 
 <h2 id="czym-jest-podstawowy-błąd-atrybucji">Czym jest podstawowy błąd atrybucji?</h2>
 
@@ -464,78 +542,4 @@
 
 <hr />
 
-<p>💬 <strong>Dołącz do dyskusji na LinkedIn</strong> → <a href="https://lnkd.in/p/d-rm_Zh5">Komentuj i podziel się swoim podejściem</a></p>]]></content><author><name>Tomasz Żelezny</name></author><category term="Pisanie" /><category term="blog" /><category term="LinkedIn" /><category term="pisanie" /><summary type="html"><![CDATA[Po co przenoszę posty z LinkedIn na bloga: post żyje tam krótko, a wpis na blogu ma stały adres, źródła i linki, więc można do niego wrócić i go znaleźć.]]></summary></entry><entry><title type="html">Ten o trójkącie dramatycznym</title><link href="https://tomaszzelezny.me/blog/2026-12-07-ten-o-trojkacie-dramatycznym/" rel="alternate" type="text/html" title="Ten o trójkącie dramatycznym" /><published>2026-12-07T00:00:00+00:00</published><updated>2026-12-07T00:00:00+00:00</updated><id>https://tomaszzelezny.me/blog/ten-o-trojkacie-dramatycznym</id><content type="html" xml:base="https://tomaszzelezny.me/blog/2026-12-07-ten-o-trojkacie-dramatycznym/"><![CDATA[<p>Wydanie znowu się opóźnia. Manager przychodzi do zespołu z pytaniem, kto zawalił. Zespół odpowiada, że priorytety zmieniały się trzy razy w miesiącu, więc nie dało się nic dowieźć. Scrum Master staje pośrodku: tłumaczy zespół managerowi, osłania ludzi przed kolejnym pytaniem i obiecuje, że „to załatwi”. Obie strony mają trochę racji, a cały układ ma swoją nazwę: w 1968 roku Stephen Karpman opisał go jako trójkąt dramatyczny.</p>
-
-<h2 id="czym-jest-trójkąt-dramatyczny-karpmana">Czym jest trójkąt dramatyczny Karpmana?</h2>
-
-<p>Trójkąt dramatyczny to model trzech ról, w które ludzie wchodzą w konflikcie: Prześladowcy, Ofiary i Wybawcy. Karpman opisał go w artykule „Fairy Tales and Script Drama Analysis” w Transactional Analysis Bulletin. W popularnych opisach modelu Prześladowca mówi „to twoja wina”. Ofiara mówi „biedny ja” i przekonuje siebie oraz innych, że nic nie może zrobić. Wybawca mówi „pozwól, że ci pomogę”. Model pochodzi z analizy transakcyjnej i jest używany w terapii i coachingu. Badań na zespołach w pracy prawie nie ma, więc najlepiej traktować go jako mapę, która pomaga nazwać to, co się dzieje.</p>
-
-<p>Model opisuje ruch. Karpman pisze wprost, że nie ma dramatu bez zamiany ról: kto wszedł na trójkąt, prędzej czy później zmienia pozycję. Wybawca, któremu ratunek się nie udaje, szybko staje się Ofiarą Prześladowcy. Trójkąt to najsztywniejsza figura, bo nie da się zmienić jego kształtu bez zmiany długości boków, dlatego inżynierowie składają z trójkątów kratownice mostów. Ten od Karpmana trzyma się równie dobrze, tylko nikt tej stabilności nie zamawiał: role krążą, a konflikt stoi w miejscu solidnie jak most.</p>
-
-<p><img src="/assets/images/trojkat-dramatyczny.webp" alt="Trójkąt dramatyczny Karpmana w zespole: manager jako Prześladowca („Kto zawalił?”), zespół jako Ofiara („Priorytety zmieniały się trzy razy”) i Scrum Master jako Wybawca („Zostawcie to mnie, załatwię”). Role się zamieniają, a konflikt stoi w miejscu." /></p>
-
-<h2 id="jak-wygląda-trójkąt-między-managerem-a-zespołem">Jak wygląda trójkąt między managerem a zespołem?</h2>
-
-<p>Każda ze stron może zająć każdą z ról, a układ zmienia się z tygodnia na tydzień. W scenie z początku manager zaczyna jako Prześladowca zespołu, a zespół jako Ofiara. Ten sam manager czuje się Ofiarą zespołu, który „nigdy nie dowozi”, bo to on odpowiada za termin, na który ma mały wpływ. Zespół, który na retrospektywie wylicza błędy managera, staje się jego Prześladowcą. Podobny podział opisuje Ravi Verma na blogu Scrum.org: managerowie jako Prześladowca, deweloperzy jako Ofiara, a Scrum Master jako Wybawca.</p>
-
-<p>Scrum Master nie ma w tym sporze własnego interesu, a rozmawia ze wszystkimi stronami. Dlatego najłatwiej zajmuje wolne miejsce Wybawcy.</p>
-
-<h2 id="dlaczego-scrum-master-najłatwiej-zostaje-wybawcą">Dlaczego Scrum Master najłatwiej zostaje Wybawcą?</h2>
-
-<p>Bo jego rola wprost dotyczy przeszkód i barier. Scrum Guide wymienia wśród zadań Scrum Mastera usuwanie barier między interesariuszami a Scrum Teamami oraz doprowadzanie do usunięcia przeszkód, które blokują postęp zespołu. Łatwo przeczytać to jako „załatwię to za was”. Ten sam przewodnik zaczyna jednak listę pracy z zespołem od coachingu w samozarządzaniu, a przy przeszkodach pisze „causing the removal”, czyli o doprowadzeniu do ich usunięcia.</p>
-
-<p>Burgess opisuje Wybawcę jako kogoś, kto przejmuje odpowiedzialność za drugą osobę, a sam Karpman pisał później, że ratując, Wybawca podtrzymuje grę. Zespół, za który Scrum Master negocjuje z managerem, nie uczy się rozmawiać z managerem sam. Manager, któremu Scrum Master tłumaczy zespół, zna zespół tylko z drugiej ręki. Gdy ratunek nie działa, Scrum Master zaczyna mieć pretensje: do managera, że „nie rozumie Scruma”, albo do zespołu, że znowu nie dowiózł. Wtedy sam przechodzi na pozycję Prześladowcy i trójkąt obraca się dalej.</p>
-
-<h2 id="co-w-takim-razie-robi-scrum-master-skoro-nie-ratuje">Co w takim razie robi Scrum Master, skoro nie ratuje?</h2>
-
-<p>Usuwa bariery między stronami i zostawia im problem do rozwiązania. Tu pada naturalny zarzut: przecież Scrum Master jest właśnie po to, żeby załatwiać, i zespół tego od niego oczekuje. Scrum Guide daje mu jednak konkretną listę. Organizacji usuwa bariery między interesariuszami a Scrum Teamami, a manager, który przychodzi do zespołu z pytaniem o termin, jest jednym z tych interesariuszy. W trójkącie barierą jest to, że strony rozmawiają przez pośrednika. Teoria systemów rodzinnych Bowena nazywa ten mechanizm triangulacją: napięta relacja dwóch osób wciąga trzecią, żeby rozładować napięcie. Scrum Master, który nosi wiadomości, sam staje się tą barierą.</p>
-
-<p>Różnicę widać po tym, kto z kim rozmawia. Wybawca idzie do managera w imieniu zespołu i wraca z odpowiedzią. Scrum Master, który usuwa barierę, prowadzi rozmowę zespołu i managera przy jednym stole. Jego praca idzie w to, żeby następną taką rozmowę strony umówiły już bez niego.</p>
-
-<h2 id="co-zrobić-gdy-czujesz-że-trójkąt-cię-wciąga">Co zrobić, gdy czujesz, że trójkąt cię wciąga?</h2>
-
-<p>Najpierw rozpoznaj rolę po zdaniu, które masz na końcu języka. „Zostawcie to mnie, porozmawiam z managerem” to głos Wybawcy. „Znowu nie dali nam szansy” to głos Ofiary. „Gdyby manager trzymał się procesu, nie byłoby problemu” to głos Prześladowcy.</p>
-
-<p>Acey Choy zaproponowała w 1990 roku trójkąt zwycięzcy, w którym każda rola ma zdrowy odpowiednik. Wybawca staje się Troskliwym: okazuje zainteresowanie, ale nie rozwiązuje problemów za innych. Prześladowca staje się Asertywnym, który mówi wprost, czego chce, zamiast karać. Ofiara staje się Wrażliwą: przyznaje, że ma problem, i bierze udział w jego rozwiązaniu.</p>
-
-<p>Trójkąt zwycięzcy pomaga każdemu z osobna wyjść z roli. Spór między managerem a zespołem zostaje jednak tam, gdzie był, i przy następnym opóźnieniu role łatwo wrócą. Psychologia społeczna od lat 50. bada coś, co zmienia cały układ naraz.</p>
-
-<h2 id="jak-wyjść-z-trójkąta-przez-wspólny-cel">Jak wyjść z trójkąta przez wspólny cel?</h2>
-
-<p>Trójkąt potrzebuje stron, które stoją naprzeciwko siebie, a wspólny cel ustawia je po tej samej stronie problemu. Dlatego w takiej sytuacji buduję wspólny cel. Gdy manager i zespół chcą tego samego, pytanie „kto zawalił” ustępuje pytaniu, co teraz nas do tego przybliży. Na takie pytanie trudno odpowiadać z pozycji Ofiary, bo każda strona ma w odpowiedzi coś do dołożenia.</p>
-
-<p>Psychologia społeczna zna ten mechanizm od eksperymentów Muzafera Sherifa z lat 50.: wrogość między grupami chłopców na obozie spadła dopiero po serii zadań, których żadna grupa nie mogła wykonać sama. Gina Perry, która przejrzała archiwa eksperymentu, pokazała, że badacze mocno sterowali przebiegiem obozu, więc Robbers Cave to raczej ilustracja niż dowód. Późniejsze badania potwierdzają kierunek. Metaanaliza Pettigrew i Tropp, obejmująca 515 badań, pokazuje, że kontakt między grupami zwykle zmniejsza uprzedzenia, a wspólne cele należą do warunków, które ten efekt wzmacniają. Sam efekt jest umiarkowany. Tjosvold opisuje, co zmienia się w rozmowie: gdy ludzie widzą, że ich cele są od siebie zależne, mówią otwarcie, co myślą, rozważają przeciwne stanowiska i razem dochodzą do rozwiązań. Zastrzega przy tym, że taki konflikt nie leczy wszystkiego.</p>
-
-<p>Najbliżej układu managera i zespołu jest koordynacja relacyjna Jody Hoffer Gittell. Jednym z jej wymiarów są wspólne cele, które wykraczają poza cele poszczególnych działów, obok wspólnej wiedzy i wzajemnego szacunku. W szpitalach wysoka koordynacja relacyjna szła w parze z lepszą opieką nad pacjentami, a w liniach lotniczych z punktualnością odlotów. To korelacja, a wspólne cele mierzono razem z pozostałymi wymiarami, więc nie da się z niej wyczytać, ile daje sam cel.</p>
-
-<p>Wspólny cel działa też w drugą stronę. W badaniu Worchela i współpracowników grupy, które wcześniej rywalizowały, po wspólnej porażce lubiły się mniej niż przed nią. Pierwszy wspólny cel warto więc wybrać mały i osiągalny szybko.</p>
-
-<p>Scrum daje do tego dwa narzędzia. Cel Produktu to według Scrum Guide długoterminowy cel Scrum Teamu. Cel Sprintu daje spójność i skupienie, które zachęcają zespół do pracy razem zamiast nad osobnymi inicjatywami. Oba działają w trójkącie dopiero wtedy, gdy manager potrafi <a href="/blog/2026-08-19-cel-sprintu/">dokończyć zdanie „robimy to, żeby…”</a> tak samo jak zespół. Różnicę między ludźmi, którzy dzielą zadania, a ludźmi, którzy dzielą cel, opisałem we wpisie o <a href="/blog/2026-08-18-grupa-vs-zespol-wspolny-cel/">różnicy między grupą a zespołem</a>.</p>
-
-<p>Taki ruch przypomina to, co Ackoff nazywał rozpuszczaniem problemu: zmienia się układ tak, żeby spór stracił przyczynę, zamiast rozstrzygać, kto ma rację. Więcej o tym w tekście o <a href="/blog/2025-09-23-ten-o-rozpuszczaniu-konfliktow/">rozpuszczaniu konfliktów</a>.</p>
-
-<p>Na start wystarczy jedna zmiana. Kiedy następnym razem ktoś przyjdzie do ciebie z problemem, który ma z kimś trzecim, zapytaj, jaki wspólny cel ten problem blokuje. Potem umów tę rozmowę z obiema stronami, zamiast iść na nią sam.</p>
-
-<h2 id="bibliografia">Bibliografia</h2>
-
-<ol>
-  <li>Karpman, S. B. (1968). Fairy Tales and Script Drama Analysis. <em>Transactional Analysis Bulletin</em>, 7(26), 39–43. <a href="https://karpmandramatriangle.com/pdf/DramaTriangle.pdf">karpmandramatriangle.com</a></li>
-  <li>Karpman, S. B. (2007). <em>The New Drama Triangles</em>. Wykład na konferencji USATAA/ITAA. <a href="https://karpmandramatriangle.com/pdf/thenewdramatriangles.pdf">karpmandramatriangle.com</a></li>
-  <li>Burgess, R. C. (2005). A Model for Enhancing Individual and Organisational Learning of ‘Emotional Intelligence’: The Drama and Winner’s Triangles. <em>Social Work Education</em>, 24(1), 97–112. <a href="https://doi.org/10.1080/0261547052000325008">doi.org/10.1080/0261547052000325008</a></li>
-  <li>Choy, A. (1990). The Winner’s Triangle. <em>Transactional Analysis Journal</em>, 20(1), 40–46. <a href="https://doi.org/10.1177/036215379002000105">doi.org/10.1177/036215379002000105</a></li>
-  <li>Schwaber, K., Sutherland, J. (2020). <em>The Scrum Guide</em>. <a href="https://scrumguides.org/scrum-guide.html">scrumguides.org</a></li>
-  <li>Sherif, M. (1958). Superordinate Goals in the Reduction of Intergroup Conflict. <em>American Journal of Sociology</em>, 63(4), 349–356. <a href="https://doi.org/10.1086/222258">doi.org/10.1086/222258</a></li>
-  <li>Worchel, S., Andreoli, V. A., Folger, R. (1977). Intergroup Cooperation and Intergroup Attraction: The Effect of Previous Interaction and Outcome of Combined Effort. <em>Journal of Experimental Social Psychology</em>, 13(2), 131–140. <a href="https://doi.org/10.1016/S0022-1031(77)80006-1">doi.org/10.1016/S0022-1031(77)80006-1</a></li>
-  <li>Pettigrew, T. F., Tropp, L. R. (2006). A Meta-Analytic Test of Intergroup Contact Theory. <em>Journal of Personality and Social Psychology</em>, 90(5), 751–783. <a href="https://doi.org/10.1037/0022-3514.90.5.751">doi.org/10.1037/0022-3514.90.5.751</a></li>
-  <li>Tjosvold, D. (1998). Cooperative and Competitive Goal Approach to Conflict: Accomplishments and Challenges. <em>Applied Psychology: An International Review</em>, 47(3), 285–313. <a href="https://doi.org/10.1111/j.1464-0597.1998.tb00025.x">doi.org/10.1111/j.1464-0597.1998.tb00025.x</a></li>
-  <li>Gittell, J. H. i in. (2000). Impact of Relational Coordination on Quality of Care, Postoperative Pain and Functioning, and Length of Stay. <em>Medical Care</em>, 38(8), 807–819.</li>
-  <li>Gittell, J. H. (2001). Supervisory Span, Relational Coordination, and Flight Departure Performance. <em>Organization Science</em>, 12(4), 467–482.</li>
-  <li>Perry, G. (2018). <em>The Lost Boys: Inside Muzafer Sherif’s Robbers Cave Experiment</em>. Scribe.</li>
-  <li>Verma, R. (2021). The Scrum Master Is An FFFCDO For Developers! Scrum.org. <a href="https://www.scrum.org/resources/blog/scrum-master-fffcdo-developers">scrum.org</a></li>
-  <li>The Bowen Center for the Study of the Family. <em>Triangles</em>. <a href="https://thebowencenter.org/triangles">thebowencenter.org</a></li>
-  <li>Ackoff, R. L. (1999). A Lifetime of Systems Thinking. <em>The Systems Thinker</em>, 10(5). <a href="https://thesystemsthinker.com/wp-content/uploads/pdfs/100501pk.pdf">thesystemsthinker.com</a></li>
-</ol>
-
-<hr />
-
-<p>💬 <strong>Dołącz do dyskusji na LinkedIn</strong> → <a href="https://lnkd.in/p/dU7uDFgj">Komentuj i podziel się swoim podejściem</a></p>]]></content><author><name>Tomasz Żelezny</name></author><category term="Kultura organizacyjna" /><category term="trójkąt dramatyczny" /><category term="Scrum Master" /><category term="konflikt" /><category term="wspólny cel" /><category term="manager" /><summary type="html"><![CDATA[Trójkąt dramatyczny Karpmana w Scrumie: jak Scrum Master wpada w rolę Wybawcy między managerem a zespołem i jak wyjść z niej przez wspólny cel.]]></summary></entry></feed>
+<p>💬 <strong>Dołącz do dyskusji na LinkedIn</strong> → <a href="https://lnkd.in/p/d-rm_Zh5">Komentuj i podziel się swoim podejściem</a></p>]]></content><author><name>Tomasz Żelezny</name></author><category term="Pisanie" /><category term="blog" /><category term="LinkedIn" /><category term="pisanie" /><summary type="html"><![CDATA[Po co przenoszę posty z LinkedIn na bloga: post żyje tam krótko, a wpis na blogu ma stały adres, źródła i linki, więc można do niego wrócić i go znaleźć.]]></summary></entry></feed>

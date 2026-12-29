@@ -1006,4 +1006,10 @@ var store = [{
         "tags": ["błędy poznawcze","błąd atrybucji","praca zespołowa"],
         "url": "/blog/2026-12-27-ten-o-bledzie-atrybucji/",
         "teaser": null
+      },{
+        "title": "Ten o porównywaniu inicjatyw, których nie da się porównać",
+        "excerpt":"Budżet jest jeden, a na stole leżą różne inicjatywy. Każda ma swojego sponsora i każda wygląda na ważną. Trzeba zdecydować, od czego zacząć, a tych rzeczy nie da się po prostu położyć obok siebie. Widzę, ile trudności to niesie. Jedna inicjatywa to dużo pracy i mało niewiadomych. Druga to niewielka...","categories": ["Zarządzanie"],
+        "tags": ["portfel inicjatyw","priorytetyzacja","ryzyko","estymacja","decyzje"],
+        "url": "/blog/2026-12-29-ten-o-porownywaniu-inicjatyw/",
+        "teaser": null
       }]
