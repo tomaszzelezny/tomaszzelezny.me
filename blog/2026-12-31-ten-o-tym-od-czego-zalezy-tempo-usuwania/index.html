@@ -1,0 +1,444 @@
+<!doctype html>
+<!--
+  Minimal Mistakes Jekyll Theme 4.24.0 by Michael Rose
+  Copyright 2013-2020 Michael Rose - mademistakes.com | @mmistakes
+  Free for personal and commercial use under the MIT license
+  https://github.com/mmistakes/minimal-mistakes/blob/master/LICENSE
+-->
+<html lang="pl" class="no-js">
+  <head>
+    <meta charset="utf-8">
+
+<!-- begin _includes/seo.html --><title>Od czego zależy tempo usuwania podatności? - Tomasz Żelezny</title>
+<meta name="description" content="Od czego zależy tempo usuwania podatności? Gdzie czeka poprawka bezpieczeństwa w monolicie, mikroserwisach i z platformą, z danymi ze źródeł.">
+
+
+  <meta name="author" content="Tomasz Żelezny">
+  
+  <meta property="article:author" content="Tomasz Żelezny">
+  
+
+
+<meta property="og:type" content="article">
+<meta property="og:locale" content="pl_PL">
+<meta property="og:site_name" content="Tomasz Żelezny">
+<meta property="og:title" content="Od czego zależy tempo usuwania podatności?">
+<meta property="og:url" content="https://tomaszzelezny.me/blog/2026-12-31-ten-o-tym-od-czego-zalezy-tempo-usuwania/">
+
+
+  <meta property="og:description" content="Od czego zależy tempo usuwania podatności? Gdzie czeka poprawka bezpieczeństwa w monolicie, mikroserwisach i z platformą, z danymi ze źródeł.">
+
+
+
+  <meta property="og:image" content="https://tomaszzelezny.me/assets/images/og/tempo-usuwania-podatnosci.jpg">
+
+
+
+
+
+  <meta property="article:published_time" content="2026-12-31T00:00:00+00:00">
+
+
+
+
+
+
+<link rel="canonical" href="https://tomaszzelezny.me/blog/2026-12-31-ten-o-tym-od-czego-zalezy-tempo-usuwania/">
+
+
+
+
+<script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    
+      "@type": "Person",
+      "name": "Tomasz Żelezny",
+      "url": "https://tomaszzelezny.me/",
+      "sameAs": ["https://www.linkedin.com/in/tomasz-zelezny/"]
+    
+  }
+</script>
+
+
+
+
+
+
+
+<!-- end _includes/seo.html -->
+
+
+
+  <link href="/feed.xml" type="application/atom+xml" rel="alternate" title="Tomasz Żelezny Feed">
+
+
+<!-- https://t.co/dKP3o1e -->
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<script>
+  document.documentElement.className = document.documentElement.className.replace(/\bno-js\b/g, '') + ' js ';
+</script>
+
+<!-- For all browsers -->
+<link rel="stylesheet" href="/assets/css/main.css">
+<link rel="preload" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@5/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@5/css/all.min.css"></noscript>
+
+
+
+    <!-- Favicon -->
+<link rel="icon" type="image/svg+xml" href="/assets/images/favicon.svg">
+<link rel="shortcut icon" type="image/svg+xml" href="/assets/images/favicon.svg">
+
+<!-- Design tokens: self-hosted fonts (no third-party requests) -->
+<link rel="stylesheet" href="/assets/css/fonts.css">
+
+<!-- Design tokens: CSS custom properties -->
+<link rel="stylesheet" href="/assets/css/tokens.css">
+
+<!-- Design tokens: theme overrides -->
+<link rel="stylesheet" href="/assets/css/custom.css">
+
+<!-- Komponenty podstron landingowych (.landing) -->
+<link rel="stylesheet" href="/assets/css/landing.css">
+
+<!-- Dane strukturalne (JSON-LD): Person na każdej stronie, BlogPosting we wpisach -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "@id": "https://tomaszzelezny.me/#osoba",
+  "name": "Tomasz Żelezny",
+  "url": "https://tomaszzelezny.me/",
+  "image": "https://tomaszzelezny.me/assets/images/tomasz-zelezny.jpg",
+  "description": "Organizacja to nie suma części, tylko iloczyn ich współpracy. Pomagam IT, biznesowi i produktowi pracować razem. Scrum Master i Agile Coach.",
+  "jobTitle": "Scrum Master, Agile Coach",
+  "knowsAbout": ["Scrum", "Agile", "Kanban", "Lean", "Zarządzanie produktem", "Przepływ pracy", "Prognozowanie dostaw", "Zespoły IT", "Transformacja organizacji"],
+  "sameAs": [
+    "https://www.linkedin.com/in/tomasz-zelezny/"
+  ]
+}
+</script><script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Od czego zależy tempo usuwania podatności?",
+  "description": "Od czego zależy tempo usuwania podatności? Gdzie czeka poprawka bezpieczeństwa w monolicie, mikroserwisach i z platformą, z danymi ze źródeł.",
+  "url": "https://tomaszzelezny.me/blog/2026-12-31-ten-o-tym-od-czego-zalezy-tempo-usuwania/",
+  "mainEntityOfPage": "https://tomaszzelezny.me/blog/2026-12-31-ten-o-tym-od-czego-zalezy-tempo-usuwania/",
+  "datePublished": "2026-12-31T00:00:00+00:00",
+  "dateModified": "2026-12-31T00:00:00+00:00",
+  "inLanguage": "pl-PL",
+  "image": "https://tomaszzelezny.me/assets/images/og/tempo-usuwania-podatnosci.jpg",
+  "author": { "@id": "https://tomaszzelezny.me/#osoba", "@type": "Person", "name": "Tomasz Żelezny", "url": "https://tomaszzelezny.me/" },
+  "publisher": { "@id": "https://tomaszzelezny.me/#osoba" },
+  "articleSection": "Zarządzanie",
+  "keywords": "bezpieczeństwo, podatności, mikroserwisy, continuous delivery, platforma",
+  "wordCount": 894
+}
+</script>
+
+
+<!-- Analytics -->
+
+<script data-goatcounter="https://tomaszzelezny.goatcounter.com/count"
+        async src="https://gc.zgo.at/count.js"></script>
+
+
+<!-- Elementy .landing pojawiające się przy przewijaniu -->
+<script src="/assets/js/reveal.js" defer></script>
+
+<!-- Kliknięcia w linki z data-klik (kafelki i oferty na stronie głównej) jako zdarzenia w GoatCounter -->
+<script src="/assets/js/klik.js" defer></script>
+
+<!-- Przycisk „Kopiuj” przy promptach (_includes/prompt.html) + zdarzenie w GoatCounter -->
+<script src="/assets/js/prompt.js" defer></script>
+
+<!-- Pasek „Podaj dalej” na górze wpisu (_includes/share.html) + zdarzenia w GoatCounter -->
+<script src="/assets/js/share.js" defer></script>
+
+<!-- Galeria do przerzucania grafik (_includes/galeria.html) + zdarzenie w GoatCounter -->
+<script src="/assets/js/galeria.js" defer></script>
+
+  </head>
+
+  <body class="layout--post">
+    <nav class="skip-links">
+  <ul>
+    <li><a href="#site-nav" class="screen-reader-shortcut">Skip to primary navigation</a></li>
+    <li><a href="#main" class="screen-reader-shortcut">Skip to content</a></li>
+    <li><a href="#footer" class="screen-reader-shortcut">Skip to footer</a></li>
+  </ul>
+</nav>
+
+    <!--[if lt IE 9]>
+<div class="notice--danger align-center" style="margin: 0;">You are using an <strong>outdated</strong> browser. Please <a href="https://browsehappy.com/">upgrade your browser</a> to improve your experience.</div>
+<![endif]-->
+
+    
+
+
+<div class="masthead">
+  <div class="masthead__inner-wrap">
+    <div class="masthead__menu">
+      <nav id="site-nav" class="greedy-nav" aria-label="Primary navigation">
+        
+        <a class="site-title" href="/">
+          Tomasz Żelezny
+          
+        </a>
+        <ul class="visible-links"><li class="masthead__menu-item">
+              <a
+                href="/"
+                
+                
+              >Tomasz Żelezny</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/blog/"
+                
+                
+              >Blog</a>
+            </li><li class="masthead__menu-item masthead__menu-item--sub">
+              <details class="masthead__sub">
+                <summary>Współpraca</summary>
+                <ul>
+                  <li><a href="/mentoring/"><span class="masthead__sub-title">Mentoring</span><span class="masthead__sub-desc">Rozmowy jeden na jeden o pracy i rozwoju.</span></a></li>
+                  <li><a href="/twoj-zespol-moze-wiecej/"><span class="masthead__sub-title">Twój zespół może więcej</span><span class="masthead__sub-desc">Zespół jest zajęty, a efektów nie widać.</span></a></li>
+                  <li><a href="/inzynier-produktu/"><span class="masthead__sub-title">Inżynier produktu</span><span class="masthead__sub-desc">Od ticketu i kodu do rezultatu u klienta.</span></a></li>
+                </ul>
+              </details>
+            </li><li class="masthead__menu-item masthead__menu-item--sub">
+              <details class="masthead__sub">
+                <summary>O mnie</summary>
+                <ul>
+                  <li><a href="/o-mnie/"><span class="masthead__sub-title">O mnie</span><span class="masthead__sub-desc">Kim jestem i jak pracuję.</span></a></li>
+                  <li><a href="/warsztat/"><span class="masthead__sub-title">Warsztat</span><span class="masthead__sub-desc">Różności: piszę, buduję, występuję.</span></a></li>
+                </ul>
+              </details>
+            </li></ul>
+        
+        <button class="greedy-nav__toggle hidden" type="button">
+          <span class="visually-hidden">Przełącz menu</span>
+          <div class="navicon"></div>
+        </button>
+        <ul class="hidden-links hidden"></ul>
+      </nav>
+    </div>
+  </div>
+</div>
+
+<script>
+  // Menu rozwijane: kliknięcie w nagłówek nie zamyka menu pod hamburgerem (motyw chowa je po każdym kliknięciu w środku)
+  document.querySelectorAll('.masthead__sub summary').forEach(function (s) {
+    s.addEventListener('click', function (e) { e.stopPropagation(); });
+  });
+  // Menu rozwijane: zamknij po kliknięciu poza nim albo po Esc
+  document.addEventListener('click', function (e) {
+    document.querySelectorAll('.masthead__sub[open]').forEach(function (d) {
+      if (!d.contains(e.target)) d.removeAttribute('open');
+    });
+  });
+  // Menu rozwijane: na komputerze (mysz) otwiera się po najechaniu i zamyka chwilę po zjechaniu.
+  // Na telefonie i w menu pod hamburgerem działa jak dotąd, po kliknięciu.
+  if (window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
+    document.querySelectorAll('.masthead__sub').forEach(function (d) {
+      var timer, hovered = false;
+      var desktop = function () { return d.closest('.visible-links'); };
+      d.addEventListener('mouseenter', function () {
+        if (!desktop()) return;
+        clearTimeout(timer);
+        if (!d.open) { d.open = true; hovered = true; }
+      });
+      d.addEventListener('mouseleave', function () {
+        if (!desktop()) return;
+        timer = setTimeout(function () { d.removeAttribute('open'); hovered = false; }, 200);
+      });
+      // Kliknięcie w nagłówek tuż po otwarciu najechaniem nie zamyka menu
+      d.querySelector('summary').addEventListener('click', function (e) {
+        if (desktop() && hovered) { e.preventDefault(); hovered = false; }
+      });
+    });
+  }
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape') document.querySelectorAll('.masthead__sub[open]').forEach(function (d) { d.removeAttribute('open'); });
+  });
+</script>
+
+
+    <div class="initial-content">
+      <div class="landing">
+<div class="wrap">
+  <article class="post-page h-entry">
+    <header class="post-head">
+      <p class="post-kicker">
+        <span><time class="dt-published" datetime="2026-12-31T00:00:00+00:00">31.12.2026</time> · 6 min czytania</span></p>
+      <h1 class="p-name">Ten o tym, od czego zależy tempo usuwania <em>podatności</em></h1><p class="lead p-summary">Od czego zależy tempo usuwania podatności? Gdzie czeka poprawka bezpieczeństwa w monolicie, mikroserwisach i z platformą, z danymi ze źródeł.</p>
+      <div class="share" data-share="ten-o-tym-od-czego-zalezy-tempo-usuwania" data-url="https://tomaszzelezny.me/blog/2026-12-31-ten-o-tym-od-czego-zalezy-tempo-usuwania/" data-title="Ten o tym, od czego zależy tempo usuwania podatności">
+  <span class="share-label">Podaj dalej</span>
+  <ul class="share-list">
+    <li class="share-channel"><a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Ftomaszzelezny.me%2Fblog%2F2026-12-31-ten-o-tym-od-czego-zalezy-tempo-usuwania%2F" target="_blank" rel="noopener" data-klik="udostepnij/linkedin/ten-o-tym-od-czego-zalezy-tempo-usuwania">LinkedIn</a></li>
+    <li class="share-channel"><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Ftomaszzelezny.me%2Fblog%2F2026-12-31-ten-o-tym-od-czego-zalezy-tempo-usuwania%2F" target="_blank" rel="noopener" data-klik="udostepnij/facebook/ten-o-tym-od-czego-zalezy-tempo-usuwania">Facebook</a></li>
+    <li class="share-channel"><a href="https://x.com/intent/post?text=Ten%20o%20tym%2C%20od%20czego%20zale%C5%BCy%20tempo%20usuwania%20podatno%C5%9Bci&amp;url=https%3A%2F%2Ftomaszzelezny.me%2Fblog%2F2026-12-31-ten-o-tym-od-czego-zalezy-tempo-usuwania%2F" target="_blank" rel="noopener" data-klik="udostepnij/x/ten-o-tym-od-czego-zalezy-tempo-usuwania">X</a></li>
+    <li class="share-channel"><a href="mailto:?subject=Ten%20o%20tym%2C%20od%20czego%20zale%C5%BCy%20tempo%20usuwania%20podatno%C5%9Bci&amp;body=https%3A%2F%2Ftomaszzelezny.me%2Fblog%2F2026-12-31-ten-o-tym-od-czego-zalezy-tempo-usuwania%2F" data-klik="udostepnij/email/ten-o-tym-od-czego-zalezy-tempo-usuwania">E-mail</a></li>
+    <li><button type="button" class="share-copy">Kopiuj link</button></li>
+    <li class="share-native-item" hidden><button type="button" class="share-native">Udostępnij…</button></li>
+  </ul>
+  <span class="share-status" role="status" aria-live="polite"></span>
+</div>
+
+    </header>
+    <div class="prose e-content">
+      <p>Czy to, jak sprawnie usuwamy podatności, zależy od modelu dostarczania, który stosujemy? Zależy. Model dostarczania decyduje o tym, ile razy poprawka musi na kogoś poczekać, zanim trafi na produkcję.</p>
+
+<p>Przez model dostarczania rozumiem tu całość drogi od zmiany do produkcji: architekturę, podział pracy między zespołami, wspólne narzędzia i sposób wdrażania.</p>
+
+<p><img src="/assets/images/tempo-usuwania-podatnosci.webp" alt="Gdzie czeka poprawka? Zmiana czeka, aż ktoś ustali, kogo dotyczy luka, kto się nią zajmie i kto przejrzy poprawkę. Continuous delivery usuwa czekanie tylko przy wdrożeniu i dalej. Część systemu wciąż podatna w czasie: w monolicie jeden skok, w mikroserwisach, w których każdy zespół usuwa podatność sam, długi ogon, a w mikroserwisach z platformą urwisko i niski ogon. Kształty z symulacji na założonych liczbach." /></p>
+
+<h2 id="gdzie-ucieka-czas">Gdzie ucieka czas?</h2>
+
+<p>Czas ucieka przed scaleniem zmiany, bo sama poprawka jest zwykle mała. W badaniu 4080 commitów naprawiających znane podatności połowa poprawek zmieniała nie więcej niż 7 linii (Li i Paxson, 2017).</p>
+
+<p>Różnicę dobrze widać na PR-ach bota Dependabot. Spośród tych scalanych automatycznie około 78% weszło w ciągu minut. Spośród scalanych ręcznie 47% czekało ponad dwa tygodnie (Rebatchi i in., 2024). W innym badaniu waga podatności nie miała wpływu na to, czy PR z poprawką został scalony szybko (Alfadel i in., 2021).</p>
+
+<p>Po drodze zmiana może czekać trzy razy: aż ktoś ustali, kogo luka dotyczy, aż zespół znajdzie dla niej miejsce i aż ktoś ją przejrzy. Jeśli w zespole nie ustalono, czy <a href="/blog/2026-12-10-ten-o-bezpieczenstwie-przed-featurem/">poprawka bezpieczeństwa wygrywa z feature’em</a>, drugie czekanie zaczyna się od dyskusji o priorytecie.</p>
+
+<p>Continuous delivery usuwa czekanie po scaleniu. Czekanie przed scaleniem zostaje. W danych firmy Datadog serwisy wdrażane codziennie nadal miały zależności średnio 148 dni za najnowszą wersją, przy 217 dniach dla wdrażanych rzadziej niż raz w miesiącu (Datadog, 2025; to korelacja z raportu dostawcy).</p>
+
+<h2 id="jak-wygląda-usuwanie-podatności-w-trzech-modelach">Jak wygląda usuwanie podatności w trzech modelach?</h2>
+
+<p>Każdy model daje inny kształt krzywej pokazującej, jaka część systemu jest wciąż podatna. Poniższe kształty pochodzą z prostej symulacji na założonych liczbach. Sytuacja: krytyczna luka w bibliotece używanej w całym systemie, we wszystkich trzech modelach działa continuous delivery.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Model</th>
+      <th>Kształt krzywej</th>
+      <th>Skąd się bierze</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Monolit</td>
+      <td>jeden skok</td>
+      <td>jedna zmiana i jedno wdrożenie, ale testy obejmują całą aplikację</td>
+    </tr>
+    <tr>
+      <td>Mikroserwisy, każdy zespół sam</td>
+      <td>płaski start, łagodne zbocze, długi ogon</td>
+      <td>każdy serwis czeka w kolejce swojego zespołu</td>
+    </tr>
+    <tr>
+      <td>Mikroserwisy ze wspólną platformą</td>
+      <td>urwisko i niski ogon</td>
+      <td>bot otwiera zmiany we wszystkich serwisach, a zielone testy pozwalają je scalić automatycznie</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>W tej symulacji mikroserwisy bez platformy wypadają najgorzej, bo jedna zmiana zamienia się w wiele zmian i każda <a href="/blog/2025-11-04-ten-o-czekaniu-miedzy-zespolami/">czeka osobno</a>. Z platformą większość systemu przestaje być podatna wcześniej niż w monolicie. Platforma to wspólny spis zależności, obraz bazowy, bot i testy, którym zespoły ufają na tyle, że nie przeglądają każdej zmiany ręcznie.</p>
+
+<p>Spotify podaje, że przy luce Log4Shell poprawka trafiła do 80% zarządzanych produkcyjnych serwisów backendowych w 9 godzin, a serwisy spoza zarządzanej floty dostały ją po kilku dniach (Spotify Engineering, 2023; to deklaracja firmy).</p>
+
+<p>Monolit ma jedną wielką zaletę: zmiana wspólnej biblioteki to jedno wdrożenie. Firma Segment opisała, że po przejściu z mikroserwisów do jednej usługi przestała wdrażać ponad 140 serwisów przy każdej takiej zmianie (Segment, 2018; to relacja firmy). Ta sama cecha ma cenę, bo jeśli nowa wersja coś psuje, czeka cały system. W studium 12-letniego monolitu aktualizację przestarzałych bibliotek odkładano, bo wymagała wielu zmian w kodzie (Lenarduzzi i in., 2020). W danych Veracode luki otwarte ponad rok częściej kumulują się w aplikacjach starszych i większych (Veracode, 2024; raport dostawcy o sektorze publicznym). Brakuje badania, które porównywałoby wprost czas usuwania podatności w monolicie i w mikroserwisach.</p>
+
+<h2 id="dlaczego-zostaje-ogon">Dlaczego zostaje ogon?</h2>
+
+<p>Ogon zostaje, bo część serwisów wypada poza zwykłą drogę zmiany. To serwisy, których brakuje w spisie, które nie mają właściciela, korzystają z porzuconej biblioteki albo wymagają ręcznej przeróbki po podbiciu wersji. Długi ogon czasu naprawy widać też w badaniu zależności w ekosystemie Maven (Przymus i in., 2025).</p>
+
+<p>Sam spis komponentów (SBOM) tego nie załatwia. Amerykańska rada CSRB po Log4Shell nie znalazła wśród organizacji, z którymi rozmawiała, ani jednej, która użyła SBOM do znalezienia podatnych wdrożeń (CSRB, 2022).</p>
+
+<p>Podatna wersja potrafi też wrócić. W danych firmy Tenable 29% zasobów z luką Log4Shell dostało ją ponownie po pełnym usunięciu (TechTarget, 2022).</p>
+
+<p>Na czas usuwania podatności można postawić blokadę na brzegu, czyli filtr na wejściu do systemu, na przykład WAF, który odrzuca znane próby ataku. Obniża narażenie od razu. Biblioteka nadal jest podatna, filtr da się czasem obejść, a ruch wewnątrz systemu w ogóle przez niego nie przechodzi.</p>
+
+<h2 id="jak-sprawdzić-to-u-siebie">Jak sprawdzić to u siebie?</h2>
+
+<p>Najprościej wziąć ostatnią poprawkę bezpieczeństwa i rozpisać jej drogę od ogłoszenia luki do wdrożenia ostatniego serwisu. Przy każdym etapie warto zapisać, ile trwała praca, a ile czekanie.</p>
+
+<ul>
+  <li>Ile zajęło ustalenie, kogo luka dotyczy?</li>
+  <li>Ile zmiana czekała na zespół i na review?</li>
+  <li>W których serwisach podatność usunięto na końcu i dlaczego właśnie w tych?</li>
+</ul>
+
+<p>Odpowiedzi pokażą, co w Waszym modelu dostarczania każe poprawce czekać. System jest bezpieczny dopiero po usunięciu podatności z ostatniego serwisu, więc lista z trzeciego pytania jest dobrym miejscem na początek.</p>
+
+<h2 id="bibliografia">Bibliografia</h2>
+
+<ul>
+  <li>Li, F., Paxson, V. (2017). A large-scale empirical study of security patches. CCS 2017. https://faculty.cc.gatech.edu/~frankli/papers/li-ccs2017.pdf</li>
+  <li>Rebatchi, H. i in. (2024). Dependabot and security pull requests: large empirical study. Empirical Software Engineering. https://orbilu.uni.lu/bitstream/10993/62972/1/s10664-024-10523-y%20%281%29.pdf</li>
+  <li>Alfadel, M. i in. (2021). On the use of Dependabot security pull requests. MSR 2021. https://realiselab.github.io/publications/On-the-Use-of-Dependabot-Security-Pull-Requests.pdf</li>
+  <li>Datadog (2025). State of DevSecOps 2025. https://www.datadoghq.com/state-of-devsecops-2025/</li>
+  <li>Spotify Engineering (2023). Spotify’s shift to a fleet-first mindset, part 1. https://engineering.atspotify.com/2023/4/spotifys-shift-to-a-fleet-first-mindset-part-1</li>
+  <li>Segment (2018). Goodbye microservices. https://www.twilio.com/en-us/blog/developers/best-practices/goodbye-microservices</li>
+  <li>Lenarduzzi, V. i in. (2020). Does migrating a monolithic system to microservices decrease the technical debt? Journal of Systems and Software. https://arxiv.org/pdf/1902.06282</li>
+  <li>Veracode (2024). Older, larger, riskier: application age and security debt in the public sector. https://www.veracode.com/blog/older-larger-riskier-the-correlation-between-application-age-and-security-debt-in-the-public-sector/</li>
+  <li>Przymus, P. i in. (2025). Badanie czasu naprawy podatności w zależnościach Maven. MSR 2025. https://arxiv.org/html/2504.04803v1</li>
+  <li>Cyber Safety Review Board (2022). Review of the December 2021 Log4j event. https://www.cisa.gov/sites/default/files/publications/CSRB-Report-on-Log4-July-11-2022_508.pdf</li>
+  <li>TechTarget (2022). Tenable: 72% of organizations remain vulnerable to Log4Shell. https://www.techtarget.com/cybersecurity/news/252527814/Tenable-72-of-organizations-remain-vulnerable-to-Log4Shell</li>
+</ul>
+
+    </div>
+    
+<ul class="post-tags" aria-label="Tagi"><li>bezpieczeństwo</li><li>podatności</li><li>mikroserwisy</li><li>continuous delivery</li><li>platforma</li>
+</ul>
+<nav class="post-nav" aria-label="Sąsiednie wpisy">
+  <a class="post" href="/blog/2026-12-31-ten-o-pierwszym-stycznia/">
+    <span class="meta">← Starszy wpis</span>
+    <h3>Ten o pierwszym stycznia</h3>
+  </a>
+</nav>
+
+<section class="post-author">
+  <div class="about">
+    <img class="avatar" src="/assets/images/tomasz-zelezny-240.jpg" alt="" width="120" height="120">
+    <div>
+      <h2>Tomasz Żelezny</h2>
+      <p class="role">Scrum Master · Agile Coach</p>
+      <p>Pomagam zespołom robić mniej rzeczy naraz i kończyć więcej. Piszę o przepływie pracy, decyzjach i o tym, gdzie znika wysiłek zespołów.</p>
+      <p><a href="/o-mnie/">Więcej o mnie</a></p>
+    </div>
+  </div>
+  <div class="inline-cta">
+    <p>Twój zespół może więcej niż dowozi.</p>
+    <a class="btn btn-primary" href="/twoj-zespol-moze-wiecej/">Zobacz, jak pomagam</a>
+  </div>
+</section>
+
+  </article>
+</div>
+</div>
+
+    </div>
+
+    
+
+    <div id="footer" class="page__footer">
+      <footer>
+        <!-- start custom footer snippets -->
+
+<!-- end custom footer snippets -->
+        
+
+<div class="page__footer-copyright">&copy; 2026 Tomasz Żelezny. Powstało dzięki <a href="https://jekyllrb.com" rel="nofollow">Jekyll</a> &amp; <a href="https://mademistakes.com/work/minimal-mistakes-jekyll-theme/" rel="nofollow">Minimal Mistakes</a>.</div>
+
+      </footer>
+    </div>
+
+    
+  <script src="/assets/js/main.min.js"></script>
+
+
+
+
+
+
+
+
+
+
+  </body>
+</html>

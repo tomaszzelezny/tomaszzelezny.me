@@ -1030,4 +1030,10 @@ var store = [{
         "tags": ["nowy rok","zasady","cele","postanowienia noworoczne","historia"],
         "url": "/blog/2026-12-31-ten-o-pierwszym-stycznia/",
         "teaser": null
+      },{
+        "title": "Ten o tym, od czego zależy tempo usuwania podatności",
+        "excerpt":"Czy to, jak sprawnie usuwamy podatności, zależy od modelu dostarczania, który stosujemy? Zależy. Model dostarczania decyduje o tym, ile razy poprawka musi na kogoś poczekać, zanim trafi na produkcję. Przez model dostarczania rozumiem tu całość drogi od zmiany do produkcji: architekturę, podział pracy między zespołami, wspólne narzędzia i sposób wdrażania....","categories": ["Zarządzanie"],
+        "tags": ["bezpieczeństwo","podatności","mikroserwisy","continuous delivery","platforma"],
+        "url": "/blog/2026-12-31-ten-o-tym-od-czego-zalezy-tempo-usuwania/",
+        "teaser": null
       }]
