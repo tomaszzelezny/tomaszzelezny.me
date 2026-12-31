@@ -13,6 +13,7 @@ Pracowałem z klientami z Norwegii, Wielkiej Brytanii, USA i Niemiec, z małymi 
 
 ## Wpisy
 
+- [Zwinność osobista: core skill na 2032](https://tomaszzelezny.me/blog/2027-01-01-ten-o-zwinnosci-osobistej/): Zwinność osobista w raporcie WEF Future of Jobs 2027: trzecia kluczowa umiejętność do 2032, zaraz za AI. Czym jest, co ją osłabia i jak ją ćwiczyć.
 - [Od czego zależy tempo usuwania podatności?](https://tomaszzelezny.me/blog/2026-12-31-ten-o-tym-od-czego-zalezy-tempo-usuwania/): Od czego zależy tempo usuwania podatności? Gdzie czeka poprawka bezpieczeństwa w monolicie, mikroserwisach i z platformą, z danymi ze źródeł.
 - [Dlaczego Nowy Rok zaczyna się 1 stycznia](https://tomaszzelezny.me/blog/2026-12-31-ten-o-pierwszym-stycznia/): Dlaczego Nowy Rok zaczyna się 1 stycznia? Rzymski senat w 153 r. p.n.e. zmienił zasadę, by szybciej wysłać armię. Jak taką zasadą wspierać własne cele.
 - [Jak porównać inicjatywy w portfelu?](https://tomaszzelezny.me/blog/2026-12-29-ten-o-porownywaniu-inicjatyw/): Jak porównać różne inicjatywy w portfelu: te same pytania o pracochłonność i ryzyko, jeden kurs ryzyka i trzy grupy rozmiaru. Sposób myślenia zamiast wzoru.

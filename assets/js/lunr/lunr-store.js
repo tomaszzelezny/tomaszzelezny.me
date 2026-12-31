@@ -1036,4 +1036,10 @@ var store = [{
         "tags": ["bezpieczeństwo","podatności","mikroserwisy","continuous delivery","platforma"],
         "url": "/blog/2026-12-31-ten-o-tym-od-czego-zalezy-tempo-usuwania/",
         "teaser": null
+      },{
+        "title": "Ten o zwinności osobistej",
+        "excerpt":"Światowe Forum Ekonomiczne zapytało pracodawców, jakie umiejętności będą najważniejsze do 2032 roku. Na pierwszych dwóch miejscach są umiejętności związane z AI. Na trzecim jest zwinność, elastyczność i odporność (agility, flexibility and resilience), czyli coś, co trudno zainstalować w laptopie. Co raport WEF mówi o zwinności do 2032 roku? Że jest...","categories": ["Myślenie i nauka"],
+        "tags": ["zwinność osobista","Agile","umiejętności","przyszłość pracy","AI","World Economic Forum"],
+        "url": "/blog/2027-01-01-ten-o-zwinnosci-osobistej/",
+        "teaser": null
       }]
