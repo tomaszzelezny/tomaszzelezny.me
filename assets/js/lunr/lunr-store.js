@@ -1024,4 +1024,10 @@ var store = [{
         "tags": ["portfel inicjatyw","priorytetyzacja","ryzyko","estymacja","decyzje"],
         "url": "/blog/2026-12-29-ten-o-porownywaniu-inicjatyw/",
         "teaser": null
+      },{
+        "title": "Ten o pierwszym stycznia",
+        "excerpt":"W sylwestra o północy otwieramy szampana, składamy sobie życzenia i mówimy „w tym roku na pewno”. Robimy to na początek dnia, który rzymski senat wybrał z powodów kadrowych: 1 stycznia dwóch rzymskich konsulów obejmowało urząd. Świętujemy więc pierwszy dzień w nowej pracy. Cudzej, sprzed ponad dwóch tysięcy lat. Kiedy zaczynał...","categories": ["Zarządzanie"],
+        "tags": ["nowy rok","zasady","cele","postanowienia noworoczne","historia"],
+        "url": "/blog/2026-12-31-ten-o-pierwszym-stycznia/",
+        "teaser": null
       }]

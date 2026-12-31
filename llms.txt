@@ -13,6 +13,7 @@ Pracowałem z klientami z Norwegii, Wielkiej Brytanii, USA i Niemiec, z małymi 
 
 ## Wpisy
 
+- [Dlaczego Nowy Rok zaczyna się 1 stycznia](https://tomaszzelezny.me/blog/2026-12-31-ten-o-pierwszym-stycznia/): Dlaczego Nowy Rok zaczyna się 1 stycznia? Rzymski senat w 153 r. p.n.e. zmienił zasadę, by szybciej wysłać armię. Jak taką zasadą wspierać własne cele.
 - [Jak porównać inicjatywy w portfelu?](https://tomaszzelezny.me/blog/2026-12-29-ten-o-porownywaniu-inicjatyw/): Jak porównać różne inicjatywy w portfelu: te same pytania o pracochłonność i ryzyko, jeden kurs ryzyka i trzy grupy rozmiaru. Sposób myślenia zamiast wzoru.
 - [Jury mObywatel Challenge: jak oceniamy](https://tomaszzelezny.me/blog/2026-12-29-ten-o-jury-mobywatel-challenge/): Jestem w jury mObywatel Challenge, konkursu na klikalny prototyp aplikacji mObywatel. Ponad 200 prac, 38 osób w jury, 10 koncepcji trafi do Sejmu.
 - [Taylor: jednostka zamiast grupy w Bethlehem](https://tomaszzelezny.me/blog/2026-12-29-ten-o-jednym-czlowieku-naraz/): Dlaczego Taylor rozbijał grupy robotników: zakaz grup większych niż cztery osoby w Bethlehem, osobne zadanie i płaca, dobór Schmidta i granica podwyżki 60%.
